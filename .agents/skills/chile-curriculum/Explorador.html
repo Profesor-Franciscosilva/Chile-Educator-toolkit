@@ -1,0 +1,2075 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Explorador curricular · Ciencias Naturales</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:940px;padding:4%;background:#f3f6f3;color:#163843;font:17px/1.55 system-ui}h1{font-size:clamp(26px,5vw,44px);line-height:1.1;margin:12px 0}header b,small{color:#176553}nav{display:flex;gap:14px;flex-wrap:wrap;margin:28px 0 12px}input,select,button{display:block;padding:10px;border:1px solid #718981;border-radius:6px;background:white;color:inherit;font:inherit;width:100%}label{font-weight:600;flex:1;min-width:145px}label:last-child{flex:2;min-width:min(260px,100%)}article{border-left:5px solid #137461;background:white;padding:16px 22px;margin:14px 0;border-radius:4px}h2{font-size:19px;margin:0}p{margin:9px 0}button{width:auto;background:#145648;color:white;cursor:pointer}aside{display:flex;align-items:center;justify-content:space-between;gap:14px}small{display:block} @media print{nav,button{display:none}article{break-inside:avoid}}
+details{margin:20px 0;background:#dceee6;padding:16px;border-radius:10px}summary{cursor:pointer;color:#104d41;font-weight:bold}.filters{display:grid;grid-template-columns:1fr 2fr;gap:10px;margin-bottom:14px}.filters label{min-width:0}.filters label:last-child{grid-column:1/-1;min-width:0}#cards{max-height:48vh;overflow:auto;overflow-wrap:anywhere}#cards>div{background:white;padding:12px;margin:10px 0}#cards p{font-weight:600}@media(max-width:580px){.filters{grid-template-columns:100%}}@media print{section{display:none}}</style>
+<header><b>CHILE EDUCATOR TOOLKIT　/　0.6</b><h1>Ciencias Naturales</h1>Bases Curriculares de 5° a 8° básico · Consulta sin conexión</header>
+<section><details><summary>Consultar las 140 fichas pedagógicas</summary>
+<p>Incorporar indica respaldo externo para el principio general. Adaptar requiere revisar el contexto. Reservar deja la propuesta fuera del uso habitual.</p>
+<div class="filters"><label>Decisión<select id="dec"><option value="">Todas</option><option>Incorporar</option><option>Adaptar</option><option>Reservar</option></select></label><label>Módulo<select id="mod"><option value="">Todos</option></select></label><label>Buscar una estrategia<input id="idea" type="search" placeholder="Ej. gráfico, evidencia"></label></div>
+<strong id="total" aria-live="polite"></strong><div id="cards"></div></details></section>
+<nav><label>Curso<select id="n"><option value="">Todos</option><option value="5">5° básico</option><option value="6">6° básico</option><option value="7">7° básico</option><option value="8">8° básico</option></select></label>
+<label>Dimensión<select id="t"><option value="OA">Objetivos de eje</option><option value="H">Habilidades</option><option value="A">Actitudes</option><option value="">Todas</option></select></label>
+<label>Buscar en el texto o por código<input id="q" type="search" placeholder="Ej. fotosíntesis, OA 9"></label></nav>
+<aside><strong id="count" aria-live="polite"></strong><button onclick="print()">Imprimir currículo</button></aside>
+<p><small>Transcripción normalizada de las Bases aportadas. Las actitudes de 5° y 6° llevan numeración interna. El asterisco incluye investigaciones experimentales, no experimentales o documentales, entre otras. Vigencia 2027 pendiente de comprobación.</small></p>
+<main></main><script>
+const data=[
+  {
+    "nivel": 5,
+    "tipo": "H",
+    "id": "a",
+    "pdf": 102,
+    "pagina": 100,
+    "texto": "Seleccionar preguntas significativas que se puedan investigar."
+  },
+  {
+    "nivel": 5,
+    "tipo": "H",
+    "id": "b",
+    "pdf": 102,
+    "pagina": 100,
+    "texto": "Formular predicciones de resultados de una investigación, de forma autónoma, fundamentándolas."
+  },
+  {
+    "nivel": 5,
+    "tipo": "H",
+    "id": "c",
+    "pdf": 102,
+    "pagina": 100,
+    "texto": "Planificar y llevar a cabo investigaciones guiadas experimentales y no experimentales: • sobre la base de una pregunta formulada por ellos u otros • considerando el cambio de una sola variable • trabajando de forma individual o colaborativa • obteniendo información sobre el tema en estudio a partir de diversas fuentes y aplicando estrategias para organizar y comunicar la información."
+  },
+  {
+    "nivel": 5,
+    "tipo": "H",
+    "id": "d",
+    "pdf": 102,
+    "pagina": 100,
+    "texto": "Medir y registrar datos en forma precisa con instrumentos de medición, especificando las unidades de medida y comparándolos, utilizando tablas, gráficos y TIC cuando corresponda."
+  },
+  {
+    "nivel": 5,
+    "tipo": "H",
+    "id": "e",
+    "pdf": 102,
+    "pagina": 100,
+    "texto": "Seleccionar materiales e instrumentos, usándolos de manera segura y adecuada e identificando los riesgos potenciales."
+  },
+  {
+    "nivel": 5,
+    "tipo": "H",
+    "id": "f",
+    "pdf": 102,
+    "pagina": 100,
+    "texto": "Formular explicaciones razonables y conclusiones a partir de la comparación entre los resultados obtenidos y sus predicciones."
+  },
+  {
+    "nivel": 5,
+    "tipo": "H",
+    "id": "g",
+    "pdf": 102,
+    "pagina": 100,
+    "texto": "Comunicar evidencias y conclusiones de una investigación, utilizando modelos, presentaciones, TIC e informes, entre otros."
+  },
+  {
+    "nivel": 5,
+    "tipo": "H",
+    "id": "h",
+    "pdf": 102,
+    "pagina": 100,
+    "texto": "Reflexionar y comunicar fortalezas y debilidades en la planificación y el desarrollo de sus investigaciones, en forma oral y escrita."
+  },
+  {
+    "nivel": 5,
+    "tipo": "OA",
+    "id": "1",
+    "pdf": 103,
+    "pagina": 101,
+    "texto": "Reconocer y explicar que los seres vivos están formados por una o más células y que estas se organizan en tejidos, órganos y sistemas."
+  },
+  {
+    "nivel": 5,
+    "tipo": "OA",
+    "id": "2",
+    "pdf": 103,
+    "pagina": 101,
+    "texto": "Identificar y describir, por medio de modelos, las estructuras básicas del sistema digestivo (boca, esófago, estómago, hígado, intestino delgado, intestino grueso, recto y ano) y sus funciones en la digestión, la absorción de alimentos y la eliminación de desechos."
+  },
+  {
+    "nivel": 5,
+    "tipo": "OA",
+    "id": "3",
+    "pdf": 103,
+    "pagina": 101,
+    "texto": "Explicar, por medio de modelos, la respiración (inspiración-espiración-intercambio de oxígeno y dióxido de carbono), identificando las estructuras básicas del sistema respiratorio (nariz, tráquea, bronquios, alvéolos, pulmones)."
+  },
+  {
+    "nivel": 5,
+    "tipo": "OA",
+    "id": "4",
+    "pdf": 103,
+    "pagina": 101,
+    "texto": "Explicar la función de transporte del sistema circulatorio (sustancias alimenticias, oxígeno y dióxido de carbono), identificando sus estructuras básicas (corazón, vasos sanguíneos y sangre)."
+  },
+  {
+    "nivel": 5,
+    "tipo": "OA",
+    "id": "5",
+    "pdf": 103,
+    "pagina": 101,
+    "texto": "Analizar el consumo de alimento diario (variedad, tamaño y frecuencia de porciones), reconociendo los alimentos para el crecimiento, la reparación, el desarrollo y el movimiento del cuerpo."
+  },
+  {
+    "nivel": 5,
+    "tipo": "OA",
+    "id": "6",
+    "pdf": 103,
+    "pagina": 101,
+    "texto": "Investigar en diversas fuentes y comunicar los efectos nocivos que produce el cigarrillo (humo del tabaco) en los sistemas respiratorio y circulatorio."
+  },
+  {
+    "nivel": 5,
+    "tipo": "OA",
+    "id": "7",
+    "pdf": 103,
+    "pagina": 101,
+    "texto": "Investigar e identificar algunos microorganismos beneficiosos y dañinos para la salud (bacterias, virus y hongos), y proponer medidas de cuidado e higiene del cuerpo."
+  },
+  {
+    "nivel": 5,
+    "tipo": "OA",
+    "id": "8",
+    "pdf": 103,
+    "pagina": 101,
+    "texto": "Reconocer los cambios que experimenta la energía eléctrica al pasar de una forma a otra (eléctrica a calórica, sonora, lumínica, etc.) e investigar los principales aportes de científicos en su estudio a lo largo del tiempo."
+  },
+  {
+    "nivel": 5,
+    "tipo": "OA",
+    "id": "9",
+    "pdf": 103,
+    "pagina": 101,
+    "texto": "Construir un circuito eléctrico simple (cable, ampolleta, interruptor y pila), usarlo para resolver problemas cotidianos y explicar su funcionamiento."
+  },
+  {
+    "nivel": 5,
+    "tipo": "OA",
+    "id": "10",
+    "pdf": 104,
+    "pagina": 102,
+    "texto": "Observar y distinguir, por medio de la investigación experimental, los materiales conductores (cobre y aluminio) y aisladores (plásticos y goma) de electricidad, relacionándolos con la manipulación segura de artefactos tecnológicos y circuitos eléctricos domiciliarios."
+  },
+  {
+    "nivel": 5,
+    "tipo": "OA",
+    "id": "11",
+    "pdf": 104,
+    "pagina": 102,
+    "texto": "Explicar la importancia de la energía eléctrica en la vida cotidiana y proponer medidas para promover su ahorro y su uso responsable."
+  },
+  {
+    "nivel": 5,
+    "tipo": "OA",
+    "id": "12",
+    "pdf": 104,
+    "pagina": 102,
+    "texto": "Describir la distribución del agua dulce y salada en la Tierra, considerando océanos, glaciares, ríos y lagos, aguas subterráneas, nubes, vapor de agua, etc., y comparar sus volúmenes, reconociendo la escasez relativa de agua dulce."
+  },
+  {
+    "nivel": 5,
+    "tipo": "OA",
+    "id": "13",
+    "pdf": 104,
+    "pagina": 102,
+    "texto": "Analizar y describir las características de los océanos y lagos: • variación de temperatura, luminosidad y presión en relación con la profundidad • diversidad de flora y fauna • movimiento de las aguas, como olas, mareas, corrientes (El Niño y Humboldt)"
+  },
+  {
+    "nivel": 5,
+    "tipo": "OA",
+    "id": "14",
+    "pdf": 104,
+    "pagina": 102,
+    "texto": "Investigar y explicar efectos positivos y negativos de la actividad humana en océanos, lagos, ríos, glaciares, entre otros, proponiendo acciones de protección de las reservas hídricas en Chile y comunicando sus resultados."
+  },
+  {
+    "nivel": 5,
+    "tipo": "A",
+    "id": "1",
+    "pdf": 79,
+    "pagina": 77,
+    "texto": "Demostrar curiosidad e interés por conocer seres vivos, objetos y/o eventos que conforman el entorno natural."
+  },
+  {
+    "nivel": 5,
+    "tipo": "A",
+    "id": "2",
+    "pdf": 79,
+    "pagina": 77,
+    "texto": "Manifestar un estilo de trabajo riguroso, honesto y perseverante para lograr los aprendizajes de la asignatura."
+  },
+  {
+    "nivel": 5,
+    "tipo": "A",
+    "id": "3",
+    "pdf": 79,
+    "pagina": 77,
+    "texto": "Reconocer la importancia del entorno natural y sus recursos, desarrollando conductas de cuidado y protección del ambiente."
+  },
+  {
+    "nivel": 5,
+    "tipo": "A",
+    "id": "4",
+    "pdf": 79,
+    "pagina": 77,
+    "texto": "Asumir responsabilidades e interactuar en forma colaborativa y flexible en los trabajos en equipo, aportando y enriqueciendo el trabajo común."
+  },
+  {
+    "nivel": 5,
+    "tipo": "A",
+    "id": "5",
+    "pdf": 79,
+    "pagina": 77,
+    "texto": "Manifestar compromiso con un estilo de vida saludable por medio del desarrollo físico y el autocuidado."
+  },
+  {
+    "nivel": 5,
+    "tipo": "A",
+    "id": "6",
+    "pdf": 79,
+    "pagina": 77,
+    "texto": "Reconocer la importancia de seguir normas y procedimientos que resguarden y promuevan la seguridad personal y colectiva."
+  },
+  {
+    "nivel": 6,
+    "tipo": "H",
+    "id": "a",
+    "pdf": 106,
+    "pagina": 104,
+    "texto": "Identificar preguntas simples de carácter científico, que permitan realizar una investigación y formular una predicción de los resultados de ésta, fundamentándolos."
+  },
+  {
+    "nivel": 6,
+    "tipo": "H",
+    "id": "b",
+    "pdf": 106,
+    "pagina": 104,
+    "texto": "Planificar y llevar a cabo investigaciones experimentales y no experimentales de manera independiente: • sobre la base de una pregunta formulada por ellos u otros • identificando variables que se mantienen, que cambian y que dan resultado en una investigación experimental • trabajando de forma individual o colaborativa • obteniendo información sobre el tema en estudio a partir de diversas fuentes y aplicando estrategias para organizar y comunicar la información"
+  },
+  {
+    "nivel": 6,
+    "tipo": "H",
+    "id": "c",
+    "pdf": 106,
+    "pagina": 104,
+    "texto": "Medir y registrar datos en forma precisa con instrumentos de medición, especificando las unidades de medida, identificando patrones simples y usando las TIC cuando corresponda."
+  },
+  {
+    "nivel": 6,
+    "tipo": "H",
+    "id": "d",
+    "pdf": 106,
+    "pagina": 104,
+    "texto": "Seleccionar materiales e instrumentos, usándolos de manera segura y adecuada e identificando los riesgos potenciales."
+  },
+  {
+    "nivel": 6,
+    "tipo": "H",
+    "id": "e",
+    "pdf": 106,
+    "pagina": 104,
+    "texto": "Formular explicaciones razonables y conclusiones, a partir de la comparación entre los resultados obtenidos en la experimentación y sus predicciones."
+  },
+  {
+    "nivel": 6,
+    "tipo": "H",
+    "id": "f",
+    "pdf": 106,
+    "pagina": 104,
+    "texto": "Comunicar y representar evidencias y conclusiones de una investigación, utilizando modelos, presentaciones, TIC e informes, entre otros."
+  },
+  {
+    "nivel": 6,
+    "tipo": "H",
+    "id": "g",
+    "pdf": 106,
+    "pagina": 104,
+    "texto": "Reflexionar, comunicar y proponer mejoras en sus investigaciones, identificando errores y aspectos a mejorar en sus procedimientos."
+  },
+  {
+    "nivel": 6,
+    "tipo": "OA",
+    "id": "1",
+    "pdf": 107,
+    "pagina": 105,
+    "texto": "Explicar, a partir de una investigación experimental, los requerimientos de agua, dióxido de carbono y energía lumínica para la producción de azúcar y la liberación de oxígeno en la fotosíntesis, comunicando sus resultados y los aportes de científicos en este campo a lo largo del tiempo."
+  },
+  {
+    "nivel": 6,
+    "tipo": "OA",
+    "id": "2",
+    "pdf": 107,
+    "pagina": 105,
+    "texto": "Representar, por medio de modelos, la transferencia de energía y materia desde los organismos fotosintéticos a otros seres vivos por medio de cadenas y redes alimentarias en diferentes ecosistemas."
+  },
+  {
+    "nivel": 6,
+    "tipo": "OA",
+    "id": "3",
+    "pdf": 107,
+    "pagina": 105,
+    "texto": "Analizar los efectos de la actividad humana sobre las redes alimentarias."
+  },
+  {
+    "nivel": 6,
+    "tipo": "OA",
+    "id": "4",
+    "pdf": 107,
+    "pagina": 105,
+    "texto": "Identificar y describir las funciones de las principales estructuras del sistema reproductor humano femenino y masculino."
+  },
+  {
+    "nivel": 6,
+    "tipo": "OA",
+    "id": "5",
+    "pdf": 107,
+    "pagina": 105,
+    "texto": "Describir y comparar los cambios que se producen en la pubertad en mujeres y hombres, reconociéndola como una etapa del desarrollo humano."
+  },
+  {
+    "nivel": 6,
+    "tipo": "OA",
+    "id": "6",
+    "pdf": 107,
+    "pagina": 105,
+    "texto": "Reconocer los beneficios de realizar actividad física en forma regular y de cuidar la higiene corporal en el período de la pubertad."
+  },
+  {
+    "nivel": 6,
+    "tipo": "OA",
+    "id": "7",
+    "pdf": 107,
+    "pagina": 105,
+    "texto": "Investigar y comunicar los efectos nocivos de algunas drogas para la salud, proponiendo conductas de protección."
+  },
+  {
+    "nivel": 6,
+    "tipo": "OA",
+    "id": "8",
+    "pdf": 107,
+    "pagina": 105,
+    "texto": "Explicar que la energía es necesaria para que los objetos cambien y los seres vivos realicen sus procesos vitales, y que la mayoría de los recursos energéticos proviene directa o indirectamente del Sol, dando ejemplos de ello."
+  },
+  {
+    "nivel": 6,
+    "tipo": "OA",
+    "id": "9",
+    "pdf": 107,
+    "pagina": 105,
+    "texto": "Investigar en forma experimental la transformación de la energía de una forma a otra, dando ejemplos y comunicando sus conclusiones."
+  },
+  {
+    "nivel": 6,
+    "tipo": "OA",
+    "id": "10",
+    "pdf": 107,
+    "pagina": 105,
+    "texto": "Demostrar, por medio de la investigación experimental, que el calor fluye de un objeto caliente a uno frío hasta que ambos alcanzan la misma temperatura."
+  },
+  {
+    "nivel": 6,
+    "tipo": "OA",
+    "id": "11",
+    "pdf": 107,
+    "pagina": 105,
+    "texto": "Clasificar los recursos naturales energéticos en no renovables y renovables y proponer medidas para el uso responsable de la energía."
+  },
+  {
+    "nivel": 6,
+    "tipo": "OA",
+    "id": "12",
+    "pdf": 108,
+    "pagina": 106,
+    "texto": "Explicar, a partir de modelos, que la materia está formada por partículas en movimiento en sus estados sólido, líquido y gaseoso."
+  },
+  {
+    "nivel": 6,
+    "tipo": "OA",
+    "id": "13",
+    "pdf": 108,
+    "pagina": 106,
+    "texto": "Demostrar, mediante la investigación experimental, los cambios de estado de la materia, como fusión, evaporación, ebullición, condensación, solidificación y sublimación."
+  },
+  {
+    "nivel": 6,
+    "tipo": "OA",
+    "id": "14",
+    "pdf": 108,
+    "pagina": 106,
+    "texto": "Diferenciar entre calor y temperatura, considerando que el calor es una forma de energía y la temperatura es la medida de lo caliente de un objeto."
+  },
+  {
+    "nivel": 6,
+    "tipo": "OA",
+    "id": "15",
+    "pdf": 108,
+    "pagina": 106,
+    "texto": "Medir e interpretar la información obtenida al calentar y enfriar el agua, considerando las transformaciones de un estado a otro."
+  },
+  {
+    "nivel": 6,
+    "tipo": "OA",
+    "id": "16",
+    "pdf": 108,
+    "pagina": 106,
+    "texto": "Describir las características de las capas de la Tierra (atmósfera, litósfera e hidrósfera) que posibilitan el desarrollo de la vida y proveen recursos para el ser humano, y proponer medidas de protección de dichas capas."
+  },
+  {
+    "nivel": 6,
+    "tipo": "OA",
+    "id": "17",
+    "pdf": 108,
+    "pagina": 106,
+    "texto": "Investigar experimentalmente la formación del suelo, sus propiedades (como color, textura y capacidad de retención de agua) y la importancia de protegerlo de la contaminación, comunicando sus resultados."
+  },
+  {
+    "nivel": 6,
+    "tipo": "OA",
+    "id": "18",
+    "pdf": 108,
+    "pagina": 106,
+    "texto": "Explicar las consecuencias de la erosión sobre la superficie de la Tierra, identificando los agentes que la provocan, como el viento, el agua y las actividades humanas."
+  },
+  {
+    "nivel": 6,
+    "tipo": "A",
+    "id": "1",
+    "pdf": 79,
+    "pagina": 77,
+    "texto": "Demostrar curiosidad e interés por conocer seres vivos, objetos y/o eventos que conforman el entorno natural."
+  },
+  {
+    "nivel": 6,
+    "tipo": "A",
+    "id": "2",
+    "pdf": 79,
+    "pagina": 77,
+    "texto": "Manifestar un estilo de trabajo riguroso, honesto y perseverante para lograr los aprendizajes de la asignatura."
+  },
+  {
+    "nivel": 6,
+    "tipo": "A",
+    "id": "3",
+    "pdf": 79,
+    "pagina": 77,
+    "texto": "Reconocer la importancia del entorno natural y sus recursos, desarrollando conductas de cuidado y protección del ambiente."
+  },
+  {
+    "nivel": 6,
+    "tipo": "A",
+    "id": "4",
+    "pdf": 79,
+    "pagina": 77,
+    "texto": "Asumir responsabilidades e interactuar en forma colaborativa y flexible en los trabajos en equipo, aportando y enriqueciendo el trabajo común."
+  },
+  {
+    "nivel": 6,
+    "tipo": "A",
+    "id": "5",
+    "pdf": 79,
+    "pagina": 77,
+    "texto": "Manifestar compromiso con un estilo de vida saludable por medio del desarrollo físico y el autocuidado."
+  },
+  {
+    "nivel": 6,
+    "tipo": "A",
+    "id": "6",
+    "pdf": 79,
+    "pagina": 77,
+    "texto": "Reconocer la importancia de seguir normas y procedimientos que resguarden y promuevan la seguridad personal y colectiva."
+  },
+  {
+    "nivel": 7,
+    "tipo": "H",
+    "id": "a",
+    "pdf": 146,
+    "pagina": 144,
+    "texto": "Observar y describir objetos, procesos y fenómenos del mundo natural y tecnológico, usando los sentidos."
+  },
+  {
+    "nivel": 7,
+    "tipo": "H",
+    "id": "b",
+    "pdf": 146,
+    "pagina": 144,
+    "texto": "Identificar preguntas y/o problemas que puedan ser resueltos mediante una investigación científica*."
+  },
+  {
+    "nivel": 7,
+    "tipo": "H",
+    "id": "c",
+    "pdf": 146,
+    "pagina": 144,
+    "texto": "Formular y fundamentar predicciones basadas en conocimiento científico."
+  },
+  {
+    "nivel": 7,
+    "tipo": "H",
+    "id": "d",
+    "pdf": 146,
+    "pagina": 144,
+    "texto": "Planificar una investigación experimental sobre la base de una pregunta y/o problema y diversas fuentes de información científica, considerando: • La selección de instrumentos y materiales a usar de acuerdo a las variables presentes en el estudio. • La manipulación de una variable. • La explicación clara de procedimientos posibles de replicar."
+  },
+  {
+    "nivel": 7,
+    "tipo": "H",
+    "id": "e",
+    "pdf": 146,
+    "pagina": 144,
+    "texto": "Planificar una investigación no experimental y/o documental a partir de una pregunta científica y de diversas fuentes de información, e identificar las ideas centrales de un documento."
+  },
+  {
+    "nivel": 7,
+    "tipo": "H",
+    "id": "f",
+    "pdf": 146,
+    "pagina": 144,
+    "texto": "Llevar a cabo el plan de una investigación científica*, midiendo y registrando evidencias con el apoyo de las TIC."
+  },
+  {
+    "nivel": 7,
+    "tipo": "H",
+    "id": "g",
+    "pdf": 146,
+    "pagina": 144,
+    "texto": "Organizar el trabajo colaborativo, asignando responsabilidades, comunicándose en forma efectiva y siguiendo normas de seguridad."
+  },
+  {
+    "nivel": 7,
+    "tipo": "H",
+    "id": "h",
+    "pdf": 146,
+    "pagina": 144,
+    "texto": "Organizar y presentar datos cuantitativos y/o cualitativos en tablas, gráficos, modelos u otras representaciones, con la ayuda de las TIC."
+  },
+  {
+    "nivel": 7,
+    "tipo": "H",
+    "id": "i",
+    "pdf": 146,
+    "pagina": 144,
+    "texto": "Crear, seleccionar, usar y ajustar modelos simples, en forma colaborativa, para apoyar explicaciones de eventos frecuentes y regulares."
+  },
+  {
+    "nivel": 7,
+    "tipo": "H",
+    "id": "j",
+    "pdf": 146,
+    "pagina": 144,
+    "texto": "Examinar los resultados de una investigación científica* para plantear inferencias y conclusiones: • Determinando relaciones, tendencias y patrones de la variable en estudio. • Usando expresiones y operaciones matemáticas cuando sea pertinente, por ejemplo: proporciones, porcentaje, escalas, unidades, notación científica, frecuencias y medidas de tendencia central (promedio, mediana y moda)."
+  },
+  {
+    "nivel": 7,
+    "tipo": "H",
+    "id": "k",
+    "pdf": 147,
+    "pagina": 145,
+    "texto": "Evaluar la investigación científica* con el fin de perfeccionarla, considerando: • La validez y confiabilidad de los resultados. • La replicabilidad de los procedimientos. • Las posibles aplicaciones tecnológicas. • El desempeño personal y grupal."
+  },
+  {
+    "nivel": 7,
+    "tipo": "H",
+    "id": "l",
+    "pdf": 147,
+    "pagina": 145,
+    "texto": "Comunicar y explicar conocimientos provenientes de investigaciones científicas*, en forma oral y escrita, incluyendo tablas, gráficos, modelos y TIC."
+  },
+  {
+    "nivel": 7,
+    "tipo": "H",
+    "id": "m",
+    "pdf": 147,
+    "pagina": 145,
+    "texto": "Discutir en forma oral y escrita las ideas para diseñar una investigación científica*, las posibles aplicaciones y soluciones a problemas tecnológicos, las teorías, las predicciones y las conclusiones."
+  },
+  {
+    "nivel": 7,
+    "tipo": "OA",
+    "id": "1",
+    "pdf": 147,
+    "pagina": 145,
+    "texto": "Explicar los aspectos biológicos, afectivos y sociales que se integran en la sexualidad, considerando: • Los cambios físicos que ocurren durante la pubertad. • La relación afectiva entre dos personas en la intimidad y el respeto mutuo. • La responsabilidad individual."
+  },
+  {
+    "nivel": 7,
+    "tipo": "OA",
+    "id": "2",
+    "pdf": 147,
+    "pagina": 145,
+    "texto": "Explicar la formación de un nuevo individuo, considerando: • El ciclo menstrual (días fértiles, menstruación y ovulación). • La participación de espermatozoides y ovocitos. • Métodos de control de la natalidad. • La paternidad y la maternidad responsables."
+  },
+  {
+    "nivel": 7,
+    "tipo": "OA",
+    "id": "3",
+    "pdf": 147,
+    "pagina": 145,
+    "texto": "Describir, por medio de la investigación, las características de infecciones de transmisión sexual (ITS), como sida y herpes, entre otros, considerando sus: • Mecanismos de transmisión. • Medidas de prevención. • Síntomas generales. • Consecuencias y posibles secuelas."
+  },
+  {
+    "nivel": 7,
+    "tipo": "OA",
+    "id": "4",
+    "pdf": 148,
+    "pagina": 146,
+    "texto": "Desarrollar modelos que expliquen las barreras defensivas (primaria, secundaria y terciaria) del cuerpo humano, considerando: • Agentes patógenos como Escherichia coli y el virus de la gripe. • Uso de vacunas contra infecciones comunes (influenza y meningitis, entre otras). • Alteraciones en sus respuestas, como en las alergias, las enfermedades autoinmunes y los rechazos a trasplantes de órganos."
+  },
+  {
+    "nivel": 7,
+    "tipo": "OA",
+    "id": "5",
+    "pdf": 148,
+    "pagina": 146,
+    "texto": "Comparar, usando modelos, microorganismos como virus, bacterias y hongos, en relación con: • Características estructurales (tamaño, forma y componentes). • Características comunes de los seres vivos (alimentación, reproducción, respiración, etc.). • Efectos sobre la salud humana (positivos y negativos)."
+  },
+  {
+    "nivel": 7,
+    "tipo": "OA",
+    "id": "6",
+    "pdf": 148,
+    "pagina": 146,
+    "texto": "Investigar y explicar el rol de microorganismos (bacterias y hongos) en la biotecnología, como en la: • Descontaminación ambiental. • Producción de alimentos y fármacos. • Obtención del cobre. • Generación de metano."
+  },
+  {
+    "nivel": 7,
+    "tipo": "OA",
+    "id": "7",
+    "pdf": 148,
+    "pagina": 146,
+    "texto": "Planificar y conducir una investigación experimental para proveer evidencias que expliquen los efectos de las fuerzas gravitacional, de roce y elástica, entre otras, en situaciones cotidianas."
+  },
+  {
+    "nivel": 7,
+    "tipo": "OA",
+    "id": "8",
+    "pdf": 148,
+    "pagina": 146,
+    "texto": "Explorar y describir cualitativamente la presión, considerando sus efectos en: • Sólidos, como en herramientas mecánicas. • Líquidos, como en máquinas hidráulicas. • Gases, como en la atmósfera."
+  },
+  {
+    "nivel": 7,
+    "tipo": "OA",
+    "id": "9",
+    "pdf": 148,
+    "pagina": 146,
+    "texto": "Explicar, con el modelo de la tectónica de placas, los patrones de distribución de la actividad geológica (volcanes y sismos), los tipos de interacción entre las placas (convergente, divergente y transformante) y su importancia en la teoría de la deriva continental."
+  },
+  {
+    "nivel": 7,
+    "tipo": "OA",
+    "id": "10",
+    "pdf": 148,
+    "pagina": 146,
+    "texto": "Explicar, sobre la base de evidencias y por medio de modelos, la actividad volcánica y sus consecuencias en la naturaleza y la sociedad."
+  },
+  {
+    "nivel": 7,
+    "tipo": "OA",
+    "id": "11",
+    "pdf": 148,
+    "pagina": 146,
+    "texto": "Crear modelos que expliquen el ciclo de las rocas, la formación y modificación de las rocas ígneas, metamórficas y sedimentarias, en función de la temperatura, la presión y la erosión."
+  },
+  {
+    "nivel": 7,
+    "tipo": "OA",
+    "id": "12",
+    "pdf": 148,
+    "pagina": 146,
+    "texto": "Demostrar, por medio de modelos, que comprenden que el clima en la Tierra, tanto local como global, es dinámico y se produce por la interacción de múltiples variables, como la presión, la temperatura y la humedad atmosférica, la circulación de la atmósfera y del agua, la posición geográfica, la rotación y la traslación de la Tierra."
+  },
+  {
+    "nivel": 7,
+    "tipo": "OA",
+    "id": "13",
+    "pdf": 149,
+    "pagina": 147,
+    "texto": "Investigar experimentalmente y explicar el comportamiento de gases ideales en situaciones cotidianas, considerando: • Factores como presión, volumen y temperatura. • Las leyes que los modelan. • La teoría cinético-molecular."
+  },
+  {
+    "nivel": 7,
+    "tipo": "OA",
+    "id": "14",
+    "pdf": 149,
+    "pagina": 147,
+    "texto": "Investigar experimentalmente y explicar la clasificación de la materia en sustancias puras y mezclas (homogéneas y heterogéneas), los procedimientos de separación de mezclas (decantación, filtración, tamizado y destilación), considerando su aplicación industrial en la metalurgia, la minería y el tratamiento de aguas servidas, entre otros."
+  },
+  {
+    "nivel": 7,
+    "tipo": "OA",
+    "id": "15",
+    "pdf": 149,
+    "pagina": 147,
+    "texto": "Investigar experimentalmente los cambios de la materia y argumentar con evidencia empírica que estos pueden ser físicos o químicos."
+  },
+  {
+    "nivel": 7,
+    "tipo": "A",
+    "id": "A",
+    "pdf": 142,
+    "pagina": 140,
+    "texto": "Mostrar curiosidad, creatividad e interés por conocer y comprender los fenómenos del entorno natural y tecnológico, disfrutando del crecimiento intelectual que genera el conocimiento científico y valorando su importancia para el desarrollo de la sociedad."
+  },
+  {
+    "nivel": 7,
+    "tipo": "A",
+    "id": "B",
+    "pdf": 142,
+    "pagina": 140,
+    "texto": "Esforzarse y perseverar en el trabajo personal entendiendo que los logros se obtienen solo después de un trabajo riguroso, y que los datos empíricamente confiables se obtienen si se trabaja con precisión y orden."
+  },
+  {
+    "nivel": 7,
+    "tipo": "A",
+    "id": "C",
+    "pdf": 142,
+    "pagina": 140,
+    "texto": "Trabajar responsablemente en forma proactiva y colaborativa, considerando y respetando los variados aportes del equipo y manifestando disposición a entender los argumentos de otros en las soluciones a problemas científicos."
+  },
+  {
+    "nivel": 7,
+    "tipo": "A",
+    "id": "D",
+    "pdf": 142,
+    "pagina": 140,
+    "texto": "Manifestar una actitud de pensamiento crítico, buscando rigurosidad y replicabilidad de las evidencias para sustentar las respuestas, las soluciones o las hipótesis."
+  },
+  {
+    "nivel": 7,
+    "tipo": "A",
+    "id": "E",
+    "pdf": 142,
+    "pagina": 140,
+    "texto": "Usar de manera responsable y efectiva las tecnologías de la comunicación para favorecer las explicaciones científicas y el procesamiento de evidencias, dando crédito al trabajo de otros y respetando la propiedad y la privacidad de las personas."
+  },
+  {
+    "nivel": 7,
+    "tipo": "A",
+    "id": "F",
+    "pdf": 142,
+    "pagina": 140,
+    "texto": "Demostrar valoración y cuidado por la salud y la integridad de las personas, evitando conductas de riesgo, considerando medidas de seguridad y tomando conciencia de las implicancias éticas de los avances científicos y tecnológicos."
+  },
+  {
+    "nivel": 7,
+    "tipo": "A",
+    "id": "G",
+    "pdf": 142,
+    "pagina": 140,
+    "texto": "Reconocer la importancia del entorno natural y sus recursos, y manifestar conductas de cuidado y uso eficiente de los recursos naturales y energéticos en favor del desarrollo sustentable y la protección del ambiente."
+  },
+  {
+    "nivel": 7,
+    "tipo": "A",
+    "id": "H",
+    "pdf": 142,
+    "pagina": 140,
+    "texto": "Demostrar valoración e interés por los aportes de hombres y mujeres al conocimiento científico y reconocer que desde siempre los seres humanos han intentado comprender el mundo."
+  },
+  {
+    "nivel": 8,
+    "tipo": "H",
+    "id": "a",
+    "pdf": 152,
+    "pagina": 150,
+    "texto": "Observar y describir objetos, procesos y fenómenos del mundo natural y tecnológico, usando los sentidos."
+  },
+  {
+    "nivel": 8,
+    "tipo": "H",
+    "id": "b",
+    "pdf": 152,
+    "pagina": 150,
+    "texto": "Identificar preguntas y/o problemas que puedan ser resueltos mediante una investigación científica*."
+  },
+  {
+    "nivel": 8,
+    "tipo": "H",
+    "id": "c",
+    "pdf": 152,
+    "pagina": 150,
+    "texto": "Formular y fundamentar predicciones basadas en conocimiento científico."
+  },
+  {
+    "nivel": 8,
+    "tipo": "H",
+    "id": "d",
+    "pdf": 152,
+    "pagina": 150,
+    "texto": "Planificar una investigación experimental sobre la base de una pregunta y/o problema y diversas fuentes de información científica, considerando: • La selección de instrumentos y materiales a usar de acuerdo a las variables presentes en el estudio. • La manipulación de una variable. • La explicación clara de procedimientos posibles de replicar."
+  },
+  {
+    "nivel": 8,
+    "tipo": "H",
+    "id": "e",
+    "pdf": 152,
+    "pagina": 150,
+    "texto": "Planificar una investigación no experimental y/o documental a partir de una pregunta científica y de diversas fuentes de información, e identificar las ideas centrales de un documento."
+  },
+  {
+    "nivel": 8,
+    "tipo": "H",
+    "id": "f",
+    "pdf": 152,
+    "pagina": 150,
+    "texto": "Llevar a cabo el plan de una investigación científica*, midiendo y registrando evidencias con el apoyo de las TIC."
+  },
+  {
+    "nivel": 8,
+    "tipo": "H",
+    "id": "g",
+    "pdf": 152,
+    "pagina": 150,
+    "texto": "Organizar el trabajo colaborativo, asignando responsabilidades, comunicándose en forma efectiva y siguiendo normas de seguridad."
+  },
+  {
+    "nivel": 8,
+    "tipo": "H",
+    "id": "h",
+    "pdf": 152,
+    "pagina": 150,
+    "texto": "Organizar y presentar datos cuantitativos y/o cualitativos en tablas, gráficos, modelos u otras representaciones, con la ayuda de las TIC."
+  },
+  {
+    "nivel": 8,
+    "tipo": "H",
+    "id": "i",
+    "pdf": 152,
+    "pagina": 150,
+    "texto": "Crear, seleccionar, usar y ajustar modelos simples, en forma colaborativa, para apoyar explicaciones de eventos frecuentes y regulares."
+  },
+  {
+    "nivel": 8,
+    "tipo": "H",
+    "id": "j",
+    "pdf": 152,
+    "pagina": 150,
+    "texto": "Examinar los resultados de una investigación científica* para plantear inferencias y conclusiones: • Determinando relaciones, tendencias y patrones de la variable en estudio. • Usando expresiones y operaciones matemáticas cuando sea pertinente, por ejemplo: proporciones, porcentaje, escalas, unidades, notación científica, frecuencias y medidas de tendencia central (promedio, mediana y moda)."
+  },
+  {
+    "nivel": 8,
+    "tipo": "H",
+    "id": "k",
+    "pdf": 153,
+    "pagina": 151,
+    "texto": "Evaluar la investigación científica* con el fin de perfeccionarla, considerando: • La validez y confiabilidad de los resultados. • La replicabilidad de los procedimientos. • Las posibles aplicaciones tecnológicas. • El desempeño personal y grupal."
+  },
+  {
+    "nivel": 8,
+    "tipo": "H",
+    "id": "l",
+    "pdf": 153,
+    "pagina": 151,
+    "texto": "Comunicar y explicar conocimientos provenientes de investigaciones científicas*, en forma oral y escrita, incluyendo tablas, gráficos, modelos y TIC."
+  },
+  {
+    "nivel": 8,
+    "tipo": "H",
+    "id": "m",
+    "pdf": 153,
+    "pagina": 151,
+    "texto": "Discutir en forma oral y escrita las ideas para diseñar una investigación científica*, las posibles aplicaciones y soluciones a problemas tecnológicos, las teorías, las predicciones y las conclusiones."
+  },
+  {
+    "nivel": 8,
+    "tipo": "OA",
+    "id": "1",
+    "pdf": 153,
+    "pagina": 151,
+    "texto": "Explicar que los modelos de la célula han evolucionado sobre la base de evidencias, como las aportadas por científicos como Hooke, Leeuwenhoek, Virchow, Schleiden y Schwann."
+  },
+  {
+    "nivel": 8,
+    "tipo": "OA",
+    "id": "2",
+    "pdf": 153,
+    "pagina": 151,
+    "texto": "Desarrollar modelos que expliquen la relación entre la función de una célula y sus partes, considerando: • Sus estructuras (núcleo, citoplasma, membrana celular, pared celular, vacuolas, mitocondria, cloroplastos, entre otras). • Células eucariontes (animal y vegetal) y procariontes. • Tipos celulares (como intestinal, muscular, nervioso, pancreático)."
+  },
+  {
+    "nivel": 8,
+    "tipo": "OA",
+    "id": "3",
+    "pdf": 153,
+    "pagina": 151,
+    "texto": "Explicar, por medio de la experimentación, los mecanismos de intercambio de partículas entre la célula (en animales y plantas) y su ambiente por difusión y osmosis."
+  },
+  {
+    "nivel": 8,
+    "tipo": "OA",
+    "id": "4",
+    "pdf": 153,
+    "pagina": 151,
+    "texto": "Crear modelos que expliquen que las plantas tienen estructuras especializadas para responder a estímulos del medioambiente, similares a las del cuerpo humano, considerando los procesos de transporte de sustancia e intercambio de gases."
+  },
+  {
+    "nivel": 8,
+    "tipo": "OA",
+    "id": "5",
+    "pdf": 154,
+    "pagina": 152,
+    "texto": "Explicar, basándose en evidencias, la interacción de sistemas del cuerpo humano organizados por estructuras especializadas que contribuyen a su equilibrio, considerando: • La digestión de los alimentos por medio de la acción de enzimas digestivas y su absorción o paso a la sangre. • El rol del sistema circulatorio en el transporte de sustancias como nutrientes, gases, desechos metabólicos y anticuerpos. • El proceso de ventilación pulmonar e intercambio gaseoso a nivel alveolar. • El rol del sistema excretor en relación con la filtración de la sangre, la regulación de la cantidad de agua en el cuerpo y la eliminación de desechos. • La prevención de enfermedades debido al consumo excesivo de sustancias, como tabaco, alcohol, grasas y sodio, que se relacionan con estos sistemas."
+  },
+  {
+    "nivel": 8,
+    "tipo": "OA",
+    "id": "6",
+    "pdf": 154,
+    "pagina": 152,
+    "texto": "Investigar experimentalmente y explicar las características de los nutrientes (carbohidratos, proteínas, grasas, vitaminas, minerales y agua) en los alimentos y sus efectos para la salud humana."
+  },
+  {
+    "nivel": 8,
+    "tipo": "OA",
+    "id": "7",
+    "pdf": 154,
+    "pagina": 152,
+    "texto": "Analizar y evaluar, basándose en evidencias, los factores que contribuyen a mantener un cuerpo saludable, proponiendo un plan que considere: • Una alimentación balanceada. • Un ejercicio físico regular. • Evitar consumo de alcohol, tabaco y drogas."
+  },
+  {
+    "nivel": 8,
+    "tipo": "OA",
+    "id": "8",
+    "pdf": 154,
+    "pagina": 152,
+    "texto": "Analizar las fuerzas eléctricas, considerando: • Los tipos de electricidad. • Los métodos de electrización (fricción, contacto e inducción). • La planificación, conducción y evaluación de experimentos para evidenciar las interacciones eléctricas. • La evaluación de los riesgos en la vida cotidiana y las posibles soluciones."
+  },
+  {
+    "nivel": 8,
+    "tipo": "OA",
+    "id": "9",
+    "pdf": 154,
+    "pagina": 152,
+    "texto": "Investigar, explicar y evaluar las tecnologías que permiten la generación de energía eléctrica, como ocurre en pilas o baterías, en paneles fotovoltaicos y en generadores (eólicos, hidroeléctricos o nucleares, entre otros)."
+  },
+  {
+    "nivel": 8,
+    "tipo": "OA",
+    "id": "10",
+    "pdf": 154,
+    "pagina": 152,
+    "texto": "Analizar un circuito eléctrico domiciliario y comparar experimentalmente los circuitos eléctricos, en serie y en paralelo, en relación con la: • Energía eléctrica. • Diferencia de potencial. • Intensidad de corriente. • Potencia eléctrica. • Resistencia eléctrica. • Eficiencia energética."
+  },
+  {
+    "nivel": 8,
+    "tipo": "OA",
+    "id": "11",
+    "pdf": 155,
+    "pagina": 153,
+    "texto": "Desarrollar modelos e investigaciones experimentales que expliquen el calor como un proceso de transferencia de energía térmica entre dos o más cuerpos que están a diferentes temperaturas, o entre una fuente térmica y un objeto, considerando: • Las formas en que se propaga (conducción, convección y radiación). • Los efectos que produce (cambio de temperatura, deformación y cambio de estado, entre otros). • La cantidad de calor cedida y absorbida en un proceso térmico. • Objetos tecnológicos que protegen de altas o bajas temperaturas a seres vivos y objetos. • Su diferencia con la temperatura (a nivel de sus partículas). • Mediciones de temperatura, usando termómetro y variadas escalas, como Celsius, Kelvin y Fahrenheit, entre otras."
+  },
+  {
+    "nivel": 8,
+    "tipo": "OA",
+    "id": "12",
+    "pdf": 155,
+    "pagina": 153,
+    "texto": "Investigar y analizar cómo ha evolucionado el conocimiento de la constitución de la materia, considerando los aportes y las evidencias de: • La teoría atómica de Dalton. • Los modelos atómicos desarrollados por Thomson, Rutherford y Bohr, entre otros."
+  },
+  {
+    "nivel": 8,
+    "tipo": "OA",
+    "id": "13",
+    "pdf": 155,
+    "pagina": 153,
+    "texto": "Desarrollar modelos que expliquen que la materia está constituida por átomos que interactúan, generando diversas partículas y sustancias."
+  },
+  {
+    "nivel": 8,
+    "tipo": "OA",
+    "id": "14",
+    "pdf": 155,
+    "pagina": 153,
+    "texto": "Usar la tabla periódica como un modelo para predecir las propiedades relativas de los elementos químicos basándose en los patrones de sus átomos, considerando: • El número atómico. • La masa atómica. • La conductividad eléctrica. • La conductividad térmica. • El brillo. • Los enlaces que se pueden formar."
+  },
+  {
+    "nivel": 8,
+    "tipo": "OA",
+    "id": "15",
+    "pdf": 155,
+    "pagina": 153,
+    "texto": "Investigar y argumentar, basándose en evidencias, que existen algunos elementos químicos más frecuentes en la Tierra que son comunes en los seres vivos y son soporte para la vida, como el carbono, el hidrógeno, el oxígeno y el nitrógeno."
+  },
+  {
+    "nivel": 8,
+    "tipo": "A",
+    "id": "A",
+    "pdf": 142,
+    "pagina": 140,
+    "texto": "Mostrar curiosidad, creatividad e interés por conocer y comprender los fenómenos del entorno natural y tecnológico, disfrutando del crecimiento intelectual que genera el conocimiento científico y valorando su importancia para el desarrollo de la sociedad."
+  },
+  {
+    "nivel": 8,
+    "tipo": "A",
+    "id": "B",
+    "pdf": 142,
+    "pagina": 140,
+    "texto": "Esforzarse y perseverar en el trabajo personal entendiendo que los logros se obtienen solo después de un trabajo riguroso, y que los datos empíricamente confiables se obtienen si se trabaja con precisión y orden."
+  },
+  {
+    "nivel": 8,
+    "tipo": "A",
+    "id": "C",
+    "pdf": 142,
+    "pagina": 140,
+    "texto": "Trabajar responsablemente en forma proactiva y colaborativa, considerando y respetando los variados aportes del equipo y manifestando disposición a entender los argumentos de otros en las soluciones a problemas científicos."
+  },
+  {
+    "nivel": 8,
+    "tipo": "A",
+    "id": "D",
+    "pdf": 142,
+    "pagina": 140,
+    "texto": "Manifestar una actitud de pensamiento crítico, buscando rigurosidad y replicabilidad de las evidencias para sustentar las respuestas, las soluciones o las hipótesis."
+  },
+  {
+    "nivel": 8,
+    "tipo": "A",
+    "id": "E",
+    "pdf": 142,
+    "pagina": 140,
+    "texto": "Usar de manera responsable y efectiva las tecnologías de la comunicación para favorecer las explicaciones científicas y el procesamiento de evidencias, dando crédito al trabajo de otros y respetando la propiedad y la privacidad de las personas."
+  },
+  {
+    "nivel": 8,
+    "tipo": "A",
+    "id": "F",
+    "pdf": 142,
+    "pagina": 140,
+    "texto": "Demostrar valoración y cuidado por la salud y la integridad de las personas, evitando conductas de riesgo, considerando medidas de seguridad y tomando conciencia de las implicancias éticas de los avances científicos y tecnológicos."
+  },
+  {
+    "nivel": 8,
+    "tipo": "A",
+    "id": "G",
+    "pdf": 142,
+    "pagina": 140,
+    "texto": "Reconocer la importancia del entorno natural y sus recursos, y manifestar conductas de cuidado y uso eficiente de los recursos naturales y energéticos en favor del desarrollo sustentable y la protección del ambiente."
+  },
+  {
+    "nivel": 8,
+    "tipo": "A",
+    "id": "H",
+    "pdf": 142,
+    "pagina": 140,
+    "texto": "Demostrar valoración e interés por los aportes de hombres y mujeres al conocimiento científico y reconocer que desde siempre los seres humanos han intentado comprender el mundo."
+  }
+];
+const $=s=>document.querySelector(s),norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+function render(){
+let q=norm($('#q').value),m=q.match(/^oa *0*([0-9]+)$/);
+let list=data.filter(r=>(!$('#n').value||r.nivel==$('#n').value)&&(!$('#t').value||r.tipo==$('#t').value)&&(m?r.tipo=='OA'&&r.id==m[1]:norm(r.texto+' '+r.tipo+' '+r.id).includes(q)));
+$('#count').textContent=list.length+(list.length===1?' resultado':' resultados');
+$('main').replaceChildren();
+for(let r of list){
+ let a=document.createElement('article');
+ for(let [tag,s] of [['h2',r.nivel+'° básico · '+({OA:'OA',H:'Habilidad',A:r.nivel<7?'Actitud interna':'Actitud'})[r.tipo]+' '+r.id],['p',r.texto],['small','Bases '+(r.nivel<7?'1° a 6° básico':'7° básico a 2° medio')+' · pág. '+r.pagina+' · PDF '+r.pdf]]){
+ let el=document.createElement(tag);el.textContent=s;a.append(el)}
+ $('main').append(a)}
+if(!list.length)$('main').textContent='Prueba otro curso, dimensión o término de búsqueda.'}
+document.querySelector('nav').oninput=render;render()
+const ideas=[
+ {
+  "ficha": "adaptive-hint-sequence-designer",
+  "decision": "Adaptar",
+  "modulo": "interactive-science",
+  "uso": "Dar una pista por intento y comprobar el requisito previo.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "ai-expertise-interrogation-designer",
+  "decision": "Adaptar",
+  "modulo": "science-didactics",
+  "uso": "Contrastar una explicación de IA solo en contenidos ya dominados.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "ai-facilitated-collaborative-learning-designer",
+  "decision": "Adaptar",
+  "modulo": "interactive-science",
+  "uso": "Rotar la verificación de datos y pedir una conclusión por persona.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "ai-feedback-design-principles",
+  "decision": "Incorporar",
+  "modulo": "assessment-design",
+  "uso": "Revisar si el comentario permite corregir una respuesta concreta.",
+  "fundamento": "EEF · retroalimentación"
+ },
+ {
+  "ficha": "ai-hallucination-fact-check-protocol",
+  "decision": "Adaptar",
+  "modulo": "educational-quality-review",
+  "uso": "Rastrear la afirmación hasta el estudio y dejar dudas abiertas.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "ai-learning-boundary-mapper",
+  "decision": "Adaptar",
+  "modulo": "assessment-design",
+  "uso": "Delimitar qué razonamiento debe demostrar el estudiante sin IA.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "ai-output-critical-audit-designer",
+  "decision": "Adaptar",
+  "modulo": "educational-quality-review",
+  "uso": "Marcar afirmaciones sin evidencia y cotejarlas con el texto.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "ai-socratic-dialogue-designer",
+  "decision": "Adaptar",
+  "modulo": "science-didactics",
+  "uso": "Pedir contraejemplos y revisar respuestas complacientes.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "cognitive-tutoring-architecture-designer",
+  "decision": "Reservar",
+  "modulo": "interactive-science",
+  "uso": "Reservar el tutor adaptativo hasta validar sus pasos con estudiantes.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "digital-worked-example-sequence",
+  "decision": "Incorporar",
+  "modulo": "learning-science",
+  "uso": "Alternar un cálculo de densidad resuelto y uno independiente.",
+  "fundamento": "IES"
+ },
+ {
+  "ficha": "disciplinary-ai-literacy-sequence-designer",
+  "decision": "Adaptar",
+  "modulo": "epa-planning",
+  "uso": "Distribuir la verificación de fuentes entre unidades.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "erroneous-example-designer",
+  "decision": "Adaptar",
+  "modulo": "science-didactics",
+  "uso": "Mostrar el error con su corrección y pedir una explicación nueva.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "individual-spacing-algorithm-explainer",
+  "decision": "Reservar",
+  "modulo": "learning-science",
+  "uso": "Evitar intervalos personalizados sin datos de recuperación.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "intelligent-tutoring-dialogue-designer",
+  "decision": "Adaptar",
+  "modulo": "interactive-science",
+  "uso": "Diseñar ramas por error sin prometer tutoría automática.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "learning-analytics-interpretation-guide",
+  "decision": "Adaptar",
+  "modulo": "educational-quality-review",
+  "uso": "Contrastar registros de uso con respuestas y omitir identificadores.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "metacognitive-monitoring-ai-contexts",
+  "decision": "Adaptar",
+  "modulo": "learning-science",
+  "uso": "Comparar la predicción propia con la sugerencia de IA.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "productive-failure-desirable-difficulty-designer",
+  "decision": "Adaptar",
+  "modulo": "science-didactics",
+  "uso": "Acotar la exploración inicial y cerrar con enseñanza explícita.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "prompt-literacy-sequence-designer",
+  "decision": "Reservar",
+  "modulo": "interactive-science",
+  "uso": "Posponer técnicas de prompts dependientes de una versión.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "self-explanation-prompt-designer",
+  "decision": "Incorporar",
+  "modulo": "learning-science",
+  "uso": "Preguntar por qué cambia una variable en un paso clave.",
+  "fundamento": "IES"
+ },
+ {
+  "ficha": "worked-example-to-problem-solving-transition-designer",
+  "decision": "Adaptar",
+  "modulo": "learning-science",
+  "uso": "Retirar un paso resuelto cuando el estudiante lo justifique.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "curriculum-knowledge-architecture-designer",
+  "decision": "Adaptar",
+  "modulo": "epa-planning",
+  "uso": "Ordenar conceptos por requisitos y revisar excepciones.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "elaborative-interrogation-generator",
+  "decision": "Incorporar",
+  "modulo": "learning-science",
+  "uso": "Preguntar por qué ocurre un cambio después de activar conocimientos.",
+  "fundamento": "IES"
+ },
+ {
+  "ficha": "formative-assessment-technique-selector",
+  "decision": "Adaptar",
+  "modulo": "assessment-design",
+  "uso": "Elegir respuesta simultánea según la decisión que se tomará.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "gap-analysis-from-student-work",
+  "decision": "Incorporar",
+  "modulo": "assessment-design",
+  "uso": "Citar el fragmento que evidencia la brecha antes de inferir su causa.",
+  "fundamento": "EEF · retroalimentación"
+ },
+ {
+  "ficha": "interleaving-unit-planner",
+  "decision": "Adaptar",
+  "modulo": "learning-science",
+  "uso": "Mezclar problemas ya practicados que exijan distinguir procedimientos.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "kud-knowledge-type-mapper",
+  "decision": "Adaptar",
+  "modulo": "epa-planning",
+  "uso": "Separar datos, relaciones y desempeños sin fragmentar el OA.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "learning-progression-builder",
+  "decision": "Adaptar",
+  "modulo": "epa-planning",
+  "uso": "Proponer una progresión y ajustarla con muestras del curso.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "lesson-opening-designer",
+  "decision": "Adaptar",
+  "modulo": "learning-science",
+  "uso": "Abrir con una pregunta de la sesión previa y corregirla.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "practice-problem-sequence-designer",
+  "decision": "Adaptar",
+  "modulo": "science-didactics",
+  "uso": "Practicar una variable por vez antes de combinar condiciones.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "project-brief-designer",
+  "decision": "Adaptar",
+  "modulo": "epa-planning",
+  "uso": "Definir un producto científico con hitos y evidencia individual.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "retrieval-practice-generator",
+  "decision": "Incorporar",
+  "modulo": "learning-science",
+  "uso": "Recuperar sin apuntes y contrastar con una clave revisada.",
+  "fundamento": "IES"
+ },
+ {
+  "ficha": "scope-and-sequence-designer",
+  "decision": "Adaptar",
+  "modulo": "epa-planning",
+  "uso": "Cartografiar los OA por sesión y distinguir cobertura parcial.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "spaced-practice-scheduler",
+  "decision": "Incorporar",
+  "modulo": "learning-science",
+  "uso": "Retomar una relación en otra sesión con datos distintos.",
+  "fundamento": "IES"
+ },
+ {
+  "ficha": "think-aloud-script-generator",
+  "decision": "Adaptar",
+  "modulo": "science-didactics",
+  "uso": "Modelar cómo se elige una escala al leer un gráfico.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "worked-example-fading-designer",
+  "decision": "Incorporar",
+  "modulo": "learning-science",
+  "uso": "Ocultar progresivamente pasos del ejemplo según el desempeño.",
+  "fundamento": "IES"
+ },
+ {
+  "ficha": "biophilic-learning-environment-designer",
+  "decision": "Reservar",
+  "modulo": "dua-pie",
+  "uso": "Evitar promesas de aprendizaje por decoración natural.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "cpa-sequence-designer",
+  "decision": "Adaptar",
+  "modulo": "scientific-visualization",
+  "uso": "Conectar un objeto, un esquema y un símbolo explicando sus límites.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "cross-cultural-task-validity-checker",
+  "decision": "Adaptar",
+  "modulo": "dua-pie",
+  "uso": "Revisar si la tarea exige experiencias culturales ajenas al OA.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "culturally-responsive-teaching-designer",
+  "decision": "Adaptar",
+  "modulo": "dua-pie",
+  "uso": "Consultar ejemplos locales antes de atribuir saberes a una comunidad.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "ecological-inquiry-anchor-designer",
+  "decision": "Adaptar",
+  "modulo": "science-didactics",
+  "uso": "Formular una pregunta medible sobre sombra en el patio.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "emergent-project-design-scaffold",
+  "decision": "Adaptar",
+  "modulo": "epa-planning",
+  "uso": "Acoger preguntas emergentes dentro del tiempo y OA acordados.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "experiential-learning-cycle-designer",
+  "decision": "Adaptar",
+  "modulo": "science-didactics",
+  "uso": "Pasar de la experiencia a una predicción contrastable.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "interdisciplinary-real-world-connection-mapper",
+  "decision": "Adaptar",
+  "modulo": "epa-planning",
+  "uso": "Precisar la evidencia que aporta cada asignatura.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "mixed-age-learning-task-designer",
+  "decision": "Adaptar",
+  "modulo": "dua-pie",
+  "uso": "Rotar la tutoría entre edades y comprobar comprensión individual.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "outdoor-learning-sequence-designer",
+  "decision": "Adaptar",
+  "modulo": "science-didactics",
+  "uso": "Prever un registro equivalente en aula si la salida resulta inviable.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "phenomenon-based-unit-anchor",
+  "decision": "Adaptar",
+  "modulo": "science-didactics",
+  "uso": "Anclar la unidad en un fenómeno que requiera explicación.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "place-based-inquiry-anchor",
+  "decision": "Adaptar",
+  "modulo": "science-didactics",
+  "uso": "Verificar datos locales antes de atribuir causas a la camanchaca.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "prepared-environment-designer",
+  "decision": "Adaptar",
+  "modulo": "dua-pie",
+  "uso": "Organizar materiales al alcance y evaluar autonomía observable.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "reggio-documentation-protocol",
+  "decision": "Adaptar",
+  "modulo": "marist-cornell",
+  "uso": "Documentar cambios de ideas con muestras anónimas.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "service-learning-project-designer",
+  "decision": "Adaptar",
+  "modulo": "marist-cornell",
+  "uso": "Confirmar una necesidad con la contraparte antes de definir el servicio.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "three-part-lesson-designer",
+  "decision": "Adaptar",
+  "modulo": "science-didactics",
+  "uso": "Distinguir reconocer un término de explicar el fenómeno.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "ubuntu-collective-knowledge-task-designer",
+  "decision": "Reservar",
+  "modulo": "marist-cornell",
+  "uso": "Evitar trasladar Ubuntu como receta sin su contexto cultural.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "uninterrupted-work-cycle-designer",
+  "decision": "Reservar",
+  "modulo": "epa-planning",
+  "uso": "Descartar bloques de tres horas en sesiones de 45 minutos.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "variation-theory-task-designer",
+  "decision": "Adaptar",
+  "modulo": "science-didactics",
+  "uso": "Comparar dos circuitos cambiando solo la continuidad del conductor.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "central-historical-question-evaluator",
+  "decision": "Adaptar",
+  "modulo": "science-storytelling",
+  "uso": "Plantear una pregunta histórica que los documentos permitan resolver.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "close-reading-skill-builder",
+  "decision": "Adaptar",
+  "modulo": "science-storytelling",
+  "uso": "Subrayar qué observó el autor y qué interpretó.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "contextualisation-skill-builder",
+  "decision": "Adaptar",
+  "modulo": "science-storytelling",
+  "uso": "Explicar qué instrumentos estaban disponibles en la época.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "corroboration-skill-builder",
+  "decision": "Adaptar",
+  "modulo": "educational-quality-review",
+  "uso": "Comprobar independencia entre dos relatos del mismo experimento.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "document-based-lesson-designer",
+  "decision": "Adaptar",
+  "modulo": "science-storytelling",
+  "uso": "Organizar una lectura guiada con documentos efectivamente disponibles.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "historical-document-set-curator",
+  "decision": "Adaptar",
+  "modulo": "science-storytelling",
+  "uso": "Revisar procedencia y permisos antes de incluir una fuente histórica.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "historical-source-adapter",
+  "decision": "Adaptar",
+  "modulo": "dua-pie",
+  "uso": "Señalar paráfrasis y preservar las condiciones del experimento.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "historical-thinking-assessment-designer",
+  "decision": "Adaptar",
+  "modulo": "assessment-design",
+  "uso": "Separar la crítica de fuentes de la precisión del modelo científico.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "historical-thinking-strategy-modelling-guide",
+  "decision": "Adaptar",
+  "modulo": "science-storytelling",
+  "uso": "Modelar cómo cambia una interpretación tras leer la fecha.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "sourcing-skill-builder",
+  "decision": "Adaptar",
+  "modulo": "educational-quality-review",
+  "uso": "Identificar autoría y propósito antes de valorar una fuente.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "agency-scaffold-generator",
+  "decision": "Adaptar",
+  "modulo": "dua-pie",
+  "uso": "Graduar las decisiones abiertas según la autonomía observada.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "awe-wonder-experience-designer",
+  "decision": "Adaptar",
+  "modulo": "science-storytelling",
+  "uso": "Usar una imagen sorprendente y recoger predicciones sin imponer emoción.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "belonging-classroom-culture-designer",
+  "decision": "Adaptar",
+  "modulo": "marist-cornell",
+  "uso": "Ofrecer participación por escrito antes de la discusión grupal.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "error-analysis-protocol",
+  "decision": "Incorporar",
+  "modulo": "assessment-design",
+  "uso": "Clasificar el error a partir de una respuesta y verificarlo con otra.",
+  "fundamento": "EEF · retroalimentación"
+ },
+ {
+  "ficha": "flow-state-condition-designer",
+  "decision": "Reservar",
+  "modulo": "science-gamification",
+  "uso": "Evitar inferir estado de flujo por tiempo de juego.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "goal-setting-protocol-designer",
+  "decision": "Adaptar",
+  "modulo": "marist-cornell",
+  "uso": "Formular una meta que pueda revisarse al cierre.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "implementation-intention-designer",
+  "decision": "Adaptar",
+  "modulo": "marist-cornell",
+  "uso": "Acordar qué hacer si los datos contradicen la predicción.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "metacognitive-prompt-library",
+  "decision": "Incorporar",
+  "modulo": "learning-science",
+  "uso": "Modelar cómo planificar, revisar y evaluar una explicación.",
+  "fundamento": "EEF · metacognición"
+ },
+ {
+  "ficha": "motivation-diagnostic-task-redesign",
+  "decision": "Adaptar",
+  "modulo": "dua-pie",
+  "uso": "Consultar al curso antes de atribuir falta de interés.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "perma-based-lesson-designer",
+  "decision": "Reservar",
+  "modulo": "marist-cornell",
+  "uso": "Reservar PERMA para un proyecto de bienestar solicitado.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "restorative-practice-protocol-designer",
+  "decision": "Reservar",
+  "modulo": "marist-cornell",
+  "uso": "Derivar conflictos complejos al equipo responsable de convivencia.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "ruler-emotional-literacy-sequence",
+  "decision": "Reservar",
+  "modulo": "marist-cornell",
+  "uso": "Evitar presentar una sesión aislada como programa RULER.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "self-efficacy-builder-sequence",
+  "decision": "Adaptar",
+  "modulo": "learning-science",
+  "uso": "Registrar un avance verificable entre dos intentos.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "self-regulation-scaffold-generator",
+  "decision": "Incorporar",
+  "modulo": "learning-science",
+  "uso": "Retirar la lista de control cuando ya se use la estrategia.",
+  "fundamento": "EEF · metacognición"
+ },
+ {
+  "ficha": "study-strategy-selector",
+  "decision": "Adaptar",
+  "modulo": "learning-science",
+  "uso": "Comparar recuerdo diferido tras dos formas de estudio.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "trauma-informed-practice-designer",
+  "decision": "Reservar",
+  "modulo": "dua-pie",
+  "uso": "Ofrecer previsibilidad sin explorar historias personales.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "udl-barrier-anticipator",
+  "decision": "Adaptar",
+  "modulo": "dua-pie",
+  "uso": "Anticipar barreras al interpretar etiquetas pequeñas.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "udl-lesson-auditor",
+  "decision": "Adaptar",
+  "modulo": "dua-pie",
+  "uso": "Recorrer cada consigna con y sin el apoyo previsto.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "udl-options-designer",
+  "decision": "Adaptar",
+  "modulo": "dua-pie",
+  "uso": "Permitir respuesta oral o dibujada con igual criterio de causalidad.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "wellbeing-learning-connection-mapper",
+  "decision": "Reservar",
+  "modulo": "marist-cornell",
+  "uso": "Evitar inferir bienestar a partir de resultados académicos.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "competency-framework-translator",
+  "decision": "Adaptar",
+  "modulo": "chile-curriculum",
+  "uso": "Conservar el texto original junto a la equivalencia propuesta.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "coverage-audit",
+  "decision": "Adaptar",
+  "modulo": "chile-curriculum",
+  "uso": "Distinguir OA mencionado, practicado y evaluado con evidencia.",
+  "fundamento": "Procedimiento sin sección de evidencia"
+ },
+ {
+  "ficha": "curriculum-crosswalk",
+  "decision": "Adaptar",
+  "modulo": "chile-curriculum",
+  "uso": "Cruzar documentos por desempeño y registrar vacíos.",
+  "fundamento": "Procedimiento sin sección de evidencia"
+ },
+ {
+  "ficha": "developmental-band-translator",
+  "decision": "Reservar",
+  "modulo": "chile-curriculum",
+  "uso": "Evitar equiparar tramos extranjeros con cursos chilenos automáticamente.",
+  "fundamento": "Procedimiento sin sección de evidencia"
+ },
+ {
+  "ficha": "instructional-coaching-conversation-guide",
+  "decision": "Adaptar",
+  "modulo": "educational-quality-review",
+  "uso": "Acordar una pregunta de observación entre pares.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "kud-chart-author",
+  "decision": "Adaptar",
+  "modulo": "epa-planning",
+  "uso": "Identificar el requisito para pasar de nombrar a explicar.",
+  "fundamento": "Procedimiento sin sección de evidencia"
+ },
+ {
+  "ficha": "lesson-observation-protocol-designer",
+  "decision": "Adaptar",
+  "modulo": "educational-quality-review",
+  "uso": "Registrar respuestas observadas sin generalizar desde una clase.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "lesson-study-cycle-designer",
+  "decision": "Adaptar",
+  "modulo": "educational-quality-review",
+  "uso": "Volver a enseñar una actividad tras revisar evidencia entre pares.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "panel-review",
+  "decision": "Adaptar",
+  "modulo": "educational-quality-review",
+  "uso": "Separar recomendaciones simuladas de revisión por especialistas reales.",
+  "fundamento": "Procedimiento sin sección de evidencia"
+ },
+ {
+  "ficha": "pedagogical-content-knowledge-developer",
+  "decision": "Adaptar",
+  "modulo": "science-didactics",
+  "uso": "Anticipar una idea alternativa y diseñar cómo comprobarla.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "professional-development-session-designer",
+  "decision": "Reservar",
+  "modulo": "epa-planning",
+  "uso": "Reservar la formación docente para encargos institucionales.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "reflective-practice-prompt-generator",
+  "decision": "Adaptar",
+  "modulo": "marist-cornell",
+  "uso": "Cerrar la bitácora con una decisión para la próxima sesión.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "teacher-inquiry-cycle-designer",
+  "decision": "Adaptar",
+  "modulo": "educational-quality-review",
+  "uso": "Comparar respuestas antes y después sin atribuir causalidad automática.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "technological-pedagogical-content-knowledge-developer",
+  "decision": "Adaptar",
+  "modulo": "interactive-science",
+  "uso": "Elegir una simulación solo si permite observar una relación relevante.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "academic-language-sentence-frame-generator",
+  "decision": "Adaptar",
+  "modulo": "dua-pie",
+  "uso": "Ofrecer un inicio de frase y retirarlo al ganar autonomía.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "argument-structure-scaffold-generator",
+  "decision": "Adaptar",
+  "modulo": "science-didactics",
+  "uso": "Vincular afirmación, dato y mecanismo que los conecta.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "critical-thinking-task-designer",
+  "decision": "Adaptar",
+  "modulo": "science-didactics",
+  "uso": "Pedir un dato que permita descartar una hipótesis rival.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "dialogic-teaching-move-generator",
+  "decision": "Adaptar",
+  "modulo": "science-didactics",
+  "uso": "Retomar la idea de un compañero y pedir evidencia.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "disciplinary-writing-scaffold",
+  "decision": "Adaptar",
+  "modulo": "science-didactics",
+  "uso": "Separar resultados e interpretación al escribir un informe.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "discussion-protocol-selector",
+  "decision": "Adaptar",
+  "modulo": "science-didactics",
+  "uso": "Seleccionar discusión por parejas si se buscan explicaciones individuales previas.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "hinge-question-designer",
+  "decision": "Adaptar",
+  "modulo": "assessment-design",
+  "uso": "Asociar cada distractor con una explicación y decidir cómo retomarla.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "language-demand-analyser",
+  "decision": "Adaptar",
+  "modulo": "dua-pie",
+  "uso": "Detectar si el obstáculo está en el verbo o en el concepto.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "media-literacy-deconstruction-protocol",
+  "decision": "Adaptar",
+  "modulo": "educational-quality-review",
+  "uso": "Comparar el titular con los datos y la escala del gráfico.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "perspective-taking-designer",
+  "decision": "Adaptar",
+  "modulo": "marist-cornell",
+  "uso": "Separar intereses de los actores y evidencia empírica.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "reading-comprehension-strategy-selector",
+  "decision": "Adaptar",
+  "modulo": "dua-pie",
+  "uso": "Modelar cómo leer conjuntamente el párrafo y la figura.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "scaffolded-task-modifier",
+  "decision": "Adaptar",
+  "modulo": "dua-pie",
+  "uso": "Simplificar la consigna conservando la inferencia científica.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "sheltered-instruction-lesson-modifier",
+  "decision": "Adaptar",
+  "modulo": "dua-pie",
+  "uso": "Combinar glosario visual y demostración sin asumir dominio lingüístico.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "socratic-questioning-sequence-generator",
+  "decision": "Adaptar",
+  "modulo": "science-didactics",
+  "uso": "Encadenar preguntas desde observación hasta mecanismo.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "source-credibility-evaluation-protocol",
+  "decision": "Adaptar",
+  "modulo": "educational-quality-review",
+  "uso": "Cotejar la fuente con otra independiente o entregar ambas impresas.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "text-complexity-analyser",
+  "decision": "Adaptar",
+  "modulo": "dua-pie",
+  "uso": "Revisar el fragmento real antes de adaptar su complejidad.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "vocabulary-tiering-tool",
+  "decision": "Adaptar",
+  "modulo": "dua-pie",
+  "uso": "Priorizar términos que cambian de significado en Ciencias.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "agency-circles-for-systems-action",
+  "decision": "Adaptar",
+  "modulo": "marist-cornell",
+  "uso": "Delimitar qué puede cambiar el curso y qué requiere autorización.",
+  "fundamento": "Marco de diseño"
+ },
+ {
+  "ficha": "aspirational-systems-iceberg",
+  "decision": "Reservar",
+  "modulo": "science-storytelling",
+  "uso": "Reservar el escenario deseado como hipótesis de diseño.",
+  "fundamento": "Marco de diseño"
+ },
+ {
+  "ficha": "assessment-design-orchestrator",
+  "decision": "Adaptar",
+  "modulo": "assessment-design",
+  "uso": "Elegir instrumento por evidencia requerida sin duplicar rúbricas.",
+  "fundamento": "Marco de diseño"
+ },
+ {
+  "ficha": "coherent-rubric-logic-builder",
+  "decision": "Adaptar",
+  "modulo": "assessment-design",
+  "uso": "Comprobar que cada nivel describe una diferencia observable.",
+  "fundamento": "Marco de diseño"
+ },
+ {
+  "ficha": "compassionate-systems-awareness-orchestrator",
+  "decision": "Reservar",
+  "modulo": "marist-cornell",
+  "uso": "Reservar la secuencia sistémica completa para solicitud expresa.",
+  "fundamento": "Marco de diseño"
+ },
+ {
+  "ficha": "developmental-band-system-designer",
+  "decision": "Reservar",
+  "modulo": "chile-curriculum",
+  "uso": "Evitar crear bandas paralelas a las Bases Curriculares.",
+  "fundamento": "Marco de diseño"
+ },
+ {
+  "ficha": "developmental-progression-synthesis",
+  "decision": "Adaptar",
+  "modulo": "epa-planning",
+  "uso": "Comparar la progresión propuesta con productos reales.",
+  "fundamento": "Marco de diseño"
+ },
+ {
+  "ficha": "dilemma-navigation-for-education-design",
+  "decision": "Adaptar",
+  "modulo": "marist-cornell",
+  "uso": "Distinguir un dilema genuino de un hecho científico establecido.",
+  "fundamento": "Marco de diseño"
+ },
+ {
+  "ficha": "dispositional-knowledge-assessment-designer",
+  "decision": "Reservar",
+  "modulo": "assessment-design",
+  "uso": "Evitar calificar rasgos personales desde una sola conducta.",
+  "fundamento": "Marco de diseño"
+ },
+ {
+  "ficha": "hexagon-complexity-mapper",
+  "decision": "Adaptar",
+  "modulo": "scientific-visualization",
+  "uso": "Rotular cada enlace del mapa como dato o hipótesis.",
+  "fundamento": "Marco de diseño"
+ },
+ {
+  "ficha": "inclusive-design-orchestrator",
+  "decision": "Adaptar",
+  "modulo": "dua-pie",
+  "uso": "Elegir un apoyo por barrera y comprobar su efecto en la tarea.",
+  "fundamento": "Marco de diseño"
+ },
+ {
+  "ficha": "ladder-of-inference-reflection",
+  "decision": "Adaptar",
+  "modulo": "marist-cornell",
+  "uso": "Distinguir lo visto de lo inferido antes de emitir un juicio.",
+  "fundamento": "Marco de diseño"
+ },
+ {
+  "ficha": "learning-target-authoring-guide",
+  "decision": "Adaptar",
+  "modulo": "epa-planning",
+  "uso": "Redactar una meta comprensible y mantener el OA como referencia.",
+  "fundamento": "Marco de diseño"
+ },
+ {
+  "ficha": "leverage-and-response-design",
+  "decision": "Adaptar",
+  "modulo": "science-didactics",
+  "uso": "Proponer un cambio en el sistema y explicitar efectos inciertos.",
+  "fundamento": "Marco de diseño"
+ },
+ {
+  "ficha": "mental-model-mapper",
+  "decision": "Adaptar",
+  "modulo": "science-didactics",
+  "uso": "Dibujar un modelo inicial y pedir al autor que lo interprete.",
+  "fundamento": "Marco de diseño"
+ },
+ {
+  "ficha": "multi-perspective-decision-wheel",
+  "decision": "Adaptar",
+  "modulo": "marist-cornell",
+  "uso": "Comparar alternativas con criterios y transparentar desacuerdos.",
+  "fundamento": "Marco de diseño"
+ },
+ {
+  "ficha": "place-based-curriculum-orchestrator",
+  "decision": "Adaptar",
+  "modulo": "epa-planning",
+  "uso": "Confirmar acceso y vínculo comunitario antes de planificar en terreno.",
+  "fundamento": "Marco de diseño"
+ },
+ {
+  "ficha": "regenerative-project-design-orchestrator",
+  "decision": "Adaptar",
+  "modulo": "marist-cornell",
+  "uso": "Acordar un indicador de impacto con la comunidad.",
+  "fundamento": "Marco de diseño"
+ },
+ {
+  "ficha": "scoping-for-transformative-learning-inquiry",
+  "decision": "Adaptar",
+  "modulo": "epa-planning",
+  "uso": "Acotar una indagación a datos y tiempos disponibles.",
+  "fundamento": "Marco de diseño"
+ },
+ {
+  "ficha": "seeds-regenerative-inquiry-cycle",
+  "decision": "Reservar",
+  "modulo": "epa-planning",
+  "uso": "Reservar SEEDS como marco de autor sin eficacia local comprobada.",
+  "fundamento": "Marco de diseño"
+ },
+ {
+  "ficha": "self-determined-project-design-protocol",
+  "decision": "Adaptar",
+  "modulo": "epa-planning",
+  "uso": "Negociar una pregunta elegida por el curso y un hito viable.",
+  "fundamento": "Marco de diseño"
+ },
+ {
+  "ficha": "single-point-rubric-designer",
+  "decision": "Adaptar",
+  "modulo": "assessment-design",
+  "uso": "Describir un criterio central y evidencias de mejora observables.",
+  "fundamento": "Marco de diseño"
+ },
+ {
+  "ficha": "systems-awareness-iceberg",
+  "decision": "Adaptar",
+  "modulo": "scientific-visualization",
+  "uso": "Separar eventos registrados de patrones y causas hipotéticas.",
+  "fundamento": "Marco de diseño"
+ },
+ {
+  "ficha": "systems-wellbeing-impact-mapper",
+  "decision": "Reservar",
+  "modulo": "marist-cornell",
+  "uso": "Evitar atribuir efectos de bienestar a un mapa simplificado.",
+  "fundamento": "Marco de diseño"
+ },
+ {
+  "ficha": "three-horizons-learning-transition-mapper",
+  "decision": "Reservar",
+  "modulo": "epa-planning",
+  "uso": "Reservar escenarios de largo plazo para planificación institucional.",
+  "fundamento": "Marco de diseño"
+ }
+];
+if(document.querySelector('details')?.addEventListener){
+ for(const name of [...new Set(ideas.map(x=>x.modulo))].sort())$('#mod').add(new Option(name,name))
+ function show(){
+ const matches=ideas.filter(r=>(!$('#dec').value||$('#dec').value===r.decision)&&(!$('#mod').value||$('#mod').value===r.modulo)&&norm(Object.values(r).join(' ')).includes(norm($('#idea').value)))
+ $('#total').textContent=matches.length+' de 140 fichas'
+ $('#cards').replaceChildren()
+ for(const r of matches){
+ const card=document.createElement('div')
+ for(const [tag,s] of [['small',r.decision+' · '+r.modulo],['p',r.uso],['small',r.fundamento+' · '+r.ficha]]){
+ const el=document.createElement(tag);el.textContent=s;card.append(el)}
+ $('#cards').append(card)}
+ }
+ $('details').oninput=show;show()
+}
+</script></html>

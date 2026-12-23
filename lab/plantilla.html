@@ -1,0 +1,45 @@
+<!doctype html><html lang="es-CL"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Un gas bajo presión · 7°</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1080px;padding:3%;font:18px/1.45 system-ui;color:#102e40;background:#f5f4ee}header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}header,b,small{color:#006962;font-weight:700}h1{font-size:clamp(30px,4vw,50px);line-height:1.04;margin:20px 0}main{display:grid;grid-template-columns:1fr 1.2fr;gap:4%;margin-bottom:18px}figure{margin:0;background:#103848;color:white;border-radius:22px;position:relative;padding:10px;text-align:center}canvas,svg{height:370px;width:100%}figcaption{font-size:15px;padding:5px}button{font:inherit;color:white;background:#006962;cursor:pointer;border:none;padding:10px 16px;border-radius:10px}button:disabled{opacity:.45;cursor:default}button.alt{background:#dbe6e5;color:#103848}input{width:100%;accent-color:#006962;height:34px}output{font-size:1.5em;font-weight:bold}article{background:white;border-radius:18px;padding:5%;margin-top:16px}p{margin:10px 0 18px}footer{border-top:1px solid #b6c9c9;padding-top:14px}summary{cursor:pointer;font-weight:bold;color:#006962}section{min-width:0}#msg{margin:14px 0}button:focus-visible{outline:4px solid #ec8841}@media(max-width:700px){main{display:block}canvas,svg{height:270px}figure{margin-bottom:15px}body{font-size:16px;padding:5%}}[hidden]{display:none}
+</style>
+<header>CIENCIAS NATURALES　 /　 7° BÁSICO <span>OA 13　·　Ley de Boyle</span></header>
+<h1 tabindex="-1" id="title"></h1>
+<main><figure><canvas hidden aria-label="Modelo de pistón. Arrastra para girar y usa la rueda para acercar."></canvas>
+<div id="flat"><svg viewBox="0 0 280 360" role="img" aria-label="Corte esquemático del cilindro y del gas confinado"><rect x="64" y="125" width="152" height="192" fill="none" stroke="white" stroke-width="4"/><rect id="gas" x="66" y="135" height="180" width="148" fill="#51cfbd"/><g id="rod"><path d="M140 15V135M106 15H174" stroke="#aecbd2" stroke-width="14"/><path d="M66 135H214" stroke="#ff9355" stroke-width="12"/></g></svg></div>
+<div id="view" hidden><button id="turn" class="alt">Girar</button> <button id="zoom" class="alt">Acercar</button> <button id="home" class="alt">Centrar</button></div><figcaption id="caption"></figcaption></figure>
+<section><small>GAS IDEAL　 /　 Temperatura y cantidad de gas constantes</small>
+<article><div class="row"><label for="v">Volumen</label><output id="vol"></output></div>
+<input type="range" min="20" max="60" step="5" value="60" id="v">
+<div class="row"><span>Presión absoluta</span><output id="press"></output></div></article>
+<div id="task"></div><div id="msg" role="status"></div>
+<details><summary>Cómo leer el modelo</summary><p>El disco naranja sella el gas. Cada anillo del cilindro 3D representa 10 mL. El color turquesa indica el espacio ocupado. Comparamos estados de equilibrio a la misma temperatura. El dibujo no está a escala.</p></details>
+</section></main>
+<footer><button id="back" class="alt">Anterior</button><button id="reset" class="alt">Reiniciar</button><b id="step"></b><button id="next">Siguiente →</button></footer>
+<script>
+const el=id=>document.getElementById(id)
+let i=0, log=[]
+const slides=[
+['¿Qué pasa si queda la mitad del espacio?','Imagina que tapas la salida de una jeringa y empujas el émbolo lentamente. Si el gas pasa de 60 a 30 mL, ¿qué presión esperas?',['50 kPa','100 kPa','200 kPa']],
+['Comprime el gas y compara','Mueve el control hasta 30 mL. Registra ese valor y otro diferente. ¿Cómo cambió la presión respecto de los 100 kPa iniciales?'],
+['¿Por qué sube la presión?','A igual temperatura, las partículas conservan su energía cinética media. En menos espacio chocan más veces por segundo contra cada unidad de superficie. Por eso aumenta la presión.'],
+['Pon a prueba tu explicación','Otro cilindro contiene gas a 120 kPa y 40 mL. Si se expande a 60 mL a igual temperatura, sin fugas, ¿qué presión tendrá?',['80 kPa','120 kPa','180 kPa']]]
+function update(){
+let v=+el('v').value,p=(6000/v).toLocaleString('es-CL',{maximumFractionDigits:1})
+el('vol').value=v+' mL';el('press').value=p+' kPa'
+el('gas').setAttribute('height',v*3);el('gas').setAttribute('y',315-v*3);el('rod').setAttribute('transform','translate(0 '+(180-v*3)+')')
+window.update3d?.(v)
+el('caption').textContent=i===3?'Modelo de referencia del primer cilindro':'Gas confinado · '+v+' mL a '+p+' kPa'
+}
+function render(){
+let [title,p,opts]=slides[i]
+el('title').textContent=title;el('step').textContent=(i+1)+' / 4';el('back').disabled=!i;el('next').disabled=i===3
+el('v').disabled=i!==1;el('v').value=i===2?30:60;update()
+el('task').innerHTML='<p>'+p+'</p><div class="row" id="buttons"></div>';el('msg').textContent=''
+for(let [j,o] of (opts||[]).entries()){
+let b=document.createElement('button');b.textContent=o;b.onclick=()=>el('msg').textContent=i===0?'Tu predicción fue '+o+'. Avanza para comprobarla.':j===0?'Correcto. 120 × 40 = 80 × 60. Explica qué ocurrió con los choques.':j===1?'El gas ocupa más espacio. ¿Cómo cambia la frecuencia de choques por unidad de área?':'La presión disminuye al aumentar el volumen. Divide 120 × 40 por 60.';el('buttons').append(b)}
+if(i===1){let b=document.createElement('button');b.textContent='Registrar';b.onclick=()=>{log=[...new Set([...log,el('vol').value+' → '+el('press').value])];el('msg').textContent=log.join(' · ')};el('buttons').append(b);el('msg').textContent=log.join(' · ')}
+if(i===2)el('msg').textContent='60 mL × 100 kPa = 30 mL × 200 kPa. El producto P × V se mantiene en 6 000 kPa·mL.'
+el('title').focus()
+}
+el('v').oninput=update;el('next').onclick=()=>{i++;render()};el('back').onclick=()=>{i--;render()};el('reset').onclick=()=>{i=0;log=[];window.reset3d?.();render()};render()
+</script><script>if(document.createElement("canvas").getContext("webgl2")){ /*THREE*/ }</script><!-- /*MIT*/ --></html>

@@ -1,0 +1,298 @@
+[
+  {
+    "meta": "Fundamentar una corrección al diario escolar sobre los cambios en la pubertad.",
+    "razon": "Separar el concepto, la descripción, la comparación y el límite de una inferencia.",
+    "clases": [
+      {
+        "oa": "CN06 OA 05",
+        "alcance": "Etapa y proceso",
+        "previo": "Crecimiento y etapa vital",
+        "habilidad": "Distinguir",
+        "objetivo": "Distinguir pubertad y adolescencia mediante testimonios ficticios con respeto por la privacidad.",
+        "nuevo": "Un mismo cambio puede pertenecer a ambos conceptos.",
+        "individual": "Ubica el crecimiento y la autonomía con una razón para cada uno.",
+        "recupera": "Diagnóstico de Crecimiento y etapa vital",
+        "uso": "Sitúa un ejemplo de crecimiento en la vida humana.",
+        "producto": "Dos círculos superpuestos",
+        "siguiente": "Dos círculos superpuestos",
+        "ajuste": "Si separa todo, superponer dos franjas y probar con sudoración.",
+        "aporte": "Delimita los términos del titular.",
+        "decision": "¿Sirven dos cajas excluyentes o dos círculos que se cruzan?",
+        "dato": "A los 12 años Ana crece y pide decidir su horario.",
+        "revision": "Reubica las dos pistas y defiende el modelo.",
+        "minutos": 90,
+        "tramos": {
+          "inicio": 10,
+          "desafio": 40,
+          "transicion": 5,
+          "individual": 20,
+          "revision": 15
+        },
+        "producciones": 1,
+        "cobertura": "parcial",
+        "tareas": [
+          {
+            "accion": "¿Sirven dos cajas excluyentes o dos círculos que se cruzan?",
+            "aporta": "Delimita los términos del titular."
+          }
+        ]
+      },
+      {
+        "oa": "CN06 OA 05",
+        "alcance": "Cambios corporales",
+        "previo": "Etapa y proceso",
+        "habilidad": "Describir",
+        "objetivo": "Describir cambios de la pubertad con esquemas respetuosos.",
+        "nuevo": "Distingue una estructura de lo que cambia.",
+        "individual": "Enuncia dos transformaciones indicando qué cambia y cómo.",
+        "recupera": "Dos círculos superpuestos",
+        "uso": "Añade una transformación a los círculos y explica su lugar.",
+        "producto": "Dos rótulos corregidos",
+        "siguiente": "Dos rótulos corregidos",
+        "ajuste": "Si solo nombra órganos, modelar vello y reintentar con voz.",
+        "aporte": "Aporta descripciones precisas al diario.",
+        "decision": "¿Qué rótulo permite reconocer un cambio?",
+        "dato": "Voz frente a voz que se vuelve más grave.",
+        "revision": "Mejora un rótulo que decía solo estatura.",
+        "minutos": 45,
+        "tramos": {
+          "inicio": 5,
+          "desafio": 19,
+          "transicion": 3,
+          "individual": 10,
+          "revision": 8
+        },
+        "producciones": 1,
+        "cobertura": "parcial",
+        "tareas": [
+          {
+            "accion": "¿Qué rótulo permite reconocer un cambio?",
+            "aporta": "Aporta descripciones precisas al diario."
+          }
+        ]
+      },
+      {
+        "oa": "CN06 OA 05",
+        "alcance": "Cambios compartidos y diferencias",
+        "previo": "Cambios físicos",
+        "habilidad": "Comparar",
+        "objetivo": "Comparar cambios de la pubertad mediante fuentes y casos con respeto.",
+        "nuevo": "Separa evidencia del relato y conocimiento general.",
+        "individual": "Señala un cambio común y contrasta dos cambios reproductivos con sus fuentes.",
+        "recupera": "Dos rótulos corregidos",
+        "uso": "Contrasta los rótulos con dos testimonios y determina qué se repite.",
+        "producto": "Tabla de afirmaciones y fuentes",
+        "siguiente": "Tabla de afirmaciones y fuentes",
+        "ajuste": "Si inventa datos, marcar lo dicho y probar con un caso omitido.",
+        "aporte": "Respalda la comparación publicada.",
+        "decision": "¿Qué afirmaciones publicaría el diario?",
+        "dato": "Ambos relatan vello axilar. Solo uno menciona su voz. Una ficha explica menstruación y producción de espermatozoides.",
+        "revision": "Reescribe una atribución individual como información general.",
+        "minutos": 90,
+        "tramos": {
+          "inicio": 10,
+          "desafio": 40,
+          "transicion": 5,
+          "individual": 20,
+          "revision": 15
+        },
+        "producciones": 1,
+        "cobertura": "parcial",
+        "tareas": [
+          {
+            "accion": "¿Qué afirmaciones publicaría el diario?",
+            "aporta": "Respalda la comparación publicada."
+          }
+        ]
+      },
+      {
+        "oa": "CN06 OA 05",
+        "alcance": "Ritmos y límites",
+        "previo": "Comparación y fuentes",
+        "habilidad": "Explicar",
+        "objetivo": "Explicar la variación del desarrollo con líneas temporales ficticias sin juzgar a otros.",
+        "nuevo": "Igual edad no fija una secuencia universal.",
+        "individual": "Refuta la regla de los doce años con dos datos y limita la conclusión sobre madurez.",
+        "recupera": "Tabla de afirmaciones y fuentes",
+        "uso": "Audita con la tabla qué conclusión se puede publicar.",
+        "producto": "Titular corregido",
+        "siguiente": "Transferencia de Titular corregido",
+        "ajuste": "Si confunde estatura con madurez, separar mediciones de conductas y probar con otro par.",
+        "aporte": "Justifica el titular completo.",
+        "decision": "¿Qué parte del titular debemos retirar?",
+        "dato": "A los 12 la voz de Tomás ya cambió y la de Gabriel aún no.",
+        "revision": "Aplica la regla a otra pareja y decide qué información falta.",
+        "minutos": 45,
+        "tramos": {
+          "inicio": 5,
+          "desafio": 19,
+          "transicion": 3,
+          "individual": 10,
+          "revision": 8
+        },
+        "producciones": 1,
+        "cobertura": "parcial",
+        "tareas": [
+          {
+            "accion": "¿Qué parte del titular debemos retirar?",
+            "aporta": "Justifica el titular completo."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "meta": "Justificar la elección de un material para un circuito.",
+    "razon": "Primero validar la conexión y después clasificar materiales.",
+    "clases": [
+      {
+        "oa": "CN05 OA 10",
+        "alcance": "Control de contacto",
+        "previo": "Circuito cerrado",
+        "habilidad": "Identificar",
+        "objetivo": "Identificar una falla de contacto con datos simulados.",
+        "nuevo": "Una luz apagada admite más de una causa.",
+        "individual": "Elige un control y predice qué pasaría si falla el contacto.",
+        "recupera": "Diagnóstico de Circuito cerrado",
+        "uso": "Dibuja dónde cerrar el circuito.",
+        "producto": "Control con cobre",
+        "siguiente": "Control con cobre",
+        "ajuste": "Si culpa al material, cambiar el contacto y repetir con aluminio.",
+        "aporte": "Evita falsos negativos.",
+        "decision": "¿Descartar la muestra o revisar la conexión?",
+        "dato": "Con cobre suelto la lámpara se apaga y al ajustar enciende.",
+        "revision": "Revisa el diagnóstico con contacto firme.",
+        "minutos": 45,
+        "tramos": {
+          "inicio": 5,
+          "desafio": 19,
+          "transicion": 3,
+          "individual": 10,
+          "revision": 8
+        },
+        "producciones": 1,
+        "cobertura": "parcial",
+        "tareas": [
+          {
+            "accion": "¿Descartar la muestra o revisar la conexión?",
+            "aporta": "Evita falsos negativos."
+          }
+        ]
+      },
+      {
+        "oa": "CN05 OA 10",
+        "alcance": "Clasificación",
+        "previo": "Control positivo",
+        "habilidad": "Clasificar",
+        "objetivo": "Clasificar muestras según datos del probador.",
+        "nuevo": "Un control permite interpretar una lectura.",
+        "individual": "Agrupa dos muestras y justifica con el control.",
+        "recupera": "Control con cobre",
+        "uso": "Usa el control con cobre para validar la serie de datos.",
+        "producto": "Tabla de muestras",
+        "siguiente": "Transferencia de Tabla de muestras",
+        "ajuste": "Si decide por brillo, contrastar plástico brillante y metal mate y repetir.",
+        "aporte": "Sustenta la elección de material.",
+        "decision": "¿Qué muestra usar como puente?",
+        "dato": "Datos simulados con buen contacto. Aluminio enciende y plástico no.",
+        "revision": "Contrasta la regla con goma seca que no enciende.",
+        "minutos": 45,
+        "tramos": {
+          "inicio": 5,
+          "desafio": 19,
+          "transicion": 3,
+          "individual": 10,
+          "revision": 8
+        },
+        "producciones": 1,
+        "cobertura": "parcial",
+        "tareas": [
+          {
+            "accion": "¿Qué muestra usar como puente?",
+            "aporta": "Sustenta la elección de material."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "meta": "Predecir la presión de un gas ideal sin fugas a temperatura constante.",
+    "razon": "Comparar dos reglas con una predicción reservada antes de abordar otras variables.",
+    "clases": [
+      {
+        "oa": "CN07 OA 13",
+        "alcance": "Presión y volumen",
+        "previo": "Leer una tabla",
+        "habilidad": "Predecir",
+        "objetivo": "Predecir la presión mediante modelos rivales.",
+        "nuevo": "Distingue incremento fijo de producto constante.",
+        "individual": "Anticipa la presión a 20 mL y muestra el cálculo.",
+        "recupera": "Diagnóstico de Leer una tabla",
+        "uso": "Recupera la lectura de presión y volumen.",
+        "producto": "Predicción con unidades",
+        "siguiente": "Transferencia de Predicción con unidades",
+        "ajuste": "Si suma siempre 50, comparar productos y probar a 30 mL.",
+        "aporte": "Descarta una regla con datos.",
+        "decision": "¿Sumar 50 kPa por cada reducción de 20 mL o conservar PV?",
+        "dato": "Datos simulados de 60 mL a 100 kPa y 40 mL a 150 kPa.",
+        "revision": "Revela 300 kPa a 20 mL y revisa la regla.",
+        "minutos": 45,
+        "tramos": {
+          "inicio": 5,
+          "desafio": 19,
+          "transicion": 3,
+          "individual": 10,
+          "revision": 8
+        },
+        "producciones": 1,
+        "cobertura": "parcial",
+        "tareas": [
+          {
+            "accion": "¿Sumar 50 kPa por cada reducción de 20 mL o conservar PV?",
+            "aporta": "Descarta una regla con datos."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "meta": "Interpretar mediciones en circuitos.",
+    "razon": "Separar el análisis de corriente de la comparación posterior de conexiones.",
+    "clases": [
+      {
+        "oa": "CN08 OA 10",
+        "alcance": "Corriente en serie",
+        "previo": "Lazo cerrado",
+        "habilidad": "Interpretar",
+        "objetivo": "Interpretar lecturas simuladas en una rama en régimen estable.",
+        "nuevo": "Una lámpara transfiere energía sin agotar la corriente.",
+        "individual": "Descarta la pérdida de corriente citando ambas mediciones.",
+        "recupera": "Diagnóstico de Lazo cerrado",
+        "uso": "Traza un lazo en un esquema.",
+        "producto": "Diagrama anotado",
+        "siguiente": "Transferencia de Diagrama anotado",
+        "ajuste": "Si usa el brillo, señalar amperímetros y repetir con 0,15 A.",
+        "aporte": "Distingue corriente y energía.",
+        "decision": "¿Qué medida permitiría comprobar si sale menos corriente?",
+        "dato": "Antes y después se registran 0,20 A en la misma rama.",
+        "revision": "Revisa el dibujo al conocer la segunda lectura.",
+        "minutos": 45,
+        "tramos": {
+          "inicio": 5,
+          "desafio": 19,
+          "transicion": 3,
+          "individual": 10,
+          "revision": 8
+        },
+        "producciones": 1,
+        "cobertura": "parcial",
+        "tareas": [
+          {
+            "accion": "¿Qué medida permitiría comprobar si sale menos corriente?",
+            "aporta": "Distingue corriente y energía."
+          }
+        ]
+      }
+    ]
+  }
+]

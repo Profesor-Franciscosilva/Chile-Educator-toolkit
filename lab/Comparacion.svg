@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="titulo descripcion">
+<title id="titulo">Ley de Boyle</title><desc id="descripcion">El mismo gas a temperatura constante ocupa primero 60 mL a 100 kPa y después 30 mL a 200 kPa.</desc>
+<rect width="960" height="540" fill="#f6f4ec"/>
+<g fill="#103848" text-anchor="middle" font-family="sans-serif" font-size="25">
+<text x="480" y="60" font-weight="bold" font-size="38">¿Qué cambia al bajar el émbolo?</text>
+<text x="480" y="101">Misma cantidad de gas ideal y misma temperatura</text>
+<path fill="#68cebf" d="M170 180h180v180H170zM610 270h180v90H610z"/>
+<path stroke="#103848" stroke-width="5" fill="none" d="M170 145V360H350V145M610 145V360H790V145"/>
+<path stroke="#476774" stroke-width="16" d="M260 130V180M700 130V270"/>
+<path stroke="#de661b" stroke-width="14" d="M174 180H346M614 270H786"/>
+<path fill="#103848" d="M425 253h75v-15l34 22-34 22v-15h-75z"/>
+<text x="260" y="407" font-weight="bold">60 mL · 100 kPa</text><text x="700" y="407" font-weight="bold">30 mL · 200 kPa</text>
+<text x="480" y="468">Presión absoluta × volumen = 6 000 kPa·mL</text>
+<text x="480" y="510" font-size="18">El área coloreada representa el gas confinado. Esquema sin escala física.</text></g></svg>

@@ -1,0 +1,560 @@
+{
+  "CN05 OA 01": {
+    "base": "MO",
+    "alterna": "PO",
+    "reto": "¿Qué nivel falta entre célula y órgano?",
+    "papel": "Ordena dibujos de célula muscular, tejido y corazón. Justifica el enlace.",
+    "cambio": "¿Una bacteria necesita tejidos para vivir?",
+    "practica": false,
+    "evidencia": "Ordena célula, tejido y órgano y explica qué relación representa cada paso."
+  },
+  "CN05 OA 02": {
+    "base": "MO",
+    "alterna": "PO",
+    "reto": "¿En qué tramo se absorbe la mayor parte de los nutrientes?",
+    "papel": "Traza el recorrido de pan y nutrientes en dos colores o tipos de línea.",
+    "cambio": "¿Por qué el pan entero no llega a la sangre?",
+    "practica": false,
+    "evidencia": "Traza el paso de un nutriente a la sangre y distingue absorción de desplazamiento del alimento."
+  },
+  "CN05 OA 03": {
+    "base": "MO",
+    "alterna": "PO",
+    "reto": "¿Dónde cambia de recorrido el oxígeno?",
+    "papel": "Dibuja flechas entre alvéolo y capilar para dos gases.",
+    "cambio": "Invierte una flecha y explica qué falla.",
+    "practica": false,
+    "evidencia": "Señala el sentido de paso del oxígeno y del dióxido de carbono a través de la superficie de intercambio."
+  },
+  "CN05 OA 04": {
+    "base": "CO",
+    "alterna": "MO",
+    "reto": "¿Qué transporta la sangre en cada dirección?",
+    "papel": "Combina tarjetas de oxígeno, nutrientes y desechos en una ruta.",
+    "cambio": "Añade un músculo activo a la ruta.",
+    "practica": false,
+    "evidencia": "Reconstruye una ruta de ida y otra de retorno indicando qué sustancia se transporta."
+  },
+  "CN05 OA 05": {
+    "base": "CA",
+    "alterna": "AR",
+    "reto": "¿Qué información falta para comparar dos menús?",
+    "papel": "Contrasta registros ficticios con igual variedad y distinta frecuencia.",
+    "cambio": "Revisa la conclusión si faltan tamaños de porción.",
+    "practica": false,
+    "evidencia": "Distingue variedad de frecuencia y señala un dato ausente antes de recomendar un cambio."
+  },
+  "CN05 OA 06": {
+    "base": "AR",
+    "alterna": "CA",
+    "reto": "¿Qué afirmación sobre humo ajeno respalda cada fuente?",
+    "papel": "Subraya el efecto y la población en dos extractos atribuidos.",
+    "cambio": "Descarta una afirmación que exceda las fuentes.",
+    "practica": false,
+    "evidencia": "Sostiene una afirmación sobre exposición al humo citando el alcance de la fuente."
+  },
+  "CN05 OA 07": {
+    "base": "CA",
+    "alterna": "AR",
+    "reto": "¿Basta el nombre de un grupo para juzgar su efecto?",
+    "papel": "Compara fichas publicadas de bacterias beneficiosas y perjudiciales.",
+    "cambio": "¿Qué dato pedirías para clasificar otro ejemplo?",
+    "practica": false,
+    "evidencia": "Compara dos efectos de bacterias documentados sin generalizar a todo el grupo."
+  },
+  "CN05 OA 08": {
+    "base": "FE",
+    "alterna": "CC",
+    "reto": "¿Puede una lámpara producir dos efectos a la vez?",
+    "papel": "Separa en un dibujo entrada eléctrica y salidas de luz y energía térmica.",
+    "cambio": "Revisa la representación para un ventilador.",
+    "practica": true,
+    "evidencia": "Representa dos salidas energéticas de una lámpara y su origen común."
+  },
+  "CN05 OA 09": {
+    "base": "PR",
+    "alterna": "PB",
+    "reto": "¿Dónde interrumpir el camino para controlar la luz?",
+    "papel": "Marca dos puntos posibles en un circuito simple dibujado.",
+    "cambio": "Predice qué sucede al mover el interruptor dentro del mismo lazo.",
+    "practica": true,
+    "evidencia": "Predice qué interruptor interrumpirá el lazo y justifica el recorrido."
+  },
+  "CN05 OA 10": {
+    "base": "IN",
+    "alterna": "EX",
+    "reto": "¿La muestra aísla o falla el contacto?",
+    "papel": "Interpreta una tabla con cobre como control antes y después de cada prueba.",
+    "cambio": "Revisa la serie si el control final no enciende.",
+    "practica": true,
+    "evidencia": "Distingue aislamiento de falla de contacto usando el control con cobre."
+  },
+  "CN05 OA 11": {
+    "base": "PB",
+    "alterna": "CA",
+    "reto": "¿Cómo ahorrar manteniendo iluminadas las zonas de trabajo?",
+    "papel": "Compara dos horarios de uso de lámparas iguales y marca horas evitables.",
+    "cambio": "Recalcula la elección si cambia la jornada.",
+    "practica": false,
+    "evidencia": "Defiende un horario con menos horas de consumo que conserve la iluminación necesaria."
+  },
+  "CN05 OA 12": {
+    "base": "EX",
+    "alterna": "MO",
+    "reto": "¿Qué parte del agua total es dulce y accesible?",
+    "papel": "Dibuja una fracción dentro de otra e identifica cada denominador.",
+    "cambio": "¿Qué cambia si el total de referencia es solo el agua dulce?",
+    "practica": false,
+    "evidencia": "Explica por qué la fracción de agua dulce no indica por sí sola la cantidad disponible."
+  },
+  "CN05 OA 13": {
+    "base": "IN",
+    "alterna": "EX",
+    "reto": "¿Alcanza una observación superficial para describir el fondo?",
+    "papel": "Cruza perfiles de profundidad con datos de luz y temperatura.",
+    "cambio": "Compara un segundo perfil sin extrapolar más allá de los datos.",
+    "practica": false,
+    "evidencia": "Cita dos puntos de un perfil y delimita qué puede afirmarse sobre la profundidad."
+  },
+  "CN05 OA 14": {
+    "base": "PY",
+    "alterna": "PB",
+    "reto": "¿Cómo distinguir una ribera limpia de una mejora persistente?",
+    "papel": "Contrasta registros de residuos antes, después y una semana más tarde.",
+    "cambio": "Elige un indicador que permita evaluar otra intervención.",
+    "practica": false,
+    "evidencia": "Propone un indicador y un plazo que distingan una limpieza puntual de una mejora sostenida."
+  },
+  "CN06 OA 01": {
+    "base": "IN",
+    "alterna": "EX",
+    "reto": "¿Cómo aislar el efecto de la luz sobre una planta?",
+    "papel": "Selecciona dos grupos comparables de un diseño dibujado y señala el control.",
+    "cambio": "Detecta el problema si también varía el riego.",
+    "practica": true,
+    "evidencia": "Selecciona dos condiciones que difieran solo en luz y explica qué falta medir para estudiar fotosíntesis."
+  },
+  "CN06 OA 02": {
+    "base": "MO",
+    "alterna": "PO",
+    "reto": "¿Hacia dónde se transfiere la energía al alimentarse?",
+    "papel": "Dibuja una flecha desde el alimento al consumidor y escribe su significado.",
+    "cambio": "Añade un organismo que use dos fuentes de alimento.",
+    "practica": false,
+    "evidencia": "Corrige una flecha y justifica su sentido con la transferencia entre organismos."
+  },
+  "CN06 OA 03": {
+    "base": "CA",
+    "alterna": "AR",
+    "reto": "¿Qué consecuencias puede tener la extracción de un depredador?",
+    "papel": "Tacha una especie en una red y busca dos rutas afectadas.",
+    "cambio": "Revisa el pronóstico si existe otra presa.",
+    "practica": false,
+    "evidencia": "Sigue dos relaciones de la red y señala una condición que cambiaría la predicción."
+  },
+  "CN06 OA 04": {
+    "base": "EX",
+    "alterna": "MO",
+    "reto": "¿Qué estructura produce gametos y cuál los transporta?",
+    "papel": "Empareja estructuras y funciones en dos esquemas anatómicos.",
+    "cambio": "Corrige un intercambio entre ovario y oviducto.",
+    "practica": false,
+    "evidencia": "Relaciona una estructura productora y otra de transporte con sus funciones."
+  },
+  "CN06 OA 05": {
+    "base": "CA",
+    "alterna": "AR",
+    "reto": "¿Se puede publicar que a Emilia no le ha cambiado la voz?",
+    "papel": "Distingue lo dicho de lo omitido en dos relatos ficticios. Usa una ficha para comparar cambios reproductivos.",
+    "cambio": "Al cambiar «no se menciona» por «aún no ocurre», ¿qué conclusión cambia?",
+    "practica": false,
+    "evidencia": "Compara un cambio compartido y una diferencia reproductiva con sus fuentes sin atribuir cambios no declarados."
+  },
+  "CN06 OA 06": {
+    "base": "PB",
+    "alterna": "CA",
+    "reto": "¿Qué medidas de autocuidado elegir después de actividad física?",
+    "papel": "Contrasta dos rutinas ficticias y justifica una medida de higiene y su utilidad.",
+    "cambio": "Adapta la propuesta a otra rutina de actividad física.",
+    "practica": false,
+    "evidencia": "Distingue un beneficio del movimiento y otro de la higiene en la rutina."
+  },
+  "CN06 OA 07": {
+    "base": "AR",
+    "alterna": "CA",
+    "reto": "¿Qué mensaje de prevención está respaldado por información científica?",
+    "papel": "Relaciona efecto documentado, fuente y conducta protectora en un caso ficticio.",
+    "cambio": "Ajusta el mensaje frente a una presión de grupo distinta.",
+    "practica": false,
+    "evidencia": "Vincula un efecto documentado con una acción protectora pertinente."
+  },
+  "CN06 OA 08": {
+    "base": "FE",
+    "alterna": "CC",
+    "reto": "¿Qué permite que una bicicleta cambie de velocidad?",
+    "papel": "Dibuja la cadena de transferencias desde el ciclista hasta la rueda.",
+    "cambio": "¿Dónde se transfiere energía al frenar?",
+    "practica": false,
+    "evidencia": "Explica una transformación de energía desde el ciclista hasta el movimiento."
+  },
+  "CN06 OA 09": {
+    "base": "PO",
+    "alterna": "IN",
+    "reto": "¿Qué cambiará al sombrear parcialmente el panel?",
+    "papel": "Compara registros de un motor con la misma carga y distinta iluminación.",
+    "cambio": "Descarta una prueba donde también cambió el motor.",
+    "practica": true,
+    "evidencia": "Cita dos resultados comparables y distingue iluminación de cambio de carga."
+  },
+  "CN06 OA 10": {
+    "base": "IN",
+    "alterna": "EX",
+    "reto": "¿En qué sentido se transfiere energía entre dos cuerpos?",
+    "papel": "Traza dos series de temperaturas del mismo intervalo y marca el sentido de transferencia.",
+    "cambio": "Predice el cambio si se invierten las temperaturas iniciales.",
+    "practica": true,
+    "evidencia": "Usa las temperaturas iniciales para justificar el sentido de la transferencia."
+  },
+  "CN06 OA 11": {
+    "base": "PB",
+    "alterna": "CA",
+    "reto": "¿Qué fuente usar en Tarapacá si se necesita energía de noche?",
+    "papel": "Contrasta disponibilidad, renovación y almacenamiento en dos fichas.",
+    "cambio": "Revisa la decisión si se incorpora almacenamiento.",
+    "practica": false,
+    "evidencia": "Distingue renovabilidad de disponibilidad y justifica una condición de uso nocturno."
+  },
+  "CN06 OA 12": {
+    "base": "MO",
+    "alterna": "PO",
+    "reto": "¿Qué cambia al comprimir el aire de un recipiente cerrado?",
+    "papel": "Redibuja el mismo número de partículas móviles en menor volumen.",
+    "cambio": "Detecta el error de un dibujo que encoge las partículas.",
+    "practica": false,
+    "evidencia": "Conserva las partículas y modifica las distancias entre ellas en un recipiente cerrado."
+  },
+  "CN06 OA 13": {
+    "base": "FE",
+    "alterna": "CC",
+    "reto": "¿De dónde proceden las gotas exteriores de un vaso frío?",
+    "papel": "Contrasta dibujos de dos vasos cerrados, uno frío y otro a temperatura ambiente.",
+    "cambio": "Predice el resultado si el aire está más seco.",
+    "practica": true,
+    "evidencia": "Explica la condensación exterior con una comparación entre vasos."
+  },
+  "CN06 OA 14": {
+    "base": "CC",
+    "alterna": "MO",
+    "reto": "¿Sentir más frío significa tener menor temperatura?",
+    "papel": "Contrasta sensaciones anticipadas con dos lecturas iguales de metal y madera.",
+    "cambio": "¿Qué ocurre si ambos materiales están más calientes que la mano?",
+    "practica": false,
+    "evidencia": "Distingue temperatura medida de sensación térmica mediante dos datos."
+  },
+  "CN06 OA 15": {
+    "base": "EX",
+    "alterna": "MO",
+    "reto": "¿Una meseta significa que dejó de entrar energía?",
+    "papel": "Lee dos puntos de una curva de ebullición a presión constante y marca el intervalo.",
+    "cambio": "Interpreta una meseta de solidificación de agua pura.",
+    "practica": true,
+    "evidencia": "Cita un intervalo de temperatura estable y explica el destino de la energía durante el cambio de estado."
+  },
+  "CN06 OA 16": {
+    "base": "MO",
+    "alterna": "PO",
+    "reto": "¿Una lluvia pertenece a una sola capa terrestre?",
+    "papel": "Dibuja un recorrido del agua que conecte aire, suelo y cuerpos de agua.",
+    "cambio": "Añade una fuente de contaminación y rastrea una consecuencia.",
+    "practica": false,
+    "evidencia": "Relaciona dos capas con el movimiento del agua y una condición para la vida."
+  },
+  "CN06 OA 17": {
+    "base": "IN",
+    "alterna": "EX",
+    "reto": "¿Qué comparación permite juzgar el drenaje de dos suelos?",
+    "papel": "Compara volúmenes recogidos con igual tiempo, cantidad de agua y tamaño de muestra.",
+    "cambio": "Rechaza un ensayo con tiempos distintos.",
+    "practica": true,
+    "evidencia": "Compara el drenaje con una variable controlada y detecta una comparación inválida."
+  },
+  "CN06 OA 18": {
+    "base": "PR",
+    "alterna": "PB",
+    "reto": "¿Cómo reducir la pérdida de suelo en una pendiente?",
+    "papel": "Dibuja dos pendientes con igual inclinación y lluvia, variando cobertura.",
+    "cambio": "¿Cómo medirías el efecto si cambiara la inclinación?",
+    "practica": false,
+    "evidencia": "Propone una protección y una medida de la cantidad de suelo arrastrado."
+  },
+  "CN07 OA 01": {
+    "base": "CA",
+    "alterna": "AR",
+    "reto": "¿Qué dimensiones intervienen en una decisión sobre privacidad?",
+    "papel": "Clasifica pistas biológicas, afectivas y sociales de un relato ficticio sin exponer al curso.",
+    "cambio": "Reformula una respuesta que ignore los límites personales.",
+    "practica": false,
+    "evidencia": "Relaciona dos dimensiones y justifica una conducta que respete la privacidad."
+  },
+  "CN07 OA 02": {
+    "base": "MO",
+    "alterna": "PO",
+    "reto": "¿Qué procesos son distintos en un ciclo menstrual y una fecundación?",
+    "papel": "Organiza tarjetas de ovulación, fecundación posible e implantación sin fijar fechas universales.",
+    "cambio": "Corrige una secuencia que sitúa la fecundación en el útero.",
+    "practica": false,
+    "evidencia": "Distingue ovulación, fecundación e implantación sin asignar un día universal."
+  },
+  "CN07 OA 03": {
+    "base": "AR",
+    "alterna": "CA",
+    "reto": "¿La ausencia de síntomas basta para descartar una infección?",
+    "papel": "Contrasta fichas sanitarias publicadas y separa signos posibles de vías de transmisión.",
+    "cambio": "Corrige un mensaje preventivo sin diagnosticar a nadie.",
+    "practica": false,
+    "evidencia": "Corrige una inferencia sobre ausencia de síntomas citando una fuente."
+  },
+  "CN07 OA 04": {
+    "base": "MO",
+    "alterna": "PO",
+    "reto": "¿Qué cambia si se altera una barrera externa?",
+    "papel": "Representa con flechas la colaboración de piel y respuestas internas.",
+    "cambio": "Añade la memoria inmunitaria al explicar un segundo encuentro.",
+    "practica": false,
+    "evidencia": "Explica qué respuestas siguen disponibles al alterarse una barrera."
+  },
+  "CN07 OA 05": {
+    "base": "CO",
+    "alterna": "MO",
+    "reto": "¿Qué rasgo separa una bacteria de un virus?",
+    "papel": "Combina esquemas publicados de virus, bacteria y hongo con tarjetas de organización celular.",
+    "cambio": "Justifica por qué el tamaño aislado no basta.",
+    "practica": false,
+    "evidencia": "Distingue una entidad acelular de dos organismos celulares con evidencias estructurales."
+  },
+  "CN07 OA 06": {
+    "base": "CA",
+    "alterna": "AR",
+    "reto": "¿Qué aporta un microorganismo al producto final?",
+    "papel": "Vincula organismo, transformación y uso en dos fuentes documentales.",
+    "cambio": "Distingue la función del microorganismo de la del producto.",
+    "practica": false,
+    "evidencia": "Vincula un microorganismo con la transformación que produce y su utilidad."
+  },
+  "CN07 OA 07": {
+    "base": "IN",
+    "alterna": "EX",
+    "reto": "¿Cómo aislar el efecto de la superficie en el frenado?",
+    "papel": "Elige registros con igual velocidad inicial y el mismo deslizador.",
+    "cambio": "Detecta una comparación inválida por cambio de masa.",
+    "practica": true,
+    "evidencia": "Selecciona dos ensayos comparables y explica qué permite inferir la distancia de frenado."
+  },
+  "CN07 OA 08": {
+    "base": "PO",
+    "alterna": "IN",
+    "reto": "¿Qué huella será más profunda con el mismo peso?",
+    "papel": "Contrasta dibujos con igual carga sobre caras de diferente área en el mismo soporte.",
+    "cambio": "Predice el cambio si también se duplica la carga y el área.",
+    "practica": false,
+    "evidencia": "Relaciona área y presión a igual fuerza con la profundidad de las huellas."
+  },
+  "CN07 OA 09": {
+    "base": "MO",
+    "alterna": "PO",
+    "reto": "¿Qué patrón sísmico explica un borde de placas?",
+    "papel": "Superpone un mapa de sismos a límites de placas y marca una excepción.",
+    "cambio": "Explica por qué un mapa no predice la fecha del próximo sismo.",
+    "practica": false,
+    "evidencia": "Justifica un patrón mediante el modelo de placas e identifica una limitación predictiva."
+  },
+  "CN07 OA 10": {
+    "base": "MO",
+    "alterna": "PO",
+    "reto": "¿Qué relación existe entre volcanes y subducción?",
+    "papel": "Contrasta un corte de margen convergente con un mapa volcánico.",
+    "cambio": "Busca el límite del modelo ante un volcán intraplaca.",
+    "practica": false,
+    "evidencia": "Usa un corte y un mapa para justificar una relación entre subducción y volcanismo."
+  },
+  "CN07 OA 11": {
+    "base": "MO",
+    "alterna": "PO",
+    "reto": "¿Necesita fundirse toda roca para cambiar de tipo?",
+    "papel": "Dibuja dos caminos desde una roca sedimentaria y rotula procesos.",
+    "cambio": "Busca una ruta que incluya metamorfismo sin fusión.",
+    "practica": false,
+    "evidencia": "Contrasta dos rutas del ciclo de las rocas indicando en cuál se requiere fusión."
+  },
+  "CN07 OA 12": {
+    "base": "CC",
+    "alterna": "MO",
+    "reto": "¿Un día frío contradice una tendencia climática?",
+    "papel": "Contrasta una observación diaria con una serie de promedios de décadas.",
+    "cambio": "Evalúa la misma afirmación ante una semana de calor.",
+    "practica": false,
+    "evidencia": "Elige la serie adecuada para evaluar una tendencia y justifica la escala temporal."
+  },
+  "CN07 OA 13": {
+    "base": "IN",
+    "alterna": "EX",
+    "reto": "¿Relación lineal o producto constante a temperatura y cantidad de gas fijas?",
+    "papel": "Datos simulados de 60 mL a 100 kPa y 40 mL a 150 kPa. Reserva el dato de 20 mL para contrastar las reglas.",
+    "cambio": "Predice a 30 mL y justifica tu respuesta con el modelo de partículas.",
+    "practica": true,
+    "evidencia": "Predice la presión a 20 mL, justifica el modelo elegido y explicita las condiciones constantes."
+  },
+  "CN07 OA 14": {
+    "base": "PB",
+    "alterna": "CA",
+    "reto": "¿Qué separación conserva la fracción que se necesita?",
+    "papel": "Compara tamaños de partículas con aperturas de dos tamices en un esquema.",
+    "cambio": "¿Qué cambiaría si hubiese una sustancia disuelta?",
+    "practica": true,
+    "evidencia": "Elige una malla por comparación de dos tamaños con su abertura."
+  },
+  "CN07 OA 15": {
+    "base": "AR",
+    "alterna": "CA",
+    "reto": "¿Que algo deje de verse prueba una reacción química?",
+    "papel": "Separa observaciones e interpretaciones en registros de disolución y de reacción.",
+    "cambio": "Propón qué evidencia de sustancias nuevas faltaría.",
+    "practica": true,
+    "evidencia": "Distingue observación de interpretación e indica qué apoyaría la formación de otra sustancia."
+  },
+  "CN08 OA 01": {
+    "base": "CA",
+    "alterna": "AR",
+    "reto": "¿Qué observación obligó a modificar un modelo celular?",
+    "papel": "Ordena dos evidencias históricas por lo que permiten afirmar sobre las células.",
+    "cambio": "Indica qué afirmación exigía un instrumento de mayor resolución.",
+    "practica": false,
+    "evidencia": "Relaciona una nueva observación con una modificación del modelo celular."
+  },
+  "CN08 OA 02": {
+    "base": "MO",
+    "alterna": "PO",
+    "reto": "¿Qué estructura ayuda a explicar la función de una célula?",
+    "papel": "Compara dos dibujos celulares rotulados y vincula estructura con demanda funcional.",
+    "cambio": "Predice un efecto si disminuye la disponibilidad de energía celular.",
+    "practica": false,
+    "evidencia": "Justifica una relación entre estructura y función y predice el efecto de una alteración."
+  },
+  "CN08 OA 03": {
+    "base": "MO",
+    "alterna": "PO",
+    "reto": "¿Qué dirección tiene el flujo neto de agua?",
+    "papel": "Usa dos esquemas de membrana permeable al agua y soluto impermeable a igual presión inicial.",
+    "cambio": "Invierte las concentraciones y revisa la flecha neta.",
+    "practica": true,
+    "evidencia": "Indica la dirección del flujo neto de agua y la justifica con las condiciones de la membrana."
+  },
+  "CN08 OA 04": {
+    "base": "MO",
+    "alterna": "PO",
+    "reto": "¿Qué rutas siguen el agua y los azúcares en una planta?",
+    "papel": "Distingue xilema y floema con dos trazos y una leyenda.",
+    "cambio": "Revisa el destino de los azúcares si aparece un fruto en crecimiento.",
+    "practica": false,
+    "evidencia": "Distingue dos rutas de transporte vegetal y señala qué circula por cada una."
+  },
+  "CN08 OA 05": {
+    "base": "CO",
+    "alterna": "MO",
+    "reto": "¿Cómo llegan oxígeno y nutrientes al mismo músculo?",
+    "papel": "Une rutas digestiva, respiratoria y circulatoria en un esquema compartido.",
+    "cambio": "Reconstruye individualmente la ruta del dióxido de carbono.",
+    "practica": false,
+    "evidencia": "Conecta los tres sistemas y explica cómo una alteración pulmonar afecta al músculo."
+  },
+  "CN08 OA 06": {
+    "base": "IN",
+    "alterna": "EX",
+    "reto": "¿Qué permite inferir una mancha translúcida persistente?",
+    "papel": "Contrasta observaciones con un control de agua y otro de aceite sobre papel.",
+    "cambio": "Explica por qué el resultado no mide todos los nutrientes.",
+    "practica": true,
+    "evidencia": "Interpreta el resultado en relación con dos controles y limita la conclusión."
+  },
+  "CN08 OA 07": {
+    "base": "PB",
+    "alterna": "CA",
+    "reto": "¿Qué recomendación de bienestar tiene fundamento suficiente?",
+    "papel": "Compara datos ficticios de hábitos, descanso y actividad sin etiquetar cuerpos.",
+    "cambio": "Reformula el consejo ante una restricción de horario.",
+    "practica": false,
+    "evidencia": "Justifica una medida viable con un dato y reconoce una barrera del entorno."
+  },
+  "CN08 OA 08": {
+    "base": "PO",
+    "alterna": "IN",
+    "reto": "¿La atracción demuestra cargas de signo opuesto?",
+    "papel": "Contrasta diagramas de un cuerpo cargado frente a otro neutro polarizable y a uno de signo opuesto.",
+    "cambio": "Indica qué aporta observar repulsión entre cuerpos cargados.",
+    "practica": true,
+    "evidencia": "Explica dos causas posibles de atracción y propone una observación que ayude a distinguirlas."
+  },
+  "CN08 OA 09": {
+    "base": "PY",
+    "alterna": "PB",
+    "reto": "¿Qué tecnología de generación conviene a una comunidad?",
+    "papel": "Compara dos tecnologías con datos documentados de disponibilidad e impacto.",
+    "cambio": "Revisa la propuesta si cambia la prioridad de la comunidad.",
+    "practica": false,
+    "evidencia": "Defiende una tecnología con dos criterios y reconoce una limitación."
+  },
+  "CN08 OA 10": {
+    "base": "IN",
+    "alterna": "EX",
+    "reto": "¿Qué conexión mantiene una luz al abrir la otra rama?",
+    "papel": "Traza caminos cerrados en dos diagramas con fuentes de baja tensión y lámparas iguales.",
+    "cambio": "Predice qué pasa si el interruptor pasa al tramo común.",
+    "practica": true,
+    "evidencia": "Traza el camino que permanece cerrado y predice cuál lámpara se mantiene encendida."
+  },
+  "CN08 OA 11": {
+    "base": "PR",
+    "alterna": "PB",
+    "reto": "¿Qué diseño reduce la transferencia térmica?",
+    "papel": "Compara curvas de enfriamiento con igual volumen y temperatura inicial.",
+    "cambio": "Revisa el diseño al descubrir que una tapa quedó abierta.",
+    "practica": true,
+    "evidencia": "Compara caídas de temperatura en igual tiempo y propone una mejora justificada."
+  },
+  "CN08 OA 12": {
+    "base": "CC",
+    "alterna": "MO",
+    "reto": "¿Qué modelo podía explicar las grandes desviaciones de partículas alfa?",
+    "papel": "Contrasta predicciones de carga difusa y núcleo concentrado con un registro histórico.",
+    "cambio": "Explica por qué las trayectorias casi rectas solas discriminan poco.",
+    "practica": false,
+    "evidencia": "Identifica la observación que desafía el modelo de carga difusa y explica por qué."
+  },
+  "CN08 OA 13": {
+    "base": "MO",
+    "alterna": "PO",
+    "reto": "¿Cómo formar sustancias diferentes con los mismos tipos de átomos?",
+    "papel": "Usa símbolos con leyenda para distinguir una mezcla de un compuesto.",
+    "cambio": "Reorganiza los mismos átomos conservando el inventario.",
+    "practica": false,
+    "evidencia": "Distingue mezcla y compuesto conservando la cantidad de cada tipo de átomo."
+  },
+  "CN08 OA 14": {
+    "base": "EX",
+    "alterna": "MO",
+    "reto": "¿Qué propiedad relativa se puede anticipar por la ubicación?",
+    "papel": "Oculta una casilla y compara elementos de una familia y un período.",
+    "cambio": "Predice una tendencia para otra pareja y reconoce una limitación.",
+    "practica": false,
+    "evidencia": "Anticipa una propiedad a partir de un patrón y contrasta la predicción con una fuente."
+  },
+  "CN08 OA 15": {
+    "base": "AR",
+    "alterna": "CA",
+    "reto": "¿El elemento más abundante depende del sistema estudiado?",
+    "papel": "Contrasta tablas de composición de seres vivos y corteza terrestre con igual base de masa.",
+    "cambio": "Revisa una noticia que omite el sistema de referencia.",
+    "practica": false,
+    "evidencia": "Cita datos comparables por masa y explica por qué importa el sistema de referencia."
+  }
+}

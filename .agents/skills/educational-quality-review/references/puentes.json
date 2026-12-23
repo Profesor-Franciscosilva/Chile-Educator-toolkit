@@ -1,0 +1,374 @@
+{
+  "CN05 OA 01": {
+    "puente": "Ordena célula, tejido y órgano en el dibujo anterior. ¿Dónde quedaría una bacteria?",
+    "rotulos": "Una célula / muchas células",
+    "criterio": "Explica cómo una sola célula puede constituir un organismo.",
+    "practica": false
+  },
+  "CN05 OA 02": {
+    "puente": "Marca el punto donde tu flecha abandona el intestino. ¿Qué puede cruzar?",
+    "rotulos": "Alimento / nutriente absorbido",
+    "criterio": "Diferencia transporte de alimento y absorción de nutrientes.",
+    "practica": false
+  },
+  "CN05 OA 03": {
+    "puente": "Invierte la flecha del oxígeno del esquema anterior. ¿Qué intercambio queda mal representado?",
+    "rotulos": "Alvéolo / capilar",
+    "criterio": "Restaura el sentido y explica el paso a la sangre.",
+    "practica": false
+  },
+  "CN05 OA 04": {
+    "puente": "En tu ruta del músculo al corazón, sitúa dónde ocurre el intercambio.",
+    "rotulos": "Vaso de transporte / capilar",
+    "criterio": "Ubica el intercambio a nivel de los tejidos.",
+    "practica": false
+  },
+  "CN05 OA 05": {
+    "puente": "Recupera los dos menús. ¿Qué comparación cambia al conocer la frecuencia?",
+    "rotulos": "Cantidad por vez / veces al día",
+    "criterio": "Sustenta un cambio sin inferir hábitos de quien responde.",
+    "practica": false
+  },
+  "CN05 OA 06": {
+    "puente": "Vuelve al extracto sobre humo ajeno y señala a quién estudia.",
+    "rotulos": "Población estudiada / afirmación pública",
+    "criterio": "Limita el mensaje al alcance de la fuente.",
+    "practica": false
+  },
+  "CN05 OA 07": {
+    "puente": "Intercambia los efectos de los dos microorganismos en tu tabla. ¿Qué ejemplo deja de encajar?",
+    "rotulos": "Organismo / efecto documentado",
+    "criterio": "Rechaza una generalización mediante un contraejemplo.",
+    "practica": false
+  },
+  "CN05 OA 08": {
+    "puente": "Transforma tu diagrama de lámpara en uno de radio. ¿Qué flecha sustituyes?",
+    "rotulos": "Entrada eléctrica / salida sonora",
+    "criterio": "Mantiene la entrada y justifica dos salidas.",
+    "practica": true
+  },
+  "CN05 OA 09": {
+    "puente": "Traza con el dedo el lazo anterior desde un polo al otro pasando por la ampolleta.",
+    "rotulos": "Contacto cerrado / punto abierto",
+    "criterio": "Identifica dónde reparar el camino antes de probar.",
+    "practica": true
+  },
+  "CN05 OA 10": {
+    "puente": "Si el cobre dejó de encender al final de tu prueba, ¿qué fila repetirías?",
+    "rotulos": "Control funcional / control fallido",
+    "criterio": "Suspende la clasificación de la muestra dudosa.",
+    "practica": true
+  },
+  "CN05 OA 11": {
+    "puente": "Tacha una hora en tu horario de iluminación. ¿Qué actividad perdería luz?",
+    "rotulos": "Uso necesario / uso evitable",
+    "criterio": "Conserva la función y compara tiempo a igual potencia.",
+    "practica": false
+  },
+  "CN05 OA 12": {
+    "puente": "Encierra la porción dulce de tu reparto. ¿Qué parte permanece congelada?",
+    "rotulos": "Total de agua / fracción dulce",
+    "criterio": "Indica el denominador y evita equiparar dulce con potable.",
+    "practica": false
+  },
+  "CN05 OA 13": {
+    "puente": "Cruza tus dos perfiles a igual profundidad. ¿Qué otro factor alteraría la luz?",
+    "rotulos": "Profundidad / transparencia",
+    "criterio": "Propone una comparación que considere la turbidez.",
+    "practica": false
+  },
+  "CN05 OA 14": {
+    "puente": "Compara la medición del día de limpieza con la posterior. ¿Qué decisión cambia?",
+    "rotulos": "Retiro inmediato / prevención",
+    "criterio": "Vincula una medida con un indicador y plazo.",
+    "practica": false
+  },
+  "CN06 OA 01": {
+    "puente": "En el diseño anterior, ¿qué dos grupos sirven para aislar la luz?",
+    "rotulos": "Variable modificada / condición constante",
+    "criterio": "Descarta una pareja donde también cambió el riego.",
+    "practica": true
+  },
+  "CN06 OA 02": {
+    "puente": "Elige una flecha de tu red y sigue el carbono cuando muere el consumidor.",
+    "rotulos": "Materia / energía",
+    "criterio": "Distingue reciclaje de materia y disipación de energía.",
+    "practica": false
+  },
+  "CN06 OA 03": {
+    "puente": "Recupera la especie retirada. ¿Qué población no conectada directamente podría cambiar?",
+    "rotulos": "Efecto directo / efecto indirecto",
+    "criterio": "Reconstruye dos eslabones y reconoce incertidumbre.",
+    "practica": false
+  },
+  "CN06 OA 04": {
+    "puente": "Tapa los nombres de tu esquema y encuentra el órgano donde se desarrolla el embrión.",
+    "rotulos": "Producción de gametos / desarrollo embrionario",
+    "criterio": "Distingue el papel del ovario y el útero.",
+    "practica": false
+  },
+  "CN06 OA 05": {
+    "puente": "Vuelve a los dos testimonios. ¿Qué se dijo de la voz y qué se supuso?",
+    "rotulos": "No lo menciona / dice que aún no ocurre",
+    "criterio": "Distingue omisión de ausencia antes de comparar.",
+    "practica": false
+  },
+  "CN06 OA 06": {
+    "puente": "Retira la actividad física del plan anterior. ¿Qué beneficio no sustituye el aseo?",
+    "rotulos": "Higiene / movimiento regular",
+    "criterio": "Asocia dos medidas con beneficios distintos.",
+    "practica": false
+  },
+  "CN06 OA 07": {
+    "puente": "Cambia el contexto del ofrecimiento en el caso anterior. ¿Qué apoyo sigue disponible?",
+    "rotulos": "Presión de grupo / red de apoyo",
+    "criterio": "Sustenta una decisión sin pedir una revelación personal.",
+    "practica": false
+  },
+  "CN06 OA 08": {
+    "puente": "Detén el ciclista de tu esquema. ¿Qué funciones aún requieren energía?",
+    "rotulos": "Movimiento visible / actividad interna",
+    "criterio": "Reconoce el gasto energético en reposo.",
+    "practica": false
+  },
+  "CN06 OA 09": {
+    "puente": "Señala en tu tabla un ensayo donde cambiaron iluminación y carga. ¿Lo usarías?",
+    "rotulos": "Ensayo comparable / dos cambios",
+    "criterio": "Explica por qué no permite aislar el efecto de la luz.",
+    "practica": true
+  },
+  "CN06 OA 10": {
+    "puente": "Invierte las temperaturas de partida y redibuja la flecha de intercambio.",
+    "rotulos": "Mayor temperatura / menor temperatura",
+    "criterio": "Predice el sentido del flujo neto y su límite.",
+    "practica": true
+  },
+  "CN06 OA 11": {
+    "puente": "Toma la fuente renovable elegida y cambia el horario de uso a medianoche.",
+    "rotulos": "Generación / almacenamiento",
+    "criterio": "Distingue disponibilidad y renovación del recurso.",
+    "practica": false
+  },
+  "CN06 OA 12": {
+    "puente": "Duplica el espacio del recipiente sin cambiar el gas de tu dibujo.",
+    "rotulos": "Cantidad de partículas / separación",
+    "criterio": "Conserva número y tamaño al variar el volumen.",
+    "practica": false
+  },
+  "CN06 OA 13": {
+    "puente": "Sustituye el vaso por una ventana fría. ¿De dónde llega el agua a la superficie?",
+    "rotulos": "Vapor ambiental / gotas",
+    "criterio": "Explica el origen del agua sin atribuir una filtración.",
+    "practica": true
+  },
+  "CN06 OA 14": {
+    "puente": "Revisa la predicción del metal y la madera con dos termómetros que marcan lo mismo.",
+    "rotulos": "Sensación / medición",
+    "criterio": "Separa temperatura de rapidez de transferencia térmica.",
+    "practica": false
+  },
+  "CN06 OA 15": {
+    "puente": "Elige dos puntos de tu meseta y explica qué pudo cambiar entre ambos.",
+    "rotulos": "Temperatura / estado físico",
+    "criterio": "Reconoce transferencia de energía durante el cambio.",
+    "practica": true
+  },
+  "CN06 OA 16": {
+    "puente": "Traza en tu esquema el recorrido de un contaminante que cae con la lluvia.",
+    "rotulos": "Atmósfera / agua superficial",
+    "criterio": "Relaciona dos capas mediante un proceso.",
+    "practica": false
+  },
+  "CN06 OA 17": {
+    "puente": "Vuelve a los recipientes del ensayo. ¿Cambiaría el resultado con tiempos desiguales?",
+    "rotulos": "Tiempo / volumen drenado",
+    "criterio": "Exige igual duración para comparar los volúmenes.",
+    "practica": true
+  },
+  "CN06 OA 18": {
+    "puente": "Señala qué sedimento corresponde al terreno cubierto y cambia la pendiente.",
+    "rotulos": "Cobertura / inclinación",
+    "criterio": "Propone un control para distinguir los factores.",
+    "practica": false
+  },
+  "CN07 OA 01": {
+    "puente": "Quita del relato la opinión del grupo. ¿Qué decisión sigue correspondiendo al personaje?",
+    "rotulos": "Presión externa / límite personal",
+    "criterio": "Justifica la respuesta relacionando dos dimensiones.",
+    "practica": false
+  },
+  "CN07 OA 02": {
+    "puente": "En la línea anterior mueve el día supuesto de ovulación. ¿Qué certeza desaparece?",
+    "rotulos": "Estimación / observación",
+    "criterio": "Explica por qué el calendario por sí solo no confirma ovulación.",
+    "practica": false
+  },
+  "CN07 OA 03": {
+    "puente": "Vuelve a la fuente sobre transmisión. ¿Qué frase corregirías en un mensaje que descarta infección sin síntomas?",
+    "rotulos": "Signo visible / información clínica",
+    "criterio": "Señala el límite de esa inferencia sin diagnosticar.",
+    "practica": false
+  },
+  "CN07 OA 04": {
+    "puente": "En el modelo de defensas oculta la barrera externa. ¿Qué queda activo?",
+    "rotulos": "Entrada / respuesta interna",
+    "criterio": "Reconoce cooperación de varias defensas.",
+    "practica": false
+  },
+  "CN07 OA 05": {
+    "puente": "Oculta el tamaño en las fichas de levadura y bacteria. ¿Qué rasgo conserva la distinción?",
+    "rotulos": "Núcleo delimitado / sin núcleo delimitado",
+    "criterio": "Reconoce que ambas son celulares y distingue su organización.",
+    "practica": false
+  },
+  "CN07 OA 06": {
+    "puente": "Tapa el producto de las dos fichas y usa el cambio observado para reconstruirlo.",
+    "rotulos": "Proceso / producto",
+    "criterio": "Vincula la función del microorganismo con una transformación.",
+    "practica": false
+  },
+  "CN07 OA 07": {
+    "puente": "Vuelve a la tabla de frenado y descarta una salida con velocidad distinta.",
+    "rotulos": "Condición inicial / distancia",
+    "criterio": "Justifica la comparación que conserva la velocidad de salida.",
+    "practica": true
+  },
+  "CN07 OA 08": {
+    "puente": "Pasa de la huella anterior a una mochila de igual peso con correa más ancha.",
+    "rotulos": "Fuerza / área",
+    "criterio": "Relaciona mayor área con menor presión media.",
+    "practica": false
+  },
+  "CN07 OA 09": {
+    "puente": "Busca un epicentro alejado de la franja principal en tu mapa.",
+    "rotulos": "Patrón / excepción",
+    "criterio": "Usa la distribución sin convertirla en una predicción de fechas.",
+    "practica": false
+  },
+  "CN07 OA 10": {
+    "puente": "Marca dos localidades a igual distancia del volcán y añade la flecha del viento.",
+    "rotulos": "Distancia / dirección del viento",
+    "criterio": "Distingue la ubicación del volcán de la dispersión de ceniza.",
+    "practica": false
+  },
+  "CN07 OA 11": {
+    "puente": "Bloquea la fusión en tu ciclo de rocas. ¿Qué camino sigue abierto?",
+    "rotulos": "Metamorfismo / fusión",
+    "criterio": "Propone una ruta sin material fundido.",
+    "practica": false
+  },
+  "CN07 OA 12": {
+    "puente": "Sustituye el último día de tu serie por una jornada fría. ¿Qué conclusión resiste?",
+    "rotulos": "Dato diario / serie larga",
+    "criterio": "Distingue variabilidad diaria de tendencia.",
+    "practica": false
+  },
+  "CN07 OA 13": {
+    "puente": "Recupera los valores de presión y volumen. ¿Qué regla predice el dato oculto?",
+    "rotulos": "Volumen / presión absoluta",
+    "criterio": "Justifica la regla con temperatura y cantidad constantes.",
+    "practica": true
+  },
+  "CN07 OA 14": {
+    "puente": "Cambia el tamaño de abertura de tu tamiz. ¿Qué fracción quedaría retenida?",
+    "rotulos": "Abertura / tamaño de partícula",
+    "criterio": "Compara la abertura con ambos tamaños.",
+    "practica": true
+  },
+  "CN07 OA 15": {
+    "puente": "Añade papel rasgado a tu tabla de cambios. ¿Qué evidencia de sustancias nuevas hay?",
+    "rotulos": "Cambio visible / composición",
+    "criterio": "Evita usar irreversibilidad como prueba suficiente.",
+    "practica": true
+  },
+  "CN08 OA 01": {
+    "puente": "Vuelve al dibujo del corcho. ¿Qué afirmación requería otra observación?",
+    "rotulos": "Observado / inferido",
+    "criterio": "Relaciona una revisión del modelo con evidencia adicional.",
+    "practica": false
+  },
+  "CN08 OA 02": {
+    "puente": "Compara tu célula inicial con una célula de raíz sin exposición a la luz.",
+    "rotulos": "Estructura / función",
+    "criterio": "Justifica una modificación según la función de la célula.",
+    "practica": false
+  },
+  "CN08 OA 03": {
+    "puente": "Conecta la flecha de tu membrana con la variación de masa del tejido.",
+    "rotulos": "Dato de masa / dirección inferida",
+    "criterio": "Distingue medición de interpretación sobre el agua.",
+    "practica": true
+  },
+  "CN08 OA 04": {
+    "puente": "Sobre tu ruta vegetal marca los estomas. ¿Qué costo tiene cerrarlos?",
+    "rotulos": "Pérdida de agua / entrada de CO₂",
+    "criterio": "Reconoce el compromiso entre transpiración e intercambio de gases.",
+    "practica": false
+  },
+  "CN08 OA 05": {
+    "puente": "Interrumpe el intercambio pulmonar de tu esquema. ¿Qué cambia en el músculo?",
+    "rotulos": "Pulmón / tejido distante",
+    "criterio": "Reconstruye la conexión mediante circulación.",
+    "practica": false
+  },
+  "CN08 OA 06": {
+    "puente": "Contrasta tu mancha problema con las de agua y aceite tras el secado.",
+    "rotulos": "Control negativo / control positivo",
+    "criterio": "Limita la conclusión a lo que detecta la prueba.",
+    "practica": true
+  },
+  "CN08 OA 07": {
+    "puente": "Cambia el horario del caso ficticio y comprueba si tu propuesta sigue siendo posible.",
+    "rotulos": "Hábito / barrera del entorno",
+    "criterio": "Ajusta la medida manteniendo el beneficio buscado.",
+    "practica": false
+  },
+  "CN08 OA 08": {
+    "puente": "Usa tu diagrama de atracción para explicar un papel inicialmente neutro.",
+    "rotulos": "Carga neta / redistribución",
+    "criterio": "Explica por qué atraer no prueba cargas opuestas.",
+    "practica": true
+  },
+  "CN08 OA 09": {
+    "puente": "Retira el almacenamiento del diseño anterior. ¿Cuándo faltaría suministro?",
+    "rotulos": "Disponibilidad / demanda",
+    "criterio": "Identifica una restricción que cambia la elección.",
+    "practica": false
+  },
+  "CN08 OA 10": {
+    "puente": "Mueve el interruptor desde una rama al tramo común de tu circuito.",
+    "rotulos": "Rama / tramo común",
+    "criterio": "Traza el camino cerrado antes de predecir el encendido.",
+    "practica": true
+  },
+  "CN08 OA 11": {
+    "puente": "Compara tus dos curvas en el mismo minuto. ¿Qué cambiaría con una bebida fría?",
+    "rotulos": "Condición inicial / cambio térmico",
+    "criterio": "Relaciona menor intercambio con la conservación térmica.",
+    "practica": true
+  },
+  "CN08 OA 12": {
+    "puente": "En el registro de la lámina de oro oculta las desviaciones grandes. ¿Qué evidencia se pierde?",
+    "rotulos": "Trayectoria casi recta / gran desviación",
+    "criterio": "Identifica la observación que discrimina entre modelos.",
+    "practica": false
+  },
+  "CN08 OA 13": {
+    "puente": "Reorganiza tu inventario de cuatro H y dos O en dos moléculas de agua.",
+    "rotulos": "Átomo / molécula",
+    "criterio": "Conserva cantidades al pasar de mezcla a compuesto.",
+    "practica": false
+  },
+  "CN08 OA 14": {
+    "puente": "Recupera la casilla oculta. ¿Qué patrón respalda tu predicción y con qué dato la revisarías?",
+    "rotulos": "Posición / propiedad medida",
+    "criterio": "Distingue tendencia de verificación.",
+    "practica": false
+  },
+  "CN08 OA 15": {
+    "puente": "Intercambia los títulos de tus tablas de abundancia. ¿Qué conclusión se vuelve engañosa?",
+    "rotulos": "Sistema estudiado / porcentaje en masa",
+    "criterio": "Exige la misma base y define la población de referencia.",
+    "practica": false
+  }
+}

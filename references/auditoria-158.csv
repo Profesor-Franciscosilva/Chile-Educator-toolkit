@@ -1,0 +1,159 @@
+﻿Grupo;Nivel;Unidad;Clase;OA;Minutos;Señales;Puente candidato si existe el producto;Apoyo visual sugerido;Criterio de contraste;Estado
+1;5;1;1;CN05 OA 12,CN05 OA 13,CN05 OA 14;90;INTEGRACION,REUSO_dua,REUSO_materials,REUSO_act;;;;Revisión docente pendiente
+1;5;1;2;CN05 OA 12;45;REUSO_dua,REUSO_materials;;Total de agua / fracción dulce;Indica el denominador y evita equiparar dulce con potable.;Revisión docente pendiente
+1;5;1;3;CN05 OA 12;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE;Encierra la porción dulce de tu reparto. ¿Qué parte permanece congelada?;Total de agua / fracción dulce;Indica el denominador y evita equiparar dulce con potable.;Revisión docente pendiente
+1;5;1;4;CN05 OA 13;45;REUSO_dua,REUSO_materials;;Profundidad / transparencia;Propone una comparación que considere la turbidez.;Revisión docente pendiente
+1;5;1;5;CN05 OA 13;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE;Cruza tus dos perfiles a igual profundidad. ¿Qué otro factor alteraría la luz?;Profundidad / transparencia;Propone una comparación que considere la turbidez.;Revisión docente pendiente
+1;5;1;6;CN05 OA 14;45;REUSO_dua,REUSO_materials;;Retiro inmediato / prevención;Vincula una medida con un indicador y plazo.;Revisión docente pendiente
+1;5;1;7;CN05 OA 14;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE;Compara la medición del día de limpieza con la posterior. ¿Qué decisión cambia?;Retiro inmediato / prevención;Vincula una medida con un indicador y plazo.;Revisión docente pendiente
+1;5;1;8;CN05 OA 12,CN05 OA 13,CN05 OA 14;45;INTEGRACION,REUSO_dua,REUSO_materials,REUSO_obj;;;;Revisión docente pendiente
+1;5;2;1;CN05 OA 01,CN05 OA 02,CN05 OA 05,CN05 OA 04;90;INTEGRACION,REUSO_dua,REUSO_materials,REUSO_act;;;;Revisión docente pendiente
+1;5;2;2;CN05 OA 01;45;REUSO_dua,REUSO_materials;;Una célula / muchas células;Explica cómo una sola célula puede constituir un organismo.;Revisión docente pendiente
+1;5;2;3;CN05 OA 01;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE;Ordena célula, tejido y órgano en el dibujo anterior. ¿Dónde quedaría una bacteria?;Una célula / muchas células;Explica cómo una sola célula puede constituir un organismo.;Revisión docente pendiente
+1;5;2;4;CN05 OA 02;45;REUSO_dua,REUSO_materials;;Alimento / nutriente absorbido;Diferencia transporte de alimento y absorción de nutrientes.;Revisión docente pendiente
+1;5;2;5;CN05 OA 02;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE;Marca el punto donde tu flecha abandona el intestino. ¿Qué puede cruzar?;Alimento / nutriente absorbido;Diferencia transporte de alimento y absorción de nutrientes.;Revisión docente pendiente
+1;5;2;6;CN05 OA 05;45;REUSO_dua,REUSO_materials;;Cantidad por vez / veces al día;Sustenta un cambio sin inferir hábitos de quien responde.;Revisión docente pendiente
+1;5;2;7;CN05 OA 05;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE;Recupera los dos menús. ¿Qué comparación cambia al conocer la frecuencia?;Cantidad por vez / veces al día;Sustenta un cambio sin inferir hábitos de quien responde.;Revisión docente pendiente
+1;5;2;8;CN05 OA 04;45;REUSO_dua,REUSO_materials;;Vaso de transporte / capilar;Ubica el intercambio a nivel de los tejidos.;Revisión docente pendiente
+1;5;2;9;CN05 OA 04;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE;En tu ruta del músculo al corazón, sitúa dónde ocurre el intercambio.;Vaso de transporte / capilar;Ubica el intercambio a nivel de los tejidos.;Revisión docente pendiente
+1;5;2;10;CN05 OA 01,CN05 OA 02,CN05 OA 05,CN05 OA 04;45;INTEGRACION,REUSO_dua,REUSO_materials,REUSO_obj;;;;Revisión docente pendiente
+1;5;3;1;CN05 OA 03,CN05 OA 06,CN05 OA 07;90;INTEGRACION,REUSO_dua,REUSO_materials,REUSO_act;;;;Revisión docente pendiente
+1;5;3;2;CN05 OA 03;45;REUSO_dua,REUSO_materials;;Alvéolo / capilar;Restaura el sentido y explica el paso a la sangre.;Revisión docente pendiente
+1;5;3;3;CN05 OA 03;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE;Invierte la flecha del oxígeno del esquema anterior. ¿Qué intercambio queda mal representado?;Alvéolo / capilar;Restaura el sentido y explica el paso a la sangre.;Revisión docente pendiente
+1;5;3;4;CN05 OA 06;45;REUSO_dua,REUSO_materials;;Población estudiada / afirmación pública;Limita el mensaje al alcance de la fuente.;Revisión docente pendiente
+1;5;3;5;CN05 OA 06;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE;Vuelve al extracto sobre humo ajeno y señala a quién estudia.;Población estudiada / afirmación pública;Limita el mensaje al alcance de la fuente.;Revisión docente pendiente
+1;5;3;6;CN05 OA 07;45;REUSO_dua,REUSO_materials;;Organismo / efecto documentado;Rechaza una generalización mediante un contraejemplo.;Revisión docente pendiente
+1;5;3;7;CN05 OA 07;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE;Intercambia los efectos de los dos microorganismos en tu tabla. ¿Qué ejemplo deja de encajar?;Organismo / efecto documentado;Rechaza una generalización mediante un contraejemplo.;Revisión docente pendiente
+1;5;3;8;CN05 OA 03,CN05 OA 06,CN05 OA 07;45;INTEGRACION,REUSO_dua,REUSO_materials,REUSO_obj;;;;Revisión docente pendiente
+1;5;4;1;CN05 OA 08,CN05 OA 09,CN05 OA 10,CN05 OA 11;90;INTEGRACION,REUSO_dua,REUSO_materials,REUSO_act;;;;Revisión docente pendiente
+1;5;4;2;CN05 OA 08;45;REUSO_dua,REUSO_materials,PRACTICA;;Entrada eléctrica / salida sonora;Mantiene la entrada y justifica dos salidas.;Revisión docente pendiente
+1;5;4;3;CN05 OA 08;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE,PRACTICA;Transforma tu diagrama de lámpara en uno de radio. ¿Qué flecha sustituyes?;Entrada eléctrica / salida sonora;Mantiene la entrada y justifica dos salidas.;Revisión docente pendiente
+1;5;4;4;CN05 OA 09;45;REUSO_dua,REUSO_materials,PRACTICA;;Contacto cerrado / punto abierto;Identifica dónde reparar el camino antes de probar.;Revisión docente pendiente
+1;5;4;5;CN05 OA 09;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE,PRACTICA;Traza con el dedo el lazo anterior desde un polo al otro pasando por la ampolleta.;Contacto cerrado / punto abierto;Identifica dónde reparar el camino antes de probar.;Revisión docente pendiente
+1;5;4;6;CN05 OA 10;45;REUSO_dua,REUSO_materials,PRACTICA;;Control funcional / control fallido;Suspende la clasificación de la muestra dudosa.;Revisión docente pendiente
+1;5;4;7;CN05 OA 10;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE,PRACTICA;Si el cobre dejó de encender al final de tu prueba, ¿qué fila repetirías?;Control funcional / control fallido;Suspende la clasificación de la muestra dudosa.;Revisión docente pendiente
+1;5;4;8;CN05 OA 11;45;REUSO_dua,REUSO_materials;;Uso necesario / uso evitable;Conserva la función y compara tiempo a igual potencia.;Revisión docente pendiente
+1;5;4;9;CN05 OA 11;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE;Tacha una hora en tu horario de iluminación. ¿Qué actividad perdería luz?;Uso necesario / uso evitable;Conserva la función y compara tiempo a igual potencia.;Revisión docente pendiente
+1;5;4;10;CN05 OA 08,CN05 OA 09,CN05 OA 10,CN05 OA 11;45;INTEGRACION,REUSO_dua,REUSO_materials,REUSO_obj;;;;Revisión docente pendiente
+2;6;1;1;CN06 OA 16,CN06 OA 17,CN06 OA 18,CN06 OA 01,CN06 OA 02,CN06 OA 03;90;INTEGRACION,REUSO_dua,REUSO_materials,REUSO_act;;;;Revisión docente pendiente
+2;6;1;2;CN06 OA 16;45;REUSO_dua,REUSO_materials;;Atmósfera / agua superficial;Relaciona dos capas mediante un proceso.;Revisión docente pendiente
+2;6;1;3;CN06 OA 16;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE;Traza en tu esquema el recorrido de un contaminante que cae con la lluvia.;Atmósfera / agua superficial;Relaciona dos capas mediante un proceso.;Revisión docente pendiente
+2;6;1;4;CN06 OA 17;45;REUSO_dua,REUSO_materials,PRACTICA;;Tiempo / volumen drenado;Exige igual duración para comparar los volúmenes.;Revisión docente pendiente
+2;6;1;5;CN06 OA 17;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE,PRACTICA;Vuelve a los recipientes del ensayo. ¿Cambiaría el resultado con tiempos desiguales?;Tiempo / volumen drenado;Exige igual duración para comparar los volúmenes.;Revisión docente pendiente
+2;6;1;6;CN06 OA 18;45;REUSO_dua,REUSO_materials;;Cobertura / inclinación;Propone un control para distinguir los factores.;Revisión docente pendiente
+2;6;1;7;CN06 OA 18;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE;Señala qué sedimento corresponde al terreno cubierto y cambia la pendiente.;Cobertura / inclinación;Propone un control para distinguir los factores.;Revisión docente pendiente
+2;6;1;8;CN06 OA 01;45;REUSO_dua,REUSO_materials,PRACTICA;;Variable modificada / condición constante;Descarta una pareja donde también cambió el riego.;Revisión docente pendiente
+2;6;1;9;CN06 OA 01;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE,PRACTICA;En el diseño anterior, ¿qué dos grupos sirven para aislar la luz?;Variable modificada / condición constante;Descarta una pareja donde también cambió el riego.;Revisión docente pendiente
+2;6;1;10;CN06 OA 02;45;REUSO_dua,REUSO_materials;;Materia / energía;Distingue reciclaje de materia y disipación de energía.;Revisión docente pendiente
+2;6;1;11;CN06 OA 02;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE;Elige una flecha de tu red y sigue el carbono cuando muere el consumidor.;Materia / energía;Distingue reciclaje de materia y disipación de energía.;Revisión docente pendiente
+2;6;1;12;CN06 OA 03;45;REUSO_dua,REUSO_materials;;Efecto directo / efecto indirecto;Reconstruye dos eslabones y reconoce incertidumbre.;Revisión docente pendiente
+2;6;1;13;CN06 OA 03;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE;Recupera la especie retirada. ¿Qué población no conectada directamente podría cambiar?;Efecto directo / efecto indirecto;Reconstruye dos eslabones y reconoce incertidumbre.;Revisión docente pendiente
+2;6;1;14;CN06 OA 16,CN06 OA 17,CN06 OA 18,CN06 OA 01,CN06 OA 02,CN06 OA 03;45;INTEGRACION,REUSO_dua,REUSO_materials,REUSO_obj;;;;Revisión docente pendiente
+2;6;2;1;CN06 OA 05;90;REUSO_materials;;No lo menciona / dice que aún no ocurre;Distingue omisión de ausencia antes de comparar.;Revisión docente pendiente
+2;6;2;2;CN06 OA 05;45;REUSO_materials;Vuelve a los dos testimonios. ¿Qué se dijo de la voz y qué se supuso?;No lo menciona / dice que aún no ocurre;Distingue omisión de ausencia antes de comparar.;Revisión docente pendiente
+2;6;2;3;CN06 OA 05;90;REUSO_materials;Vuelve a los dos testimonios. ¿Qué se dijo de la voz y qué se supuso?;No lo menciona / dice que aún no ocurre;Distingue omisión de ausencia antes de comparar.;Revisión docente pendiente
+2;6;2;4;CN06 OA 05;45;REUSO_materials;Vuelve a los dos testimonios. ¿Qué se dijo de la voz y qué se supuso?;No lo menciona / dice que aún no ocurre;Distingue omisión de ausencia antes de comparar.;Revisión docente pendiente
+2;6;2;5;CN06 OA 04;90;REUSO_dua,REUSO_materials;;Producción de gametos / desarrollo embrionario;Distingue el papel del ovario y el útero.;Revisión docente pendiente
+2;6;2;6;CN06 OA 04;45;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION;Tapa los nombres de tu esquema y encuentra el órgano donde se desarrolla el embrión.;Producción de gametos / desarrollo embrionario;Distingue el papel del ovario y el útero.;Revisión docente pendiente
+2;6;2;7;CN06 OA 06;90;REUSO_dua,REUSO_materials;;Higiene / movimiento regular;Asocia dos medidas con beneficios distintos.;Revisión docente pendiente
+2;6;2;8;CN06 OA 06;45;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION;Retira la actividad física del plan anterior. ¿Qué beneficio no sustituye el aseo?;Higiene / movimiento regular;Asocia dos medidas con beneficios distintos.;Revisión docente pendiente
+2;6;2;9;CN06 OA 07;90;REUSO_dua,REUSO_materials;;Presión de grupo / red de apoyo;Sustenta una decisión sin pedir una revelación personal.;Revisión docente pendiente
+2;6;2;10;CN06 OA 07;45;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION;Cambia el contexto del ofrecimiento en el caso anterior. ¿Qué apoyo sigue disponible?;Presión de grupo / red de apoyo;Sustenta una decisión sin pedir una revelación personal.;Revisión docente pendiente
+2;6;2;11;CN06 OA 05,CN06 OA 04,CN06 OA 06,CN06 OA 07;90;INTEGRACION,REUSO_dua,REUSO_materials;;;;Revisión docente pendiente
+2;6;2;12;CN06 OA 05,CN06 OA 04,CN06 OA 06,CN06 OA 07;45;INTEGRACION,REUSO_dua,REUSO_materials,REUSO_obj;;;;Revisión docente pendiente
+2;6;3;1;CN06 OA 08,CN06 OA 09,CN06 OA 10,CN06 OA 11;90;INTEGRACION,REUSO_dua,REUSO_materials,REUSO_act;;;;Revisión docente pendiente
+2;6;3;2;CN06 OA 08;45;REUSO_dua,REUSO_materials;;Movimiento visible / actividad interna;Reconoce el gasto energético en reposo.;Revisión docente pendiente
+2;6;3;3;CN06 OA 08;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE;Detén el ciclista de tu esquema. ¿Qué funciones aún requieren energía?;Movimiento visible / actividad interna;Reconoce el gasto energético en reposo.;Revisión docente pendiente
+2;6;3;4;CN06 OA 09;45;REUSO_dua,REUSO_materials,PRACTICA;;Ensayo comparable / dos cambios;Explica por qué no permite aislar el efecto de la luz.;Revisión docente pendiente
+2;6;3;5;CN06 OA 09;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE,PRACTICA;Señala en tu tabla un ensayo donde cambiaron iluminación y carga. ¿Lo usarías?;Ensayo comparable / dos cambios;Explica por qué no permite aislar el efecto de la luz.;Revisión docente pendiente
+2;6;3;6;CN06 OA 10;45;REUSO_dua,REUSO_materials,PRACTICA;;Mayor temperatura / menor temperatura;Predice el sentido del flujo neto y su límite.;Revisión docente pendiente
+2;6;3;7;CN06 OA 10;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE,PRACTICA;Invierte las temperaturas de partida y redibuja la flecha de intercambio.;Mayor temperatura / menor temperatura;Predice el sentido del flujo neto y su límite.;Revisión docente pendiente
+2;6;3;8;CN06 OA 11;45;REUSO_dua,REUSO_materials;;Generación / almacenamiento;Distingue disponibilidad y renovación del recurso.;Revisión docente pendiente
+2;6;3;9;CN06 OA 11;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE;Toma la fuente renovable elegida y cambia el horario de uso a medianoche.;Generación / almacenamiento;Distingue disponibilidad y renovación del recurso.;Revisión docente pendiente
+2;6;3;10;CN06 OA 08,CN06 OA 09,CN06 OA 10,CN06 OA 11;45;INTEGRACION,REUSO_dua,REUSO_materials,REUSO_obj;;;;Revisión docente pendiente
+2;6;4;1;CN06 OA 12,CN06 OA 13,CN06 OA 14,CN06 OA 15;90;INTEGRACION,REUSO_dua,REUSO_materials,REUSO_act;;;;Revisión docente pendiente
+2;6;4;2;CN06 OA 12;45;REUSO_dua,REUSO_materials;;Cantidad de partículas / separación;Conserva número y tamaño al variar el volumen.;Revisión docente pendiente
+2;6;4;3;CN06 OA 12;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE;Duplica el espacio del recipiente sin cambiar el gas de tu dibujo.;Cantidad de partículas / separación;Conserva número y tamaño al variar el volumen.;Revisión docente pendiente
+2;6;4;4;CN06 OA 13;45;REUSO_dua,REUSO_materials,PRACTICA;;Vapor ambiental / gotas;Explica el origen del agua sin atribuir una filtración.;Revisión docente pendiente
+2;6;4;5;CN06 OA 13;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE,PRACTICA;Sustituye el vaso por una ventana fría. ¿De dónde llega el agua a la superficie?;Vapor ambiental / gotas;Explica el origen del agua sin atribuir una filtración.;Revisión docente pendiente
+2;6;4;6;CN06 OA 14;45;REUSO_dua,REUSO_materials;;Sensación / medición;Separa temperatura de rapidez de transferencia térmica.;Revisión docente pendiente
+2;6;4;7;CN06 OA 14;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE;Revisa la predicción del metal y la madera con dos termómetros que marcan lo mismo.;Sensación / medición;Separa temperatura de rapidez de transferencia térmica.;Revisión docente pendiente
+2;6;4;8;CN06 OA 15;45;REUSO_dua,REUSO_materials,PRACTICA;;Temperatura / estado físico;Reconoce transferencia de energía durante el cambio.;Revisión docente pendiente
+2;6;4;9;CN06 OA 15;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE,PRACTICA;Elige dos puntos de tu meseta y explica qué pudo cambiar entre ambos.;Temperatura / estado físico;Reconoce transferencia de energía durante el cambio.;Revisión docente pendiente
+2;6;4;10;CN06 OA 12,CN06 OA 13,CN06 OA 14,CN06 OA 15;45;INTEGRACION,REUSO_dua,REUSO_materials,REUSO_obj;;;;Revisión docente pendiente
+3;7;1;1;CN07 OA 13,CN07 OA 14,CN07 OA 15;90;INTEGRACION,REUSO_dua,REUSO_materials,REUSO_act;;;;Revisión docente pendiente
+3;7;1;2;CN07 OA 13;45;REUSO_dua,REUSO_materials,PRACTICA;;Volumen / presión absoluta;Justifica la regla con temperatura y cantidad constantes.;Revisión docente pendiente
+3;7;1;3;CN07 OA 13;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE,PRACTICA;Recupera los valores de presión y volumen. ¿Qué regla predice el dato oculto?;Volumen / presión absoluta;Justifica la regla con temperatura y cantidad constantes.;Revisión docente pendiente
+3;7;1;4;CN07 OA 14;45;REUSO_dua,REUSO_materials,PRACTICA;;Abertura / tamaño de partícula;Compara la abertura con ambos tamaños.;Revisión docente pendiente
+3;7;1;5;CN07 OA 14;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE,PRACTICA;Cambia el tamaño de abertura de tu tamiz. ¿Qué fracción quedaría retenida?;Abertura / tamaño de partícula;Compara la abertura con ambos tamaños.;Revisión docente pendiente
+3;7;1;6;CN07 OA 15;45;REUSO_dua,REUSO_materials,PRACTICA;;Cambio visible / composición;Evita usar irreversibilidad como prueba suficiente.;Revisión docente pendiente
+3;7;1;7;CN07 OA 15;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE,PRACTICA;Añade papel rasgado a tu tabla de cambios. ¿Qué evidencia de sustancias nuevas hay?;Cambio visible / composición;Evita usar irreversibilidad como prueba suficiente.;Revisión docente pendiente
+3;7;1;8;CN07 OA 13,CN07 OA 14,CN07 OA 15;45;INTEGRACION,REUSO_dua,REUSO_materials,REUSO_obj;;;;Revisión docente pendiente
+3;7;2;1;CN07 OA 07,CN07 OA 08,CN07 OA 09,CN07 OA 10,CN07 OA 11,CN07 OA 12;90;INTEGRACION,REUSO_dua,REUSO_materials,REUSO_act;;;;Revisión docente pendiente
+3;7;2;2;CN07 OA 07;45;REUSO_dua,REUSO_materials,PRACTICA;;Condición inicial / distancia;Justifica la comparación que conserva la velocidad de salida.;Revisión docente pendiente
+3;7;2;3;CN07 OA 07;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE,PRACTICA;Vuelve a la tabla de frenado y descarta una salida con velocidad distinta.;Condición inicial / distancia;Justifica la comparación que conserva la velocidad de salida.;Revisión docente pendiente
+3;7;2;4;CN07 OA 08;45;REUSO_dua,REUSO_materials;;Fuerza / área;Relaciona mayor área con menor presión media.;Revisión docente pendiente
+3;7;2;5;CN07 OA 08;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE;Pasa de la huella anterior a una mochila de igual peso con correa más ancha.;Fuerza / área;Relaciona mayor área con menor presión media.;Revisión docente pendiente
+3;7;2;6;CN07 OA 09;45;REUSO_dua,REUSO_materials;;Patrón / excepción;Usa la distribución sin convertirla en una predicción de fechas.;Revisión docente pendiente
+3;7;2;7;CN07 OA 09;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE;Busca un epicentro alejado de la franja principal en tu mapa.;Patrón / excepción;Usa la distribución sin convertirla en una predicción de fechas.;Revisión docente pendiente
+3;7;2;8;CN07 OA 10;45;REUSO_dua,REUSO_materials;;Distancia / dirección del viento;Distingue la ubicación del volcán de la dispersión de ceniza.;Revisión docente pendiente
+3;7;2;9;CN07 OA 10;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE;Marca dos localidades a igual distancia del volcán y añade la flecha del viento.;Distancia / dirección del viento;Distingue la ubicación del volcán de la dispersión de ceniza.;Revisión docente pendiente
+3;7;2;10;CN07 OA 11;45;REUSO_dua,REUSO_materials;;Metamorfismo / fusión;Propone una ruta sin material fundido.;Revisión docente pendiente
+3;7;2;11;CN07 OA 11;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE;Bloquea la fusión en tu ciclo de rocas. ¿Qué camino sigue abierto?;Metamorfismo / fusión;Propone una ruta sin material fundido.;Revisión docente pendiente
+3;7;2;12;CN07 OA 12;45;REUSO_dua,REUSO_materials;;Dato diario / serie larga;Distingue variabilidad diaria de tendencia.;Revisión docente pendiente
+3;7;2;13;CN07 OA 12;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE;Sustituye el último día de tu serie por una jornada fría. ¿Qué conclusión resiste?;Dato diario / serie larga;Distingue variabilidad diaria de tendencia.;Revisión docente pendiente
+3;7;2;14;CN07 OA 07,CN07 OA 08,CN07 OA 09,CN07 OA 10,CN07 OA 11,CN07 OA 12;45;INTEGRACION,REUSO_dua,REUSO_materials,REUSO_obj;;;;Revisión docente pendiente
+3;7;3;1;CN07 OA 05,CN07 OA 06,CN07 OA 04;90;INTEGRACION,REUSO_dua,REUSO_materials,REUSO_act;;;;Revisión docente pendiente
+3;7;3;2;CN07 OA 05;45;REUSO_dua,REUSO_materials;;Núcleo delimitado / sin núcleo delimitado;Reconoce que ambas son celulares y distingue su organización.;Revisión docente pendiente
+3;7;3;3;CN07 OA 05;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE;Oculta el tamaño en las fichas de levadura y bacteria. ¿Qué rasgo conserva la distinción?;Núcleo delimitado / sin núcleo delimitado;Reconoce que ambas son celulares y distingue su organización.;Revisión docente pendiente
+3;7;3;4;CN07 OA 06;45;REUSO_dua,REUSO_materials;;Proceso / producto;Vincula la función del microorganismo con una transformación.;Revisión docente pendiente
+3;7;3;5;CN07 OA 06;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE;Tapa el producto de las dos fichas y usa el cambio observado para reconstruirlo.;Proceso / producto;Vincula la función del microorganismo con una transformación.;Revisión docente pendiente
+3;7;3;6;CN07 OA 04;45;REUSO_dua,REUSO_materials;;Entrada / respuesta interna;Reconoce cooperación de varias defensas.;Revisión docente pendiente
+3;7;3;7;CN07 OA 04;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE;En el modelo de defensas oculta la barrera externa. ¿Qué queda activo?;Entrada / respuesta interna;Reconoce cooperación de varias defensas.;Revisión docente pendiente
+3;7;3;8;CN07 OA 05,CN07 OA 06,CN07 OA 04;45;INTEGRACION,REUSO_dua,REUSO_materials,REUSO_obj;;;;Revisión docente pendiente
+3;7;4;1;CN07 OA 01,CN07 OA 02,CN07 OA 03;90;INTEGRACION,REUSO_dua,REUSO_materials,REUSO_act;;;;Revisión docente pendiente
+3;7;4;2;CN07 OA 01;45;REUSO_dua,REUSO_materials;;Presión externa / límite personal;Justifica la respuesta relacionando dos dimensiones.;Revisión docente pendiente
+3;7;4;3;CN07 OA 01;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE;Quita del relato la opinión del grupo. ¿Qué decisión sigue correspondiendo al personaje?;Presión externa / límite personal;Justifica la respuesta relacionando dos dimensiones.;Revisión docente pendiente
+3;7;4;4;CN07 OA 02;45;REUSO_dua,REUSO_materials;;Estimación / observación;Explica por qué el calendario por sí solo no confirma ovulación.;Revisión docente pendiente
+3;7;4;5;CN07 OA 02;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE;En la línea anterior mueve el día supuesto de ovulación. ¿Qué certeza desaparece?;Estimación / observación;Explica por qué el calendario por sí solo no confirma ovulación.;Revisión docente pendiente
+3;7;4;6;CN07 OA 03;45;REUSO_dua,REUSO_materials;;Signo visible / información clínica;Señala el límite de esa inferencia sin diagnosticar.;Revisión docente pendiente
+3;7;4;7;CN07 OA 03;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE;Vuelve a la fuente sobre transmisión. ¿Qué frase corregirías en un mensaje que descarta infección sin síntomas?;Signo visible / información clínica;Señala el límite de esa inferencia sin diagnosticar.;Revisión docente pendiente
+3;7;4;8;CN07 OA 01,CN07 OA 02,CN07 OA 03;45;INTEGRACION,REUSO_dua,REUSO_materials,REUSO_obj;;;;Revisión docente pendiente
+4;8;1;1;CN08 OA 05,CN08 OA 06,CN08 OA 07;90;INTEGRACION,REUSO_dua,REUSO_materials,REUSO_act;;;;Revisión docente pendiente
+4;8;1;2;CN08 OA 05;45;REUSO_dua,REUSO_materials;;Pulmón / tejido distante;Reconstruye la conexión mediante circulación.;Revisión docente pendiente
+4;8;1;3;CN08 OA 05;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE;Interrumpe el intercambio pulmonar de tu esquema. ¿Qué cambia en el músculo?;Pulmón / tejido distante;Reconstruye la conexión mediante circulación.;Revisión docente pendiente
+4;8;1;4;CN08 OA 06;45;REUSO_dua,REUSO_materials,PRACTICA;;Control negativo / control positivo;Limita la conclusión a lo que detecta la prueba.;Revisión docente pendiente
+4;8;1;5;CN08 OA 06;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE,PRACTICA;Contrasta tu mancha problema con las de agua y aceite tras el secado.;Control negativo / control positivo;Limita la conclusión a lo que detecta la prueba.;Revisión docente pendiente
+4;8;1;6;CN08 OA 07;45;REUSO_dua,REUSO_materials;;Hábito / barrera del entorno;Ajusta la medida manteniendo el beneficio buscado.;Revisión docente pendiente
+4;8;1;7;CN08 OA 07;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE;Cambia el horario del caso ficticio y comprueba si tu propuesta sigue siendo posible.;Hábito / barrera del entorno;Ajusta la medida manteniendo el beneficio buscado.;Revisión docente pendiente
+4;8;1;8;CN08 OA 05,CN08 OA 06,CN08 OA 07;45;INTEGRACION,REUSO_dua,REUSO_materials,REUSO_obj;;;;Revisión docente pendiente
+4;8;2;1;CN08 OA 01,CN08 OA 02,CN08 OA 03,CN08 OA 04;90;INTEGRACION,REUSO_dua,REUSO_materials,REUSO_act;;;;Revisión docente pendiente
+4;8;2;2;CN08 OA 01;45;REUSO_dua,REUSO_materials;;Observado / inferido;Relaciona una revisión del modelo con evidencia adicional.;Revisión docente pendiente
+4;8;2;3;CN08 OA 01;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE;Vuelve al dibujo del corcho. ¿Qué afirmación requería otra observación?;Observado / inferido;Relaciona una revisión del modelo con evidencia adicional.;Revisión docente pendiente
+4;8;2;4;CN08 OA 02;45;REUSO_dua,REUSO_materials;;Estructura / función;Justifica una modificación según la función de la célula.;Revisión docente pendiente
+4;8;2;5;CN08 OA 02;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE;Compara tu célula inicial con una célula de raíz sin exposición a la luz.;Estructura / función;Justifica una modificación según la función de la célula.;Revisión docente pendiente
+4;8;2;6;CN08 OA 03;45;REUSO_dua,REUSO_materials,PRACTICA;;Dato de masa / dirección inferida;Distingue medición de interpretación sobre el agua.;Revisión docente pendiente
+4;8;2;7;CN08 OA 03;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE,PRACTICA;Conecta la flecha de tu membrana con la variación de masa del tejido.;Dato de masa / dirección inferida;Distingue medición de interpretación sobre el agua.;Revisión docente pendiente
+4;8;2;8;CN08 OA 04;45;REUSO_dua,REUSO_materials;;Pérdida de agua / entrada de CO₂;Reconoce el compromiso entre transpiración e intercambio de gases.;Revisión docente pendiente
+4;8;2;9;CN08 OA 04;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE;Sobre tu ruta vegetal marca los estomas. ¿Qué costo tiene cerrarlos?;Pérdida de agua / entrada de CO₂;Reconoce el compromiso entre transpiración e intercambio de gases.;Revisión docente pendiente
+4;8;2;10;CN08 OA 01,CN08 OA 02,CN08 OA 03,CN08 OA 04;45;INTEGRACION,REUSO_dua,REUSO_materials,REUSO_obj;;;;Revisión docente pendiente
+4;8;3;1;CN08 OA 08,CN08 OA 09,CN08 OA 10,CN08 OA 11;90;INTEGRACION,REUSO_dua,REUSO_materials,REUSO_act;;;;Revisión docente pendiente
+4;8;3;2;CN08 OA 08;45;REUSO_dua,REUSO_materials,PRACTICA;;Carga neta / redistribución;Explica por qué atraer no prueba cargas opuestas.;Revisión docente pendiente
+4;8;3;3;CN08 OA 08;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE,PRACTICA;Usa tu diagrama de atracción para explicar un papel inicialmente neutro.;Carga neta / redistribución;Explica por qué atraer no prueba cargas opuestas.;Revisión docente pendiente
+4;8;3;4;CN08 OA 09;45;REUSO_dua,REUSO_materials;;Disponibilidad / demanda;Identifica una restricción que cambia la elección.;Revisión docente pendiente
+4;8;3;5;CN08 OA 09;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE;Retira el almacenamiento del diseño anterior. ¿Cuándo faltaría suministro?;Disponibilidad / demanda;Identifica una restricción que cambia la elección.;Revisión docente pendiente
+4;8;3;6;CN08 OA 10;45;REUSO_dua,REUSO_materials,PRACTICA;;Rama / tramo común;Traza el camino cerrado antes de predecir el encendido.;Revisión docente pendiente
+4;8;3;7;CN08 OA 10;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE,PRACTICA;Mueve el interruptor desde una rama al tramo común de tu circuito.;Rama / tramo común;Traza el camino cerrado antes de predecir el encendido.;Revisión docente pendiente
+4;8;3;8;CN08 OA 11;45;REUSO_dua,REUSO_materials,PRACTICA;;Condición inicial / cambio térmico;Relaciona menor intercambio con la conservación térmica.;Revisión docente pendiente
+4;8;3;9;CN08 OA 11;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE,PRACTICA;Compara tus dos curvas en el mismo minuto. ¿Qué cambiaría con una bebida fría?;Condición inicial / cambio térmico;Relaciona menor intercambio con la conservación térmica.;Revisión docente pendiente
+4;8;3;10;CN08 OA 08,CN08 OA 09,CN08 OA 10,CN08 OA 11;45;INTEGRACION,REUSO_dua,REUSO_materials,REUSO_obj;;;;Revisión docente pendiente
+4;8;4;1;CN08 OA 12,CN08 OA 13,CN08 OA 14,CN08 OA 15;90;INTEGRACION,REUSO_dua,REUSO_materials,REUSO_act;;;;Revisión docente pendiente
+4;8;4;2;CN08 OA 12;45;REUSO_dua,REUSO_materials;;Trayectoria casi recta / gran desviación;Identifica la observación que discrimina entre modelos.;Revisión docente pendiente
+4;8;4;3;CN08 OA 12;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE;En el registro de la lámina de oro oculta las desviaciones grandes. ¿Qué evidencia se pierde?;Trayectoria casi recta / gran desviación;Identifica la observación que discrimina entre modelos.;Revisión docente pendiente
+4;8;4;4;CN08 OA 13;45;REUSO_dua,REUSO_materials;;Átomo / molécula;Conserva cantidades al pasar de mezcla a compuesto.;Revisión docente pendiente
+4;8;4;5;CN08 OA 13;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE;Reorganiza tu inventario de cuatro H y dos O en dos moléculas de agua.;Átomo / molécula;Conserva cantidades al pasar de mezcla a compuesto.;Revisión docente pendiente
+4;8;4;6;CN08 OA 14;45;REUSO_dua,REUSO_materials;;Posición / propiedad medida;Distingue tendencia de verificación.;Revisión docente pendiente
+4;8;4;7;CN08 OA 14;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE;Recupera la casilla oculta. ¿Qué patrón respalda tu predicción y con qué dato la revisarías?;Posición / propiedad medida;Distingue tendencia de verificación.;Revisión docente pendiente
+4;8;4;8;CN08 OA 15;45;REUSO_dua,REUSO_materials;;Sistema estudiado / porcentaje en masa;Exige la misma base y define la población de referencia.;Revisión docente pendiente
+4;8;4;9;CN08 OA 15;90;REUSO_dua,REUSO_materials,REUSO_prev,MISMA_EXPLICACION,ENLACE;Intercambia los títulos de tus tablas de abundancia. ¿Qué conclusión se vuelve engañosa?;Sistema estudiado / porcentaje en masa;Exige la misma base y define la población de referencia.;Revisión docente pendiente
+4;8;4;10;CN08 OA 12,CN08 OA 13,CN08 OA 14,CN08 OA 15;45;INTEGRACION,REUSO_dua,REUSO_materials,REUSO_obj;;;;Revisión docente pendiente
