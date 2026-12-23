@@ -1,0 +1,1050 @@
+[
+  {
+    "nivel": 5,
+    "tipo": "H",
+    "id": "a",
+    "pdf": 102,
+    "pagina": 100,
+    "texto": "Seleccionar preguntas significativas que se puedan investigar."
+  },
+  {
+    "nivel": 5,
+    "tipo": "H",
+    "id": "b",
+    "pdf": 102,
+    "pagina": 100,
+    "texto": "Formular predicciones de resultados de una investigación, de forma autónoma, fundamentándolas."
+  },
+  {
+    "nivel": 5,
+    "tipo": "H",
+    "id": "c",
+    "pdf": 102,
+    "pagina": 100,
+    "texto": "Planificar y llevar a cabo investigaciones guiadas experimentales y no experimentales: • sobre la base de una pregunta formulada por ellos u otros • considerando el cambio de una sola variable • trabajando de forma individual o colaborativa • obteniendo información sobre el tema en estudio a partir de diversas fuentes y aplicando estrategias para organizar y comunicar la información."
+  },
+  {
+    "nivel": 5,
+    "tipo": "H",
+    "id": "d",
+    "pdf": 102,
+    "pagina": 100,
+    "texto": "Medir y registrar datos en forma precisa con instrumentos de medición, especificando las unidades de medida y comparándolos, utilizando tablas, gráficos y TIC cuando corresponda."
+  },
+  {
+    "nivel": 5,
+    "tipo": "H",
+    "id": "e",
+    "pdf": 102,
+    "pagina": 100,
+    "texto": "Seleccionar materiales e instrumentos, usándolos de manera segura y adecuada e identificando los riesgos potenciales."
+  },
+  {
+    "nivel": 5,
+    "tipo": "H",
+    "id": "f",
+    "pdf": 102,
+    "pagina": 100,
+    "texto": "Formular explicaciones razonables y conclusiones a partir de la comparación entre los resultados obtenidos y sus predicciones."
+  },
+  {
+    "nivel": 5,
+    "tipo": "H",
+    "id": "g",
+    "pdf": 102,
+    "pagina": 100,
+    "texto": "Comunicar evidencias y conclusiones de una investigación, utilizando modelos, presentaciones, TIC e informes, entre otros."
+  },
+  {
+    "nivel": 5,
+    "tipo": "H",
+    "id": "h",
+    "pdf": 102,
+    "pagina": 100,
+    "texto": "Reflexionar y comunicar fortalezas y debilidades en la planificación y el desarrollo de sus investigaciones, en forma oral y escrita."
+  },
+  {
+    "nivel": 5,
+    "tipo": "OA",
+    "id": "1",
+    "pdf": 103,
+    "pagina": 101,
+    "texto": "Reconocer y explicar que los seres vivos están formados por una o más células y que estas se organizan en tejidos, órganos y sistemas."
+  },
+  {
+    "nivel": 5,
+    "tipo": "OA",
+    "id": "2",
+    "pdf": 103,
+    "pagina": 101,
+    "texto": "Identificar y describir, por medio de modelos, las estructuras básicas del sistema digestivo (boca, esófago, estómago, hígado, intestino delgado, intestino grueso, recto y ano) y sus funciones en la digestión, la absorción de alimentos y la eliminación de desechos."
+  },
+  {
+    "nivel": 5,
+    "tipo": "OA",
+    "id": "3",
+    "pdf": 103,
+    "pagina": 101,
+    "texto": "Explicar, por medio de modelos, la respiración (inspiración-espiración-intercambio de oxígeno y dióxido de carbono), identificando las estructuras básicas del sistema respiratorio (nariz, tráquea, bronquios, alvéolos, pulmones)."
+  },
+  {
+    "nivel": 5,
+    "tipo": "OA",
+    "id": "4",
+    "pdf": 103,
+    "pagina": 101,
+    "texto": "Explicar la función de transporte del sistema circulatorio (sustancias alimenticias, oxígeno y dióxido de carbono), identificando sus estructuras básicas (corazón, vasos sanguíneos y sangre)."
+  },
+  {
+    "nivel": 5,
+    "tipo": "OA",
+    "id": "5",
+    "pdf": 103,
+    "pagina": 101,
+    "texto": "Analizar el consumo de alimento diario (variedad, tamaño y frecuencia de porciones), reconociendo los alimentos para el crecimiento, la reparación, el desarrollo y el movimiento del cuerpo."
+  },
+  {
+    "nivel": 5,
+    "tipo": "OA",
+    "id": "6",
+    "pdf": 103,
+    "pagina": 101,
+    "texto": "Investigar en diversas fuentes y comunicar los efectos nocivos que produce el cigarrillo (humo del tabaco) en los sistemas respiratorio y circulatorio."
+  },
+  {
+    "nivel": 5,
+    "tipo": "OA",
+    "id": "7",
+    "pdf": 103,
+    "pagina": 101,
+    "texto": "Investigar e identificar algunos microorganismos beneficiosos y dañinos para la salud (bacterias, virus y hongos), y proponer medidas de cuidado e higiene del cuerpo."
+  },
+  {
+    "nivel": 5,
+    "tipo": "OA",
+    "id": "8",
+    "pdf": 103,
+    "pagina": 101,
+    "texto": "Reconocer los cambios que experimenta la energía eléctrica al pasar de una forma a otra (eléctrica a calórica, sonora, lumínica, etc.) e investigar los principales aportes de científicos en su estudio a lo largo del tiempo."
+  },
+  {
+    "nivel": 5,
+    "tipo": "OA",
+    "id": "9",
+    "pdf": 103,
+    "pagina": 101,
+    "texto": "Construir un circuito eléctrico simple (cable, ampolleta, interruptor y pila), usarlo para resolver problemas cotidianos y explicar su funcionamiento."
+  },
+  {
+    "nivel": 5,
+    "tipo": "OA",
+    "id": "10",
+    "pdf": 104,
+    "pagina": 102,
+    "texto": "Observar y distinguir, por medio de la investigación experimental, los materiales conductores (cobre y aluminio) y aisladores (plásticos y goma) de electricidad, relacionándolos con la manipulación segura de artefactos tecnológicos y circuitos eléctricos domiciliarios."
+  },
+  {
+    "nivel": 5,
+    "tipo": "OA",
+    "id": "11",
+    "pdf": 104,
+    "pagina": 102,
+    "texto": "Explicar la importancia de la energía eléctrica en la vida cotidiana y proponer medidas para promover su ahorro y su uso responsable."
+  },
+  {
+    "nivel": 5,
+    "tipo": "OA",
+    "id": "12",
+    "pdf": 104,
+    "pagina": 102,
+    "texto": "Describir la distribución del agua dulce y salada en la Tierra, considerando océanos, glaciares, ríos y lagos, aguas subterráneas, nubes, vapor de agua, etc., y comparar sus volúmenes, reconociendo la escasez relativa de agua dulce."
+  },
+  {
+    "nivel": 5,
+    "tipo": "OA",
+    "id": "13",
+    "pdf": 104,
+    "pagina": 102,
+    "texto": "Analizar y describir las características de los océanos y lagos: • variación de temperatura, luminosidad y presión en relación con la profundidad • diversidad de flora y fauna • movimiento de las aguas, como olas, mareas, corrientes (El Niño y Humboldt)"
+  },
+  {
+    "nivel": 5,
+    "tipo": "OA",
+    "id": "14",
+    "pdf": 104,
+    "pagina": 102,
+    "texto": "Investigar y explicar efectos positivos y negativos de la actividad humana en océanos, lagos, ríos, glaciares, entre otros, proponiendo acciones de protección de las reservas hídricas en Chile y comunicando sus resultados."
+  },
+  {
+    "nivel": 5,
+    "tipo": "A",
+    "id": "1",
+    "pdf": 79,
+    "pagina": 77,
+    "texto": "Demostrar curiosidad e interés por conocer seres vivos, objetos y/o eventos que conforman el entorno natural."
+  },
+  {
+    "nivel": 5,
+    "tipo": "A",
+    "id": "2",
+    "pdf": 79,
+    "pagina": 77,
+    "texto": "Manifestar un estilo de trabajo riguroso, honesto y perseverante para lograr los aprendizajes de la asignatura."
+  },
+  {
+    "nivel": 5,
+    "tipo": "A",
+    "id": "3",
+    "pdf": 79,
+    "pagina": 77,
+    "texto": "Reconocer la importancia del entorno natural y sus recursos, desarrollando conductas de cuidado y protección del ambiente."
+  },
+  {
+    "nivel": 5,
+    "tipo": "A",
+    "id": "4",
+    "pdf": 79,
+    "pagina": 77,
+    "texto": "Asumir responsabilidades e interactuar en forma colaborativa y flexible en los trabajos en equipo, aportando y enriqueciendo el trabajo común."
+  },
+  {
+    "nivel": 5,
+    "tipo": "A",
+    "id": "5",
+    "pdf": 79,
+    "pagina": 77,
+    "texto": "Manifestar compromiso con un estilo de vida saludable por medio del desarrollo físico y el autocuidado."
+  },
+  {
+    "nivel": 5,
+    "tipo": "A",
+    "id": "6",
+    "pdf": 79,
+    "pagina": 77,
+    "texto": "Reconocer la importancia de seguir normas y procedimientos que resguarden y promuevan la seguridad personal y colectiva."
+  },
+  {
+    "nivel": 6,
+    "tipo": "H",
+    "id": "a",
+    "pdf": 106,
+    "pagina": 104,
+    "texto": "Identificar preguntas simples de carácter científico, que permitan realizar una investigación y formular una predicción de los resultados de ésta, fundamentándolos."
+  },
+  {
+    "nivel": 6,
+    "tipo": "H",
+    "id": "b",
+    "pdf": 106,
+    "pagina": 104,
+    "texto": "Planificar y llevar a cabo investigaciones experimentales y no experimentales de manera independiente: • sobre la base de una pregunta formulada por ellos u otros • identificando variables que se mantienen, que cambian y que dan resultado en una investigación experimental • trabajando de forma individual o colaborativa • obteniendo información sobre el tema en estudio a partir de diversas fuentes y aplicando estrategias para organizar y comunicar la información"
+  },
+  {
+    "nivel": 6,
+    "tipo": "H",
+    "id": "c",
+    "pdf": 106,
+    "pagina": 104,
+    "texto": "Medir y registrar datos en forma precisa con instrumentos de medición, especificando las unidades de medida, identificando patrones simples y usando las TIC cuando corresponda."
+  },
+  {
+    "nivel": 6,
+    "tipo": "H",
+    "id": "d",
+    "pdf": 106,
+    "pagina": 104,
+    "texto": "Seleccionar materiales e instrumentos, usándolos de manera segura y adecuada e identificando los riesgos potenciales."
+  },
+  {
+    "nivel": 6,
+    "tipo": "H",
+    "id": "e",
+    "pdf": 106,
+    "pagina": 104,
+    "texto": "Formular explicaciones razonables y conclusiones, a partir de la comparación entre los resultados obtenidos en la experimentación y sus predicciones."
+  },
+  {
+    "nivel": 6,
+    "tipo": "H",
+    "id": "f",
+    "pdf": 106,
+    "pagina": 104,
+    "texto": "Comunicar y representar evidencias y conclusiones de una investigación, utilizando modelos, presentaciones, TIC e informes, entre otros."
+  },
+  {
+    "nivel": 6,
+    "tipo": "H",
+    "id": "g",
+    "pdf": 106,
+    "pagina": 104,
+    "texto": "Reflexionar, comunicar y proponer mejoras en sus investigaciones, identificando errores y aspectos a mejorar en sus procedimientos."
+  },
+  {
+    "nivel": 6,
+    "tipo": "OA",
+    "id": "1",
+    "pdf": 107,
+    "pagina": 105,
+    "texto": "Explicar, a partir de una investigación experimental, los requerimientos de agua, dióxido de carbono y energía lumínica para la producción de azúcar y la liberación de oxígeno en la fotosíntesis, comunicando sus resultados y los aportes de científicos en este campo a lo largo del tiempo."
+  },
+  {
+    "nivel": 6,
+    "tipo": "OA",
+    "id": "2",
+    "pdf": 107,
+    "pagina": 105,
+    "texto": "Representar, por medio de modelos, la transferencia de energía y materia desde los organismos fotosintéticos a otros seres vivos por medio de cadenas y redes alimentarias en diferentes ecosistemas."
+  },
+  {
+    "nivel": 6,
+    "tipo": "OA",
+    "id": "3",
+    "pdf": 107,
+    "pagina": 105,
+    "texto": "Analizar los efectos de la actividad humana sobre las redes alimentarias."
+  },
+  {
+    "nivel": 6,
+    "tipo": "OA",
+    "id": "4",
+    "pdf": 107,
+    "pagina": 105,
+    "texto": "Identificar y describir las funciones de las principales estructuras del sistema reproductor humano femenino y masculino."
+  },
+  {
+    "nivel": 6,
+    "tipo": "OA",
+    "id": "5",
+    "pdf": 107,
+    "pagina": 105,
+    "texto": "Describir y comparar los cambios que se producen en la pubertad en mujeres y hombres, reconociéndola como una etapa del desarrollo humano."
+  },
+  {
+    "nivel": 6,
+    "tipo": "OA",
+    "id": "6",
+    "pdf": 107,
+    "pagina": 105,
+    "texto": "Reconocer los beneficios de realizar actividad física en forma regular y de cuidar la higiene corporal en el período de la pubertad."
+  },
+  {
+    "nivel": 6,
+    "tipo": "OA",
+    "id": "7",
+    "pdf": 107,
+    "pagina": 105,
+    "texto": "Investigar y comunicar los efectos nocivos de algunas drogas para la salud, proponiendo conductas de protección."
+  },
+  {
+    "nivel": 6,
+    "tipo": "OA",
+    "id": "8",
+    "pdf": 107,
+    "pagina": 105,
+    "texto": "Explicar que la energía es necesaria para que los objetos cambien y los seres vivos realicen sus procesos vitales, y que la mayoría de los recursos energéticos proviene directa o indirectamente del Sol, dando ejemplos de ello."
+  },
+  {
+    "nivel": 6,
+    "tipo": "OA",
+    "id": "9",
+    "pdf": 107,
+    "pagina": 105,
+    "texto": "Investigar en forma experimental la transformación de la energía de una forma a otra, dando ejemplos y comunicando sus conclusiones."
+  },
+  {
+    "nivel": 6,
+    "tipo": "OA",
+    "id": "10",
+    "pdf": 107,
+    "pagina": 105,
+    "texto": "Demostrar, por medio de la investigación experimental, que el calor fluye de un objeto caliente a uno frío hasta que ambos alcanzan la misma temperatura."
+  },
+  {
+    "nivel": 6,
+    "tipo": "OA",
+    "id": "11",
+    "pdf": 107,
+    "pagina": 105,
+    "texto": "Clasificar los recursos naturales energéticos en no renovables y renovables y proponer medidas para el uso responsable de la energía."
+  },
+  {
+    "nivel": 6,
+    "tipo": "OA",
+    "id": "12",
+    "pdf": 108,
+    "pagina": 106,
+    "texto": "Explicar, a partir de modelos, que la materia está formada por partículas en movimiento en sus estados sólido, líquido y gaseoso."
+  },
+  {
+    "nivel": 6,
+    "tipo": "OA",
+    "id": "13",
+    "pdf": 108,
+    "pagina": 106,
+    "texto": "Demostrar, mediante la investigación experimental, los cambios de estado de la materia, como fusión, evaporación, ebullición, condensación, solidificación y sublimación."
+  },
+  {
+    "nivel": 6,
+    "tipo": "OA",
+    "id": "14",
+    "pdf": 108,
+    "pagina": 106,
+    "texto": "Diferenciar entre calor y temperatura, considerando que el calor es una forma de energía y la temperatura es la medida de lo caliente de un objeto."
+  },
+  {
+    "nivel": 6,
+    "tipo": "OA",
+    "id": "15",
+    "pdf": 108,
+    "pagina": 106,
+    "texto": "Medir e interpretar la información obtenida al calentar y enfriar el agua, considerando las transformaciones de un estado a otro."
+  },
+  {
+    "nivel": 6,
+    "tipo": "OA",
+    "id": "16",
+    "pdf": 108,
+    "pagina": 106,
+    "texto": "Describir las características de las capas de la Tierra (atmósfera, litósfera e hidrósfera) que posibilitan el desarrollo de la vida y proveen recursos para el ser humano, y proponer medidas de protección de dichas capas."
+  },
+  {
+    "nivel": 6,
+    "tipo": "OA",
+    "id": "17",
+    "pdf": 108,
+    "pagina": 106,
+    "texto": "Investigar experimentalmente la formación del suelo, sus propiedades (como color, textura y capacidad de retención de agua) y la importancia de protegerlo de la contaminación, comunicando sus resultados."
+  },
+  {
+    "nivel": 6,
+    "tipo": "OA",
+    "id": "18",
+    "pdf": 108,
+    "pagina": 106,
+    "texto": "Explicar las consecuencias de la erosión sobre la superficie de la Tierra, identificando los agentes que la provocan, como el viento, el agua y las actividades humanas."
+  },
+  {
+    "nivel": 6,
+    "tipo": "A",
+    "id": "1",
+    "pdf": 79,
+    "pagina": 77,
+    "texto": "Demostrar curiosidad e interés por conocer seres vivos, objetos y/o eventos que conforman el entorno natural."
+  },
+  {
+    "nivel": 6,
+    "tipo": "A",
+    "id": "2",
+    "pdf": 79,
+    "pagina": 77,
+    "texto": "Manifestar un estilo de trabajo riguroso, honesto y perseverante para lograr los aprendizajes de la asignatura."
+  },
+  {
+    "nivel": 6,
+    "tipo": "A",
+    "id": "3",
+    "pdf": 79,
+    "pagina": 77,
+    "texto": "Reconocer la importancia del entorno natural y sus recursos, desarrollando conductas de cuidado y protección del ambiente."
+  },
+  {
+    "nivel": 6,
+    "tipo": "A",
+    "id": "4",
+    "pdf": 79,
+    "pagina": 77,
+    "texto": "Asumir responsabilidades e interactuar en forma colaborativa y flexible en los trabajos en equipo, aportando y enriqueciendo el trabajo común."
+  },
+  {
+    "nivel": 6,
+    "tipo": "A",
+    "id": "5",
+    "pdf": 79,
+    "pagina": 77,
+    "texto": "Manifestar compromiso con un estilo de vida saludable por medio del desarrollo físico y el autocuidado."
+  },
+  {
+    "nivel": 6,
+    "tipo": "A",
+    "id": "6",
+    "pdf": 79,
+    "pagina": 77,
+    "texto": "Reconocer la importancia de seguir normas y procedimientos que resguarden y promuevan la seguridad personal y colectiva."
+  },
+  {
+    "nivel": 7,
+    "tipo": "H",
+    "id": "a",
+    "pdf": 146,
+    "pagina": 144,
+    "texto": "Observar y describir objetos, procesos y fenómenos del mundo natural y tecnológico, usando los sentidos."
+  },
+  {
+    "nivel": 7,
+    "tipo": "H",
+    "id": "b",
+    "pdf": 146,
+    "pagina": 144,
+    "texto": "Identificar preguntas y/o problemas que puedan ser resueltos mediante una investigación científica*."
+  },
+  {
+    "nivel": 7,
+    "tipo": "H",
+    "id": "c",
+    "pdf": 146,
+    "pagina": 144,
+    "texto": "Formular y fundamentar predicciones basadas en conocimiento científico."
+  },
+  {
+    "nivel": 7,
+    "tipo": "H",
+    "id": "d",
+    "pdf": 146,
+    "pagina": 144,
+    "texto": "Planificar una investigación experimental sobre la base de una pregunta y/o problema y diversas fuentes de información científica, considerando: • La selección de instrumentos y materiales a usar de acuerdo a las variables presentes en el estudio. • La manipulación de una variable. • La explicación clara de procedimientos posibles de replicar."
+  },
+  {
+    "nivel": 7,
+    "tipo": "H",
+    "id": "e",
+    "pdf": 146,
+    "pagina": 144,
+    "texto": "Planificar una investigación no experimental y/o documental a partir de una pregunta científica y de diversas fuentes de información, e identificar las ideas centrales de un documento."
+  },
+  {
+    "nivel": 7,
+    "tipo": "H",
+    "id": "f",
+    "pdf": 146,
+    "pagina": 144,
+    "texto": "Llevar a cabo el plan de una investigación científica*, midiendo y registrando evidencias con el apoyo de las TIC."
+  },
+  {
+    "nivel": 7,
+    "tipo": "H",
+    "id": "g",
+    "pdf": 146,
+    "pagina": 144,
+    "texto": "Organizar el trabajo colaborativo, asignando responsabilidades, comunicándose en forma efectiva y siguiendo normas de seguridad."
+  },
+  {
+    "nivel": 7,
+    "tipo": "H",
+    "id": "h",
+    "pdf": 146,
+    "pagina": 144,
+    "texto": "Organizar y presentar datos cuantitativos y/o cualitativos en tablas, gráficos, modelos u otras representaciones, con la ayuda de las TIC."
+  },
+  {
+    "nivel": 7,
+    "tipo": "H",
+    "id": "i",
+    "pdf": 146,
+    "pagina": 144,
+    "texto": "Crear, seleccionar, usar y ajustar modelos simples, en forma colaborativa, para apoyar explicaciones de eventos frecuentes y regulares."
+  },
+  {
+    "nivel": 7,
+    "tipo": "H",
+    "id": "j",
+    "pdf": 146,
+    "pagina": 144,
+    "texto": "Examinar los resultados de una investigación científica* para plantear inferencias y conclusiones: • Determinando relaciones, tendencias y patrones de la variable en estudio. • Usando expresiones y operaciones matemáticas cuando sea pertinente, por ejemplo: proporciones, porcentaje, escalas, unidades, notación científica, frecuencias y medidas de tendencia central (promedio, mediana y moda)."
+  },
+  {
+    "nivel": 7,
+    "tipo": "H",
+    "id": "k",
+    "pdf": 147,
+    "pagina": 145,
+    "texto": "Evaluar la investigación científica* con el fin de perfeccionarla, considerando: • La validez y confiabilidad de los resultados. • La replicabilidad de los procedimientos. • Las posibles aplicaciones tecnológicas. • El desempeño personal y grupal."
+  },
+  {
+    "nivel": 7,
+    "tipo": "H",
+    "id": "l",
+    "pdf": 147,
+    "pagina": 145,
+    "texto": "Comunicar y explicar conocimientos provenientes de investigaciones científicas*, en forma oral y escrita, incluyendo tablas, gráficos, modelos y TIC."
+  },
+  {
+    "nivel": 7,
+    "tipo": "H",
+    "id": "m",
+    "pdf": 147,
+    "pagina": 145,
+    "texto": "Discutir en forma oral y escrita las ideas para diseñar una investigación científica*, las posibles aplicaciones y soluciones a problemas tecnológicos, las teorías, las predicciones y las conclusiones."
+  },
+  {
+    "nivel": 7,
+    "tipo": "OA",
+    "id": "1",
+    "pdf": 147,
+    "pagina": 145,
+    "texto": "Explicar los aspectos biológicos, afectivos y sociales que se integran en la sexualidad, considerando: • Los cambios físicos que ocurren durante la pubertad. • La relación afectiva entre dos personas en la intimidad y el respeto mutuo. • La responsabilidad individual."
+  },
+  {
+    "nivel": 7,
+    "tipo": "OA",
+    "id": "2",
+    "pdf": 147,
+    "pagina": 145,
+    "texto": "Explicar la formación de un nuevo individuo, considerando: • El ciclo menstrual (días fértiles, menstruación y ovulación). • La participación de espermatozoides y ovocitos. • Métodos de control de la natalidad. • La paternidad y la maternidad responsables."
+  },
+  {
+    "nivel": 7,
+    "tipo": "OA",
+    "id": "3",
+    "pdf": 147,
+    "pagina": 145,
+    "texto": "Describir, por medio de la investigación, las características de infecciones de transmisión sexual (ITS), como sida y herpes, entre otros, considerando sus: • Mecanismos de transmisión. • Medidas de prevención. • Síntomas generales. • Consecuencias y posibles secuelas."
+  },
+  {
+    "nivel": 7,
+    "tipo": "OA",
+    "id": "4",
+    "pdf": 148,
+    "pagina": 146,
+    "texto": "Desarrollar modelos que expliquen las barreras defensivas (primaria, secundaria y terciaria) del cuerpo humano, considerando: • Agentes patógenos como Escherichia coli y el virus de la gripe. • Uso de vacunas contra infecciones comunes (influenza y meningitis, entre otras). • Alteraciones en sus respuestas, como en las alergias, las enfermedades autoinmunes y los rechazos a trasplantes de órganos."
+  },
+  {
+    "nivel": 7,
+    "tipo": "OA",
+    "id": "5",
+    "pdf": 148,
+    "pagina": 146,
+    "texto": "Comparar, usando modelos, microorganismos como virus, bacterias y hongos, en relación con: • Características estructurales (tamaño, forma y componentes). • Características comunes de los seres vivos (alimentación, reproducción, respiración, etc.). • Efectos sobre la salud humana (positivos y negativos)."
+  },
+  {
+    "nivel": 7,
+    "tipo": "OA",
+    "id": "6",
+    "pdf": 148,
+    "pagina": 146,
+    "texto": "Investigar y explicar el rol de microorganismos (bacterias y hongos) en la biotecnología, como en la: • Descontaminación ambiental. • Producción de alimentos y fármacos. • Obtención del cobre. • Generación de metano."
+  },
+  {
+    "nivel": 7,
+    "tipo": "OA",
+    "id": "7",
+    "pdf": 148,
+    "pagina": 146,
+    "texto": "Planificar y conducir una investigación experimental para proveer evidencias que expliquen los efectos de las fuerzas gravitacional, de roce y elástica, entre otras, en situaciones cotidianas."
+  },
+  {
+    "nivel": 7,
+    "tipo": "OA",
+    "id": "8",
+    "pdf": 148,
+    "pagina": 146,
+    "texto": "Explorar y describir cualitativamente la presión, considerando sus efectos en: • Sólidos, como en herramientas mecánicas. • Líquidos, como en máquinas hidráulicas. • Gases, como en la atmósfera."
+  },
+  {
+    "nivel": 7,
+    "tipo": "OA",
+    "id": "9",
+    "pdf": 148,
+    "pagina": 146,
+    "texto": "Explicar, con el modelo de la tectónica de placas, los patrones de distribución de la actividad geológica (volcanes y sismos), los tipos de interacción entre las placas (convergente, divergente y transformante) y su importancia en la teoría de la deriva continental."
+  },
+  {
+    "nivel": 7,
+    "tipo": "OA",
+    "id": "10",
+    "pdf": 148,
+    "pagina": 146,
+    "texto": "Explicar, sobre la base de evidencias y por medio de modelos, la actividad volcánica y sus consecuencias en la naturaleza y la sociedad."
+  },
+  {
+    "nivel": 7,
+    "tipo": "OA",
+    "id": "11",
+    "pdf": 148,
+    "pagina": 146,
+    "texto": "Crear modelos que expliquen el ciclo de las rocas, la formación y modificación de las rocas ígneas, metamórficas y sedimentarias, en función de la temperatura, la presión y la erosión."
+  },
+  {
+    "nivel": 7,
+    "tipo": "OA",
+    "id": "12",
+    "pdf": 148,
+    "pagina": 146,
+    "texto": "Demostrar, por medio de modelos, que comprenden que el clima en la Tierra, tanto local como global, es dinámico y se produce por la interacción de múltiples variables, como la presión, la temperatura y la humedad atmosférica, la circulación de la atmósfera y del agua, la posición geográfica, la rotación y la traslación de la Tierra."
+  },
+  {
+    "nivel": 7,
+    "tipo": "OA",
+    "id": "13",
+    "pdf": 149,
+    "pagina": 147,
+    "texto": "Investigar experimentalmente y explicar el comportamiento de gases ideales en situaciones cotidianas, considerando: • Factores como presión, volumen y temperatura. • Las leyes que los modelan. • La teoría cinético-molecular."
+  },
+  {
+    "nivel": 7,
+    "tipo": "OA",
+    "id": "14",
+    "pdf": 149,
+    "pagina": 147,
+    "texto": "Investigar experimentalmente y explicar la clasificación de la materia en sustancias puras y mezclas (homogéneas y heterogéneas), los procedimientos de separación de mezclas (decantación, filtración, tamizado y destilación), considerando su aplicación industrial en la metalurgia, la minería y el tratamiento de aguas servidas, entre otros."
+  },
+  {
+    "nivel": 7,
+    "tipo": "OA",
+    "id": "15",
+    "pdf": 149,
+    "pagina": 147,
+    "texto": "Investigar experimentalmente los cambios de la materia y argumentar con evidencia empírica que estos pueden ser físicos o químicos."
+  },
+  {
+    "nivel": 7,
+    "tipo": "A",
+    "id": "A",
+    "pdf": 142,
+    "pagina": 140,
+    "texto": "Mostrar curiosidad, creatividad e interés por conocer y comprender los fenómenos del entorno natural y tecnológico, disfrutando del crecimiento intelectual que genera el conocimiento científico y valorando su importancia para el desarrollo de la sociedad."
+  },
+  {
+    "nivel": 7,
+    "tipo": "A",
+    "id": "B",
+    "pdf": 142,
+    "pagina": 140,
+    "texto": "Esforzarse y perseverar en el trabajo personal entendiendo que los logros se obtienen solo después de un trabajo riguroso, y que los datos empíricamente confiables se obtienen si se trabaja con precisión y orden."
+  },
+  {
+    "nivel": 7,
+    "tipo": "A",
+    "id": "C",
+    "pdf": 142,
+    "pagina": 140,
+    "texto": "Trabajar responsablemente en forma proactiva y colaborativa, considerando y respetando los variados aportes del equipo y manifestando disposición a entender los argumentos de otros en las soluciones a problemas científicos."
+  },
+  {
+    "nivel": 7,
+    "tipo": "A",
+    "id": "D",
+    "pdf": 142,
+    "pagina": 140,
+    "texto": "Manifestar una actitud de pensamiento crítico, buscando rigurosidad y replicabilidad de las evidencias para sustentar las respuestas, las soluciones o las hipótesis."
+  },
+  {
+    "nivel": 7,
+    "tipo": "A",
+    "id": "E",
+    "pdf": 142,
+    "pagina": 140,
+    "texto": "Usar de manera responsable y efectiva las tecnologías de la comunicación para favorecer las explicaciones científicas y el procesamiento de evidencias, dando crédito al trabajo de otros y respetando la propiedad y la privacidad de las personas."
+  },
+  {
+    "nivel": 7,
+    "tipo": "A",
+    "id": "F",
+    "pdf": 142,
+    "pagina": 140,
+    "texto": "Demostrar valoración y cuidado por la salud y la integridad de las personas, evitando conductas de riesgo, considerando medidas de seguridad y tomando conciencia de las implicancias éticas de los avances científicos y tecnológicos."
+  },
+  {
+    "nivel": 7,
+    "tipo": "A",
+    "id": "G",
+    "pdf": 142,
+    "pagina": 140,
+    "texto": "Reconocer la importancia del entorno natural y sus recursos, y manifestar conductas de cuidado y uso eficiente de los recursos naturales y energéticos en favor del desarrollo sustentable y la protección del ambiente."
+  },
+  {
+    "nivel": 7,
+    "tipo": "A",
+    "id": "H",
+    "pdf": 142,
+    "pagina": 140,
+    "texto": "Demostrar valoración e interés por los aportes de hombres y mujeres al conocimiento científico y reconocer que desde siempre los seres humanos han intentado comprender el mundo."
+  },
+  {
+    "nivel": 8,
+    "tipo": "H",
+    "id": "a",
+    "pdf": 152,
+    "pagina": 150,
+    "texto": "Observar y describir objetos, procesos y fenómenos del mundo natural y tecnológico, usando los sentidos."
+  },
+  {
+    "nivel": 8,
+    "tipo": "H",
+    "id": "b",
+    "pdf": 152,
+    "pagina": 150,
+    "texto": "Identificar preguntas y/o problemas que puedan ser resueltos mediante una investigación científica*."
+  },
+  {
+    "nivel": 8,
+    "tipo": "H",
+    "id": "c",
+    "pdf": 152,
+    "pagina": 150,
+    "texto": "Formular y fundamentar predicciones basadas en conocimiento científico."
+  },
+  {
+    "nivel": 8,
+    "tipo": "H",
+    "id": "d",
+    "pdf": 152,
+    "pagina": 150,
+    "texto": "Planificar una investigación experimental sobre la base de una pregunta y/o problema y diversas fuentes de información científica, considerando: • La selección de instrumentos y materiales a usar de acuerdo a las variables presentes en el estudio. • La manipulación de una variable. • La explicación clara de procedimientos posibles de replicar."
+  },
+  {
+    "nivel": 8,
+    "tipo": "H",
+    "id": "e",
+    "pdf": 152,
+    "pagina": 150,
+    "texto": "Planificar una investigación no experimental y/o documental a partir de una pregunta científica y de diversas fuentes de información, e identificar las ideas centrales de un documento."
+  },
+  {
+    "nivel": 8,
+    "tipo": "H",
+    "id": "f",
+    "pdf": 152,
+    "pagina": 150,
+    "texto": "Llevar a cabo el plan de una investigación científica*, midiendo y registrando evidencias con el apoyo de las TIC."
+  },
+  {
+    "nivel": 8,
+    "tipo": "H",
+    "id": "g",
+    "pdf": 152,
+    "pagina": 150,
+    "texto": "Organizar el trabajo colaborativo, asignando responsabilidades, comunicándose en forma efectiva y siguiendo normas de seguridad."
+  },
+  {
+    "nivel": 8,
+    "tipo": "H",
+    "id": "h",
+    "pdf": 152,
+    "pagina": 150,
+    "texto": "Organizar y presentar datos cuantitativos y/o cualitativos en tablas, gráficos, modelos u otras representaciones, con la ayuda de las TIC."
+  },
+  {
+    "nivel": 8,
+    "tipo": "H",
+    "id": "i",
+    "pdf": 152,
+    "pagina": 150,
+    "texto": "Crear, seleccionar, usar y ajustar modelos simples, en forma colaborativa, para apoyar explicaciones de eventos frecuentes y regulares."
+  },
+  {
+    "nivel": 8,
+    "tipo": "H",
+    "id": "j",
+    "pdf": 152,
+    "pagina": 150,
+    "texto": "Examinar los resultados de una investigación científica* para plantear inferencias y conclusiones: • Determinando relaciones, tendencias y patrones de la variable en estudio. • Usando expresiones y operaciones matemáticas cuando sea pertinente, por ejemplo: proporciones, porcentaje, escalas, unidades, notación científica, frecuencias y medidas de tendencia central (promedio, mediana y moda)."
+  },
+  {
+    "nivel": 8,
+    "tipo": "H",
+    "id": "k",
+    "pdf": 153,
+    "pagina": 151,
+    "texto": "Evaluar la investigación científica* con el fin de perfeccionarla, considerando: • La validez y confiabilidad de los resultados. • La replicabilidad de los procedimientos. • Las posibles aplicaciones tecnológicas. • El desempeño personal y grupal."
+  },
+  {
+    "nivel": 8,
+    "tipo": "H",
+    "id": "l",
+    "pdf": 153,
+    "pagina": 151,
+    "texto": "Comunicar y explicar conocimientos provenientes de investigaciones científicas*, en forma oral y escrita, incluyendo tablas, gráficos, modelos y TIC."
+  },
+  {
+    "nivel": 8,
+    "tipo": "H",
+    "id": "m",
+    "pdf": 153,
+    "pagina": 151,
+    "texto": "Discutir en forma oral y escrita las ideas para diseñar una investigación científica*, las posibles aplicaciones y soluciones a problemas tecnológicos, las teorías, las predicciones y las conclusiones."
+  },
+  {
+    "nivel": 8,
+    "tipo": "OA",
+    "id": "1",
+    "pdf": 153,
+    "pagina": 151,
+    "texto": "Explicar que los modelos de la célula han evolucionado sobre la base de evidencias, como las aportadas por científicos como Hooke, Leeuwenhoek, Virchow, Schleiden y Schwann."
+  },
+  {
+    "nivel": 8,
+    "tipo": "OA",
+    "id": "2",
+    "pdf": 153,
+    "pagina": 151,
+    "texto": "Desarrollar modelos que expliquen la relación entre la función de una célula y sus partes, considerando: • Sus estructuras (núcleo, citoplasma, membrana celular, pared celular, vacuolas, mitocondria, cloroplastos, entre otras). • Células eucariontes (animal y vegetal) y procariontes. • Tipos celulares (como intestinal, muscular, nervioso, pancreático)."
+  },
+  {
+    "nivel": 8,
+    "tipo": "OA",
+    "id": "3",
+    "pdf": 153,
+    "pagina": 151,
+    "texto": "Explicar, por medio de la experimentación, los mecanismos de intercambio de partículas entre la célula (en animales y plantas) y su ambiente por difusión y osmosis."
+  },
+  {
+    "nivel": 8,
+    "tipo": "OA",
+    "id": "4",
+    "pdf": 153,
+    "pagina": 151,
+    "texto": "Crear modelos que expliquen que las plantas tienen estructuras especializadas para responder a estímulos del medioambiente, similares a las del cuerpo humano, considerando los procesos de transporte de sustancia e intercambio de gases."
+  },
+  {
+    "nivel": 8,
+    "tipo": "OA",
+    "id": "5",
+    "pdf": 154,
+    "pagina": 152,
+    "texto": "Explicar, basándose en evidencias, la interacción de sistemas del cuerpo humano organizados por estructuras especializadas que contribuyen a su equilibrio, considerando: • La digestión de los alimentos por medio de la acción de enzimas digestivas y su absorción o paso a la sangre. • El rol del sistema circulatorio en el transporte de sustancias como nutrientes, gases, desechos metabólicos y anticuerpos. • El proceso de ventilación pulmonar e intercambio gaseoso a nivel alveolar. • El rol del sistema excretor en relación con la filtración de la sangre, la regulación de la cantidad de agua en el cuerpo y la eliminación de desechos. • La prevención de enfermedades debido al consumo excesivo de sustancias, como tabaco, alcohol, grasas y sodio, que se relacionan con estos sistemas."
+  },
+  {
+    "nivel": 8,
+    "tipo": "OA",
+    "id": "6",
+    "pdf": 154,
+    "pagina": 152,
+    "texto": "Investigar experimentalmente y explicar las características de los nutrientes (carbohidratos, proteínas, grasas, vitaminas, minerales y agua) en los alimentos y sus efectos para la salud humana."
+  },
+  {
+    "nivel": 8,
+    "tipo": "OA",
+    "id": "7",
+    "pdf": 154,
+    "pagina": 152,
+    "texto": "Analizar y evaluar, basándose en evidencias, los factores que contribuyen a mantener un cuerpo saludable, proponiendo un plan que considere: • Una alimentación balanceada. • Un ejercicio físico regular. • Evitar consumo de alcohol, tabaco y drogas."
+  },
+  {
+    "nivel": 8,
+    "tipo": "OA",
+    "id": "8",
+    "pdf": 154,
+    "pagina": 152,
+    "texto": "Analizar las fuerzas eléctricas, considerando: • Los tipos de electricidad. • Los métodos de electrización (fricción, contacto e inducción). • La planificación, conducción y evaluación de experimentos para evidenciar las interacciones eléctricas. • La evaluación de los riesgos en la vida cotidiana y las posibles soluciones."
+  },
+  {
+    "nivel": 8,
+    "tipo": "OA",
+    "id": "9",
+    "pdf": 154,
+    "pagina": 152,
+    "texto": "Investigar, explicar y evaluar las tecnologías que permiten la generación de energía eléctrica, como ocurre en pilas o baterías, en paneles fotovoltaicos y en generadores (eólicos, hidroeléctricos o nucleares, entre otros)."
+  },
+  {
+    "nivel": 8,
+    "tipo": "OA",
+    "id": "10",
+    "pdf": 154,
+    "pagina": 152,
+    "texto": "Analizar un circuito eléctrico domiciliario y comparar experimentalmente los circuitos eléctricos, en serie y en paralelo, en relación con la: • Energía eléctrica. • Diferencia de potencial. • Intensidad de corriente. • Potencia eléctrica. • Resistencia eléctrica. • Eficiencia energética."
+  },
+  {
+    "nivel": 8,
+    "tipo": "OA",
+    "id": "11",
+    "pdf": 155,
+    "pagina": 153,
+    "texto": "Desarrollar modelos e investigaciones experimentales que expliquen el calor como un proceso de transferencia de energía térmica entre dos o más cuerpos que están a diferentes temperaturas, o entre una fuente térmica y un objeto, considerando: • Las formas en que se propaga (conducción, convección y radiación). • Los efectos que produce (cambio de temperatura, deformación y cambio de estado, entre otros). • La cantidad de calor cedida y absorbida en un proceso térmico. • Objetos tecnológicos que protegen de altas o bajas temperaturas a seres vivos y objetos. • Su diferencia con la temperatura (a nivel de sus partículas). • Mediciones de temperatura, usando termómetro y variadas escalas, como Celsius, Kelvin y Fahrenheit, entre otras."
+  },
+  {
+    "nivel": 8,
+    "tipo": "OA",
+    "id": "12",
+    "pdf": 155,
+    "pagina": 153,
+    "texto": "Investigar y analizar cómo ha evolucionado el conocimiento de la constitución de la materia, considerando los aportes y las evidencias de: • La teoría atómica de Dalton. • Los modelos atómicos desarrollados por Thomson, Rutherford y Bohr, entre otros."
+  },
+  {
+    "nivel": 8,
+    "tipo": "OA",
+    "id": "13",
+    "pdf": 155,
+    "pagina": 153,
+    "texto": "Desarrollar modelos que expliquen que la materia está constituida por átomos que interactúan, generando diversas partículas y sustancias."
+  },
+  {
+    "nivel": 8,
+    "tipo": "OA",
+    "id": "14",
+    "pdf": 155,
+    "pagina": 153,
+    "texto": "Usar la tabla periódica como un modelo para predecir las propiedades relativas de los elementos químicos basándose en los patrones de sus átomos, considerando: • El número atómico. • La masa atómica. • La conductividad eléctrica. • La conductividad térmica. • El brillo. • Los enlaces que se pueden formar."
+  },
+  {
+    "nivel": 8,
+    "tipo": "OA",
+    "id": "15",
+    "pdf": 155,
+    "pagina": 153,
+    "texto": "Investigar y argumentar, basándose en evidencias, que existen algunos elementos químicos más frecuentes en la Tierra que son comunes en los seres vivos y son soporte para la vida, como el carbono, el hidrógeno, el oxígeno y el nitrógeno."
+  },
+  {
+    "nivel": 8,
+    "tipo": "A",
+    "id": "A",
+    "pdf": 142,
+    "pagina": 140,
+    "texto": "Mostrar curiosidad, creatividad e interés por conocer y comprender los fenómenos del entorno natural y tecnológico, disfrutando del crecimiento intelectual que genera el conocimiento científico y valorando su importancia para el desarrollo de la sociedad."
+  },
+  {
+    "nivel": 8,
+    "tipo": "A",
+    "id": "B",
+    "pdf": 142,
+    "pagina": 140,
+    "texto": "Esforzarse y perseverar en el trabajo personal entendiendo que los logros se obtienen solo después de un trabajo riguroso, y que los datos empíricamente confiables se obtienen si se trabaja con precisión y orden."
+  },
+  {
+    "nivel": 8,
+    "tipo": "A",
+    "id": "C",
+    "pdf": 142,
+    "pagina": 140,
+    "texto": "Trabajar responsablemente en forma proactiva y colaborativa, considerando y respetando los variados aportes del equipo y manifestando disposición a entender los argumentos de otros en las soluciones a problemas científicos."
+  },
+  {
+    "nivel": 8,
+    "tipo": "A",
+    "id": "D",
+    "pdf": 142,
+    "pagina": 140,
+    "texto": "Manifestar una actitud de pensamiento crítico, buscando rigurosidad y replicabilidad de las evidencias para sustentar las respuestas, las soluciones o las hipótesis."
+  },
+  {
+    "nivel": 8,
+    "tipo": "A",
+    "id": "E",
+    "pdf": 142,
+    "pagina": 140,
+    "texto": "Usar de manera responsable y efectiva las tecnologías de la comunicación para favorecer las explicaciones científicas y el procesamiento de evidencias, dando crédito al trabajo de otros y respetando la propiedad y la privacidad de las personas."
+  },
+  {
+    "nivel": 8,
+    "tipo": "A",
+    "id": "F",
+    "pdf": 142,
+    "pagina": 140,
+    "texto": "Demostrar valoración y cuidado por la salud y la integridad de las personas, evitando conductas de riesgo, considerando medidas de seguridad y tomando conciencia de las implicancias éticas de los avances científicos y tecnológicos."
+  },
+  {
+    "nivel": 8,
+    "tipo": "A",
+    "id": "G",
+    "pdf": 142,
+    "pagina": 140,
+    "texto": "Reconocer la importancia del entorno natural y sus recursos, y manifestar conductas de cuidado y uso eficiente de los recursos naturales y energéticos en favor del desarrollo sustentable y la protección del ambiente."
+  },
+  {
+    "nivel": 8,
+    "tipo": "A",
+    "id": "H",
+    "pdf": 142,
+    "pagina": 140,
+    "texto": "Demostrar valoración e interés por los aportes de hombres y mujeres al conocimiento científico y reconocer que desde siempre los seres humanos han intentado comprender el mundo."
+  }
+]

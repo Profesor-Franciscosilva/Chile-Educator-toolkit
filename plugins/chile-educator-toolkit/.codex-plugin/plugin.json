@@ -1,0 +1,41 @@
+{
+  "name": "chile-educator-toolkit",
+  "version": "0.14.0",
+  "description": "Plan science lessons, units, experiments and assessments in Spanish for grades 5 to 8 in Chile. Includes 62 curriculum guides. Teachers should verify curriculum updates and adapt activities to their class. No student records or external services are required.",
+  "author": {
+    "name": "Profesor-Franciscosilva",
+    "url": "https://github.com/Profesor-Franciscosilva/Chile-Educator-toolkit"
+  },
+  "homepage": "https://github.com/Profesor-Franciscosilva/Chile-Educator-toolkit",
+  "repository": "https://github.com/Profesor-Franciscosilva/Chile-Educator-toolkit",
+  "license": "CC-BY-SA-4.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Chile Educator Toolkit",
+    "shortDescription": "Science planning for Chile",
+    "longDescription": "Plan science lessons, units, experiments and assessments in Spanish for grades 5 to 8 in Chile. Includes 62 curriculum guides. Teachers should verify curriculum updates and adapt activities to their class. No student records or external services are required.",
+    "developerName": "Profesor-Franciscosilva",
+    "category": "Education",
+    "capabilities": [],
+    "websiteURL": "https://github.com/Profesor-Franciscosilva/Chile-Educator-toolkit",
+    "logo": "./assets/icon.png",
+    "composerIcon": "./assets/icon.png",
+    "defaultPrompt": [
+      "Prepara dos clases de 7.º básico sobre separación de mezclas.",
+      "Diseña una indagación sobre la energía para 6.º básico.",
+      "Propón un modelo de célula para 8.º básico con materiales de aula."
+    ]
+  },
+  "extensions": {
+    "com.openai": {
+      "publication": {
+        "translations": {
+          "es-CL": {
+            "subtitle": "Ciencias de 5.º a 8.º básico",
+            "description": "Planifica clases, unidades, experimentos y evaluaciones de Ciencias Naturales para 5.º a 8.º básico en Chile. Incluye 62 fichas de OA. Revisa la vigencia curricular y adapta las propuestas a tu curso. No requiere datos de estudiantes ni servicios externos."
+          }
+        }
+      }
+    }
+  }
+}

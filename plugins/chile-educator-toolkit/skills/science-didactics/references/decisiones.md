@@ -1,0 +1,26 @@
+# Opciones para Ciencias Naturales · v0.5
+
+Prioriza una acción pertinente al encargo. Las adaptaciones requieren comprobar que sean útiles en el curso. Los códigos remiten al original 3.2.0 de Gareth Manning, CC BY-SA 4.0.
+
+- **Adaptar** · Contrastar una explicación de IA solo en contenidos ya dominados. (ai-expertise-interrogation-designer · Fundamento original sin contraste externo)
+- **Adaptar** · Pedir contraejemplos y revisar respuestas complacientes. (ai-socratic-dialogue-designer · Fundamento original sin contraste externo)
+- **Adaptar** · Mostrar el error con su corrección y pedir una explicación nueva. (erroneous-example-designer · Fundamento original sin contraste externo)
+- **Adaptar** · Acotar la exploración inicial y cerrar con enseñanza explícita. (productive-failure-desirable-difficulty-designer · Fundamento original sin contraste externo)
+- **Adaptar** · Practicar una variable por vez antes de combinar condiciones. (practice-problem-sequence-designer · Fundamento original sin contraste externo)
+- **Adaptar** · Modelar cómo se elige una escala al leer un gráfico. (think-aloud-script-generator · Fundamento original sin contraste externo)
+- **Adaptar** · Formular una pregunta medible sobre sombra en el patio. (ecological-inquiry-anchor-designer · Fundamento original sin contraste externo)
+- **Adaptar** · Pasar de la experiencia a una predicción contrastable. (experiential-learning-cycle-designer · Fundamento original sin contraste externo)
+- **Adaptar** · Prever un registro equivalente en aula si la salida resulta inviable. (outdoor-learning-sequence-designer · Fundamento original sin contraste externo)
+- **Adaptar** · Anclar la unidad en un fenómeno que requiera explicación. (phenomenon-based-unit-anchor · Fundamento original sin contraste externo)
+- **Adaptar** · Verificar datos locales antes de atribuir causas a la camanchaca. (place-based-inquiry-anchor · Fundamento original sin contraste externo)
+- **Adaptar** · Distinguir reconocer un término de explicar el fenómeno. (three-part-lesson-designer · Fundamento original sin contraste externo)
+- **Adaptar** · Comparar dos circuitos cambiando solo la continuidad del conductor. (variation-theory-task-designer · Fundamento original sin contraste externo)
+- **Adaptar** · Anticipar una idea alternativa y diseñar cómo comprobarla. (pedagogical-content-knowledge-developer · Fundamento original sin contraste externo)
+- **Adaptar** · Vincular afirmación, dato y mecanismo que los conecta. (argument-structure-scaffold-generator · Fundamento original sin contraste externo)
+- **Adaptar** · Pedir un dato que permita descartar una hipótesis rival. (critical-thinking-task-designer · Fundamento original sin contraste externo)
+- **Adaptar** · Retomar la idea de un compañero y pedir evidencia. (dialogic-teaching-move-generator · Fundamento original sin contraste externo)
+- **Adaptar** · Separar resultados e interpretación al escribir un informe. (disciplinary-writing-scaffold · Fundamento original sin contraste externo)
+- **Adaptar** · Seleccionar discusión por parejas si se buscan explicaciones individuales previas. (discussion-protocol-selector · Fundamento original sin contraste externo)
+- **Adaptar** · Encadenar preguntas desde observación hasta mecanismo. (socratic-questioning-sequence-generator · Fundamento original sin contraste externo)
+- **Adaptar** · Proponer un cambio en el sistema y explicitar efectos inciertos. (leverage-and-response-design · Marco de diseño)
+- **Adaptar** · Dibujar un modelo inicial y pedir al autor que lo interprete. (mental-model-mapper · Marco de diseño)

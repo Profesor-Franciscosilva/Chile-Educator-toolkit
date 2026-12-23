@@ -6,6 +6,8 @@ Biblioteca de 15 Skills para planificar clases, secuencias EPA y recursos de aul
 
 ## Para docentes
 
+**[Instalar el plugin desde Ciencias Chile](instalar/README.md#instalar-como-plugin)** · 15 Skills en una instalación.
+
 **[Descargar e instalar en ChatGPT o Codex](instalar/README.md)** · Incluye una guía breve para quienes no tengan el menú Skills y un ejemplo para 7.º básico.
 
 ## Uso en Codex

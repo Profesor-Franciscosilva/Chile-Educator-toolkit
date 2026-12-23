@@ -1,0 +1,20 @@
+{
+  "name": "ciencias-chile",
+  "interface": {
+    "displayName": "Ciencias Chile"
+  },
+  "plugins": [
+    {
+      "name": "chile-educator-toolkit",
+      "source": {
+        "source": "local",
+        "path": "./plugins/chile-educator-toolkit"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Education"
+    }
+  ]
+}

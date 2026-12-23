@@ -3,6 +3,25 @@
 
 Elige una opción según la herramienta que uses. Puedes descargar los archivos sin instalar Git ni configurar SSH.
 
+## Instalar como plugin
+
+**[Descargar el plugin 0.14.0 para ChatGPT](https://raw.githubusercontent.com/Profesor-Franciscosilva/Chile-Educator-toolkit/main/instalar/Chile-Educator-Plugin-0.14.0.zip)**
+
+En [Complementos de ChatGPT](https://chatgpt.com/plugins), busca **Agregar archivo ZIP** y selecciona el archivo sin descomprimir si tu cuenta ofrece esa opción. Revisa el contenido y sigue las indicaciones de ChatGPT. Esta copia incluye las 15 Skills y no se actualiza automáticamente. Evita instalar también la Skill integrada si ya utilizas el plugin.
+
+### Marketplace de Codex · Ciencias Chile
+
+Con Codex CLI instalado, ejecuta estos comandos en orden desde la terminal.
+
+```sh
+codex plugin marketplace add https://github.com/Profesor-Franciscosilva/Chile-Educator-toolkit.git
+codex plugin add chile-educator-toolkit@ciencias-chile
+```
+
+Abre una sesión nueva de Codex. Pide «Usa Chile Educator Toolkit para planificar una clase de 45 minutos de Ciencias Naturales para 6.º básico sobre cambios en la pubertad. Incluye una actividad que respete la privacidad del curso».
+
+El catálogo Ciencias Chile se distribuye desde este repositorio. Su instalación local se probó con Codex CLI. La aprobación en el directorio público de OpenAI es un proceso independiente. [Ver el contenido del plugin](../plugins/chile-educator-toolkit/).
+
 ## ChatGPT con menú Skills
 
 1. [Descarga la Skill para ChatGPT](https://raw.githubusercontent.com/Profesor-Franciscosilva/Chile-Educator-toolkit/main/instalar/Chile-Educator-ChatGPT-0.14.0.zip). Conserva el ZIP.

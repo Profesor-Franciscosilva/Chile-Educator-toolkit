@@ -1,0 +1,982 @@
+[
+ {
+  "ficha": "adaptive-hint-sequence-designer",
+  "decision": "Adaptar",
+  "modulo": "interactive-science",
+  "uso": "Dar una pista por intento y comprobar el requisito previo.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "ai-expertise-interrogation-designer",
+  "decision": "Adaptar",
+  "modulo": "science-didactics",
+  "uso": "Contrastar una explicación de IA solo en contenidos ya dominados.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "ai-facilitated-collaborative-learning-designer",
+  "decision": "Adaptar",
+  "modulo": "interactive-science",
+  "uso": "Rotar la verificación de datos y pedir una conclusión por persona.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "ai-feedback-design-principles",
+  "decision": "Incorporar",
+  "modulo": "assessment-design",
+  "uso": "Revisar si el comentario permite corregir una respuesta concreta.",
+  "fundamento": "EEF · retroalimentación"
+ },
+ {
+  "ficha": "ai-hallucination-fact-check-protocol",
+  "decision": "Adaptar",
+  "modulo": "educational-quality-review",
+  "uso": "Rastrear la afirmación hasta el estudio y dejar dudas abiertas.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "ai-learning-boundary-mapper",
+  "decision": "Adaptar",
+  "modulo": "assessment-design",
+  "uso": "Delimitar qué razonamiento debe demostrar el estudiante sin IA.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "ai-output-critical-audit-designer",
+  "decision": "Adaptar",
+  "modulo": "educational-quality-review",
+  "uso": "Marcar afirmaciones sin evidencia y cotejarlas con el texto.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "ai-socratic-dialogue-designer",
+  "decision": "Adaptar",
+  "modulo": "science-didactics",
+  "uso": "Pedir contraejemplos y revisar respuestas complacientes.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "cognitive-tutoring-architecture-designer",
+  "decision": "Reservar",
+  "modulo": "interactive-science",
+  "uso": "Reservar el tutor adaptativo hasta validar sus pasos con estudiantes.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "digital-worked-example-sequence",
+  "decision": "Incorporar",
+  "modulo": "learning-science",
+  "uso": "Alternar un cálculo de densidad resuelto y uno independiente.",
+  "fundamento": "IES"
+ },
+ {
+  "ficha": "disciplinary-ai-literacy-sequence-designer",
+  "decision": "Adaptar",
+  "modulo": "epa-planning",
+  "uso": "Distribuir la verificación de fuentes entre unidades.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "erroneous-example-designer",
+  "decision": "Adaptar",
+  "modulo": "science-didactics",
+  "uso": "Mostrar el error con su corrección y pedir una explicación nueva.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "individual-spacing-algorithm-explainer",
+  "decision": "Reservar",
+  "modulo": "learning-science",
+  "uso": "Evitar intervalos personalizados sin datos de recuperación.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "intelligent-tutoring-dialogue-designer",
+  "decision": "Adaptar",
+  "modulo": "interactive-science",
+  "uso": "Diseñar ramas por error sin prometer tutoría automática.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "learning-analytics-interpretation-guide",
+  "decision": "Adaptar",
+  "modulo": "educational-quality-review",
+  "uso": "Contrastar registros de uso con respuestas y omitir identificadores.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "metacognitive-monitoring-ai-contexts",
+  "decision": "Adaptar",
+  "modulo": "learning-science",
+  "uso": "Comparar la predicción propia con la sugerencia de IA.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "productive-failure-desirable-difficulty-designer",
+  "decision": "Adaptar",
+  "modulo": "science-didactics",
+  "uso": "Acotar la exploración inicial y cerrar con enseñanza explícita.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "prompt-literacy-sequence-designer",
+  "decision": "Reservar",
+  "modulo": "interactive-science",
+  "uso": "Posponer técnicas de prompts dependientes de una versión.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "self-explanation-prompt-designer",
+  "decision": "Incorporar",
+  "modulo": "learning-science",
+  "uso": "Preguntar por qué cambia una variable en un paso clave.",
+  "fundamento": "IES"
+ },
+ {
+  "ficha": "worked-example-to-problem-solving-transition-designer",
+  "decision": "Adaptar",
+  "modulo": "learning-science",
+  "uso": "Retirar un paso resuelto cuando el estudiante lo justifique.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "curriculum-knowledge-architecture-designer",
+  "decision": "Adaptar",
+  "modulo": "epa-planning",
+  "uso": "Ordenar conceptos por requisitos y revisar excepciones.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "elaborative-interrogation-generator",
+  "decision": "Incorporar",
+  "modulo": "learning-science",
+  "uso": "Preguntar por qué ocurre un cambio después de activar conocimientos.",
+  "fundamento": "IES"
+ },
+ {
+  "ficha": "formative-assessment-technique-selector",
+  "decision": "Adaptar",
+  "modulo": "assessment-design",
+  "uso": "Elegir respuesta simultánea según la decisión que se tomará.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "gap-analysis-from-student-work",
+  "decision": "Incorporar",
+  "modulo": "assessment-design",
+  "uso": "Citar el fragmento que evidencia la brecha antes de inferir su causa.",
+  "fundamento": "EEF · retroalimentación"
+ },
+ {
+  "ficha": "interleaving-unit-planner",
+  "decision": "Adaptar",
+  "modulo": "learning-science",
+  "uso": "Mezclar problemas ya practicados que exijan distinguir procedimientos.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "kud-knowledge-type-mapper",
+  "decision": "Adaptar",
+  "modulo": "epa-planning",
+  "uso": "Separar datos, relaciones y desempeños sin fragmentar el OA.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "learning-progression-builder",
+  "decision": "Adaptar",
+  "modulo": "epa-planning",
+  "uso": "Proponer una progresión y ajustarla con muestras del curso.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "lesson-opening-designer",
+  "decision": "Adaptar",
+  "modulo": "learning-science",
+  "uso": "Abrir con una pregunta de la sesión previa y corregirla.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "practice-problem-sequence-designer",
+  "decision": "Adaptar",
+  "modulo": "science-didactics",
+  "uso": "Practicar una variable por vez antes de combinar condiciones.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "project-brief-designer",
+  "decision": "Adaptar",
+  "modulo": "epa-planning",
+  "uso": "Definir un producto científico con hitos y evidencia individual.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "retrieval-practice-generator",
+  "decision": "Incorporar",
+  "modulo": "learning-science",
+  "uso": "Recuperar sin apuntes y contrastar con una clave revisada.",
+  "fundamento": "IES"
+ },
+ {
+  "ficha": "scope-and-sequence-designer",
+  "decision": "Adaptar",
+  "modulo": "epa-planning",
+  "uso": "Cartografiar los OA por sesión y distinguir cobertura parcial.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "spaced-practice-scheduler",
+  "decision": "Incorporar",
+  "modulo": "learning-science",
+  "uso": "Retomar una relación en otra sesión con datos distintos.",
+  "fundamento": "IES"
+ },
+ {
+  "ficha": "think-aloud-script-generator",
+  "decision": "Adaptar",
+  "modulo": "science-didactics",
+  "uso": "Modelar cómo se elige una escala al leer un gráfico.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "worked-example-fading-designer",
+  "decision": "Incorporar",
+  "modulo": "learning-science",
+  "uso": "Ocultar progresivamente pasos del ejemplo según el desempeño.",
+  "fundamento": "IES"
+ },
+ {
+  "ficha": "biophilic-learning-environment-designer",
+  "decision": "Reservar",
+  "modulo": "dua-pie",
+  "uso": "Evitar promesas de aprendizaje por decoración natural.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "cpa-sequence-designer",
+  "decision": "Adaptar",
+  "modulo": "scientific-visualization",
+  "uso": "Conectar un objeto, un esquema y un símbolo explicando sus límites.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "cross-cultural-task-validity-checker",
+  "decision": "Adaptar",
+  "modulo": "dua-pie",
+  "uso": "Revisar si la tarea exige experiencias culturales ajenas al OA.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "culturally-responsive-teaching-designer",
+  "decision": "Adaptar",
+  "modulo": "dua-pie",
+  "uso": "Consultar ejemplos locales antes de atribuir saberes a una comunidad.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "ecological-inquiry-anchor-designer",
+  "decision": "Adaptar",
+  "modulo": "science-didactics",
+  "uso": "Formular una pregunta medible sobre sombra en el patio.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "emergent-project-design-scaffold",
+  "decision": "Adaptar",
+  "modulo": "epa-planning",
+  "uso": "Acoger preguntas emergentes dentro del tiempo y OA acordados.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "experiential-learning-cycle-designer",
+  "decision": "Adaptar",
+  "modulo": "science-didactics",
+  "uso": "Pasar de la experiencia a una predicción contrastable.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "interdisciplinary-real-world-connection-mapper",
+  "decision": "Adaptar",
+  "modulo": "epa-planning",
+  "uso": "Precisar la evidencia que aporta cada asignatura.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "mixed-age-learning-task-designer",
+  "decision": "Adaptar",
+  "modulo": "dua-pie",
+  "uso": "Rotar la tutoría entre edades y comprobar comprensión individual.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "outdoor-learning-sequence-designer",
+  "decision": "Adaptar",
+  "modulo": "science-didactics",
+  "uso": "Prever un registro equivalente en aula si la salida resulta inviable.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "phenomenon-based-unit-anchor",
+  "decision": "Adaptar",
+  "modulo": "science-didactics",
+  "uso": "Anclar la unidad en un fenómeno que requiera explicación.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "place-based-inquiry-anchor",
+  "decision": "Adaptar",
+  "modulo": "science-didactics",
+  "uso": "Verificar datos locales antes de atribuir causas a la camanchaca.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "prepared-environment-designer",
+  "decision": "Adaptar",
+  "modulo": "dua-pie",
+  "uso": "Organizar materiales al alcance y evaluar autonomía observable.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "reggio-documentation-protocol",
+  "decision": "Adaptar",
+  "modulo": "marist-cornell",
+  "uso": "Documentar cambios de ideas con muestras anónimas.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "service-learning-project-designer",
+  "decision": "Adaptar",
+  "modulo": "marist-cornell",
+  "uso": "Confirmar una necesidad con la contraparte antes de definir el servicio.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "three-part-lesson-designer",
+  "decision": "Adaptar",
+  "modulo": "science-didactics",
+  "uso": "Distinguir reconocer un término de explicar el fenómeno.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "ubuntu-collective-knowledge-task-designer",
+  "decision": "Reservar",
+  "modulo": "marist-cornell",
+  "uso": "Evitar trasladar Ubuntu como receta sin su contexto cultural.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "uninterrupted-work-cycle-designer",
+  "decision": "Reservar",
+  "modulo": "epa-planning",
+  "uso": "Descartar bloques de tres horas en sesiones de 45 minutos.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "variation-theory-task-designer",
+  "decision": "Adaptar",
+  "modulo": "science-didactics",
+  "uso": "Comparar dos circuitos cambiando solo la continuidad del conductor.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "central-historical-question-evaluator",
+  "decision": "Adaptar",
+  "modulo": "science-storytelling",
+  "uso": "Plantear una pregunta histórica que los documentos permitan resolver.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "close-reading-skill-builder",
+  "decision": "Adaptar",
+  "modulo": "science-storytelling",
+  "uso": "Subrayar qué observó el autor y qué interpretó.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "contextualisation-skill-builder",
+  "decision": "Adaptar",
+  "modulo": "science-storytelling",
+  "uso": "Explicar qué instrumentos estaban disponibles en la época.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "corroboration-skill-builder",
+  "decision": "Adaptar",
+  "modulo": "educational-quality-review",
+  "uso": "Comprobar independencia entre dos relatos del mismo experimento.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "document-based-lesson-designer",
+  "decision": "Adaptar",
+  "modulo": "science-storytelling",
+  "uso": "Organizar una lectura guiada con documentos efectivamente disponibles.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "historical-document-set-curator",
+  "decision": "Adaptar",
+  "modulo": "science-storytelling",
+  "uso": "Revisar procedencia y permisos antes de incluir una fuente histórica.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "historical-source-adapter",
+  "decision": "Adaptar",
+  "modulo": "dua-pie",
+  "uso": "Señalar paráfrasis y preservar las condiciones del experimento.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "historical-thinking-assessment-designer",
+  "decision": "Adaptar",
+  "modulo": "assessment-design",
+  "uso": "Separar la crítica de fuentes de la precisión del modelo científico.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "historical-thinking-strategy-modelling-guide",
+  "decision": "Adaptar",
+  "modulo": "science-storytelling",
+  "uso": "Modelar cómo cambia una interpretación tras leer la fecha.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "sourcing-skill-builder",
+  "decision": "Adaptar",
+  "modulo": "educational-quality-review",
+  "uso": "Identificar autoría y propósito antes de valorar una fuente.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "agency-scaffold-generator",
+  "decision": "Adaptar",
+  "modulo": "dua-pie",
+  "uso": "Graduar las decisiones abiertas según la autonomía observada.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "awe-wonder-experience-designer",
+  "decision": "Adaptar",
+  "modulo": "science-storytelling",
+  "uso": "Usar una imagen sorprendente y recoger predicciones sin imponer emoción.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "belonging-classroom-culture-designer",
+  "decision": "Adaptar",
+  "modulo": "marist-cornell",
+  "uso": "Ofrecer participación por escrito antes de la discusión grupal.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "error-analysis-protocol",
+  "decision": "Incorporar",
+  "modulo": "assessment-design",
+  "uso": "Clasificar el error a partir de una respuesta y verificarlo con otra.",
+  "fundamento": "EEF · retroalimentación"
+ },
+ {
+  "ficha": "flow-state-condition-designer",
+  "decision": "Reservar",
+  "modulo": "science-gamification",
+  "uso": "Evitar inferir estado de flujo por tiempo de juego.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "goal-setting-protocol-designer",
+  "decision": "Adaptar",
+  "modulo": "marist-cornell",
+  "uso": "Formular una meta que pueda revisarse al cierre.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "implementation-intention-designer",
+  "decision": "Adaptar",
+  "modulo": "marist-cornell",
+  "uso": "Acordar qué hacer si los datos contradicen la predicción.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "metacognitive-prompt-library",
+  "decision": "Incorporar",
+  "modulo": "learning-science",
+  "uso": "Modelar cómo planificar, revisar y evaluar una explicación.",
+  "fundamento": "EEF · metacognición"
+ },
+ {
+  "ficha": "motivation-diagnostic-task-redesign",
+  "decision": "Adaptar",
+  "modulo": "dua-pie",
+  "uso": "Consultar al curso antes de atribuir falta de interés.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "perma-based-lesson-designer",
+  "decision": "Reservar",
+  "modulo": "marist-cornell",
+  "uso": "Reservar PERMA para un proyecto de bienestar solicitado.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "restorative-practice-protocol-designer",
+  "decision": "Reservar",
+  "modulo": "marist-cornell",
+  "uso": "Derivar conflictos complejos al equipo responsable de convivencia.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "ruler-emotional-literacy-sequence",
+  "decision": "Reservar",
+  "modulo": "marist-cornell",
+  "uso": "Evitar presentar una sesión aislada como programa RULER.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "self-efficacy-builder-sequence",
+  "decision": "Adaptar",
+  "modulo": "learning-science",
+  "uso": "Registrar un avance verificable entre dos intentos.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "self-regulation-scaffold-generator",
+  "decision": "Incorporar",
+  "modulo": "learning-science",
+  "uso": "Retirar la lista de control cuando ya se use la estrategia.",
+  "fundamento": "EEF · metacognición"
+ },
+ {
+  "ficha": "study-strategy-selector",
+  "decision": "Adaptar",
+  "modulo": "learning-science",
+  "uso": "Comparar recuerdo diferido tras dos formas de estudio.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "trauma-informed-practice-designer",
+  "decision": "Reservar",
+  "modulo": "dua-pie",
+  "uso": "Ofrecer previsibilidad sin explorar historias personales.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "udl-barrier-anticipator",
+  "decision": "Adaptar",
+  "modulo": "dua-pie",
+  "uso": "Anticipar barreras al interpretar etiquetas pequeñas.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "udl-lesson-auditor",
+  "decision": "Adaptar",
+  "modulo": "dua-pie",
+  "uso": "Recorrer cada consigna con y sin el apoyo previsto.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "udl-options-designer",
+  "decision": "Adaptar",
+  "modulo": "dua-pie",
+  "uso": "Permitir respuesta oral o dibujada con igual criterio de causalidad.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "wellbeing-learning-connection-mapper",
+  "decision": "Reservar",
+  "modulo": "marist-cornell",
+  "uso": "Evitar inferir bienestar a partir de resultados académicos.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "competency-framework-translator",
+  "decision": "Adaptar",
+  "modulo": "chile-curriculum",
+  "uso": "Conservar el texto original junto a la equivalencia propuesta.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "coverage-audit",
+  "decision": "Adaptar",
+  "modulo": "chile-curriculum",
+  "uso": "Distinguir OA mencionado, practicado y evaluado con evidencia.",
+  "fundamento": "Procedimiento sin sección de evidencia"
+ },
+ {
+  "ficha": "curriculum-crosswalk",
+  "decision": "Adaptar",
+  "modulo": "chile-curriculum",
+  "uso": "Cruzar documentos por desempeño y registrar vacíos.",
+  "fundamento": "Procedimiento sin sección de evidencia"
+ },
+ {
+  "ficha": "developmental-band-translator",
+  "decision": "Reservar",
+  "modulo": "chile-curriculum",
+  "uso": "Evitar equiparar tramos extranjeros con cursos chilenos automáticamente.",
+  "fundamento": "Procedimiento sin sección de evidencia"
+ },
+ {
+  "ficha": "instructional-coaching-conversation-guide",
+  "decision": "Adaptar",
+  "modulo": "educational-quality-review",
+  "uso": "Acordar una pregunta de observación entre pares.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "kud-chart-author",
+  "decision": "Adaptar",
+  "modulo": "epa-planning",
+  "uso": "Identificar el requisito para pasar de nombrar a explicar.",
+  "fundamento": "Procedimiento sin sección de evidencia"
+ },
+ {
+  "ficha": "lesson-observation-protocol-designer",
+  "decision": "Adaptar",
+  "modulo": "educational-quality-review",
+  "uso": "Registrar respuestas observadas sin generalizar desde una clase.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "lesson-study-cycle-designer",
+  "decision": "Adaptar",
+  "modulo": "educational-quality-review",
+  "uso": "Volver a enseñar una actividad tras revisar evidencia entre pares.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "panel-review",
+  "decision": "Adaptar",
+  "modulo": "educational-quality-review",
+  "uso": "Separar recomendaciones simuladas de revisión por especialistas reales.",
+  "fundamento": "Procedimiento sin sección de evidencia"
+ },
+ {
+  "ficha": "pedagogical-content-knowledge-developer",
+  "decision": "Adaptar",
+  "modulo": "science-didactics",
+  "uso": "Anticipar una idea alternativa y diseñar cómo comprobarla.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "professional-development-session-designer",
+  "decision": "Reservar",
+  "modulo": "epa-planning",
+  "uso": "Reservar la formación docente para encargos institucionales.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "reflective-practice-prompt-generator",
+  "decision": "Adaptar",
+  "modulo": "marist-cornell",
+  "uso": "Cerrar la bitácora con una decisión para la próxima sesión.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "teacher-inquiry-cycle-designer",
+  "decision": "Adaptar",
+  "modulo": "educational-quality-review",
+  "uso": "Comparar respuestas antes y después sin atribuir causalidad automática.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "technological-pedagogical-content-knowledge-developer",
+  "decision": "Adaptar",
+  "modulo": "interactive-science",
+  "uso": "Elegir una simulación solo si permite observar una relación relevante.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "academic-language-sentence-frame-generator",
+  "decision": "Adaptar",
+  "modulo": "dua-pie",
+  "uso": "Ofrecer un inicio de frase y retirarlo al ganar autonomía.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "argument-structure-scaffold-generator",
+  "decision": "Adaptar",
+  "modulo": "science-didactics",
+  "uso": "Vincular afirmación, dato y mecanismo que los conecta.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "critical-thinking-task-designer",
+  "decision": "Adaptar",
+  "modulo": "science-didactics",
+  "uso": "Pedir un dato que permita descartar una hipótesis rival.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "dialogic-teaching-move-generator",
+  "decision": "Adaptar",
+  "modulo": "science-didactics",
+  "uso": "Retomar la idea de un compañero y pedir evidencia.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "disciplinary-writing-scaffold",
+  "decision": "Adaptar",
+  "modulo": "science-didactics",
+  "uso": "Separar resultados e interpretación al escribir un informe.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "discussion-protocol-selector",
+  "decision": "Adaptar",
+  "modulo": "science-didactics",
+  "uso": "Seleccionar discusión por parejas si se buscan explicaciones individuales previas.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "hinge-question-designer",
+  "decision": "Adaptar",
+  "modulo": "assessment-design",
+  "uso": "Asociar cada distractor con una explicación y decidir cómo retomarla.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "language-demand-analyser",
+  "decision": "Adaptar",
+  "modulo": "dua-pie",
+  "uso": "Detectar si el obstáculo está en el verbo o en el concepto.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "media-literacy-deconstruction-protocol",
+  "decision": "Adaptar",
+  "modulo": "educational-quality-review",
+  "uso": "Comparar el titular con los datos y la escala del gráfico.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "perspective-taking-designer",
+  "decision": "Adaptar",
+  "modulo": "marist-cornell",
+  "uso": "Separar intereses de los actores y evidencia empírica.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "reading-comprehension-strategy-selector",
+  "decision": "Adaptar",
+  "modulo": "dua-pie",
+  "uso": "Modelar cómo leer conjuntamente el párrafo y la figura.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "scaffolded-task-modifier",
+  "decision": "Adaptar",
+  "modulo": "dua-pie",
+  "uso": "Simplificar la consigna conservando la inferencia científica.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "sheltered-instruction-lesson-modifier",
+  "decision": "Adaptar",
+  "modulo": "dua-pie",
+  "uso": "Combinar glosario visual y demostración sin asumir dominio lingüístico.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "socratic-questioning-sequence-generator",
+  "decision": "Adaptar",
+  "modulo": "science-didactics",
+  "uso": "Encadenar preguntas desde observación hasta mecanismo.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "source-credibility-evaluation-protocol",
+  "decision": "Adaptar",
+  "modulo": "educational-quality-review",
+  "uso": "Cotejar la fuente con otra independiente o entregar ambas impresas.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "text-complexity-analyser",
+  "decision": "Adaptar",
+  "modulo": "dua-pie",
+  "uso": "Revisar el fragmento real antes de adaptar su complejidad.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "vocabulary-tiering-tool",
+  "decision": "Adaptar",
+  "modulo": "dua-pie",
+  "uso": "Priorizar términos que cambian de significado en Ciencias.",
+  "fundamento": "Fundamento original sin contraste externo"
+ },
+ {
+  "ficha": "agency-circles-for-systems-action",
+  "decision": "Adaptar",
+  "modulo": "marist-cornell",
+  "uso": "Delimitar qué puede cambiar el curso y qué requiere autorización.",
+  "fundamento": "Marco de diseño"
+ },
+ {
+  "ficha": "aspirational-systems-iceberg",
+  "decision": "Reservar",
+  "modulo": "science-storytelling",
+  "uso": "Reservar el escenario deseado como hipótesis de diseño.",
+  "fundamento": "Marco de diseño"
+ },
+ {
+  "ficha": "assessment-design-orchestrator",
+  "decision": "Adaptar",
+  "modulo": "assessment-design",
+  "uso": "Elegir instrumento por evidencia requerida sin duplicar rúbricas.",
+  "fundamento": "Marco de diseño"
+ },
+ {
+  "ficha": "coherent-rubric-logic-builder",
+  "decision": "Adaptar",
+  "modulo": "assessment-design",
+  "uso": "Comprobar que cada nivel describe una diferencia observable.",
+  "fundamento": "Marco de diseño"
+ },
+ {
+  "ficha": "compassionate-systems-awareness-orchestrator",
+  "decision": "Reservar",
+  "modulo": "marist-cornell",
+  "uso": "Reservar la secuencia sistémica completa para solicitud expresa.",
+  "fundamento": "Marco de diseño"
+ },
+ {
+  "ficha": "developmental-band-system-designer",
+  "decision": "Reservar",
+  "modulo": "chile-curriculum",
+  "uso": "Evitar crear bandas paralelas a las Bases Curriculares.",
+  "fundamento": "Marco de diseño"
+ },
+ {
+  "ficha": "developmental-progression-synthesis",
+  "decision": "Adaptar",
+  "modulo": "epa-planning",
+  "uso": "Comparar la progresión propuesta con productos reales.",
+  "fundamento": "Marco de diseño"
+ },
+ {
+  "ficha": "dilemma-navigation-for-education-design",
+  "decision": "Adaptar",
+  "modulo": "marist-cornell",
+  "uso": "Distinguir un dilema genuino de un hecho científico establecido.",
+  "fundamento": "Marco de diseño"
+ },
+ {
+  "ficha": "dispositional-knowledge-assessment-designer",
+  "decision": "Reservar",
+  "modulo": "assessment-design",
+  "uso": "Evitar calificar rasgos personales desde una sola conducta.",
+  "fundamento": "Marco de diseño"
+ },
+ {
+  "ficha": "hexagon-complexity-mapper",
+  "decision": "Adaptar",
+  "modulo": "scientific-visualization",
+  "uso": "Rotular cada enlace del mapa como dato o hipótesis.",
+  "fundamento": "Marco de diseño"
+ },
+ {
+  "ficha": "inclusive-design-orchestrator",
+  "decision": "Adaptar",
+  "modulo": "dua-pie",
+  "uso": "Elegir un apoyo por barrera y comprobar su efecto en la tarea.",
+  "fundamento": "Marco de diseño"
+ },
+ {
+  "ficha": "ladder-of-inference-reflection",
+  "decision": "Adaptar",
+  "modulo": "marist-cornell",
+  "uso": "Distinguir lo visto de lo inferido antes de emitir un juicio.",
+  "fundamento": "Marco de diseño"
+ },
+ {
+  "ficha": "learning-target-authoring-guide",
+  "decision": "Adaptar",
+  "modulo": "epa-planning",
+  "uso": "Redactar una meta comprensible y mantener el OA como referencia.",
+  "fundamento": "Marco de diseño"
+ },
+ {
+  "ficha": "leverage-and-response-design",
+  "decision": "Adaptar",
+  "modulo": "science-didactics",
+  "uso": "Proponer un cambio en el sistema y explicitar efectos inciertos.",
+  "fundamento": "Marco de diseño"
+ },
+ {
+  "ficha": "mental-model-mapper",
+  "decision": "Adaptar",
+  "modulo": "science-didactics",
+  "uso": "Dibujar un modelo inicial y pedir al autor que lo interprete.",
+  "fundamento": "Marco de diseño"
+ },
+ {
+  "ficha": "multi-perspective-decision-wheel",
+  "decision": "Adaptar",
+  "modulo": "marist-cornell",
+  "uso": "Comparar alternativas con criterios y transparentar desacuerdos.",
+  "fundamento": "Marco de diseño"
+ },
+ {
+  "ficha": "place-based-curriculum-orchestrator",
+  "decision": "Adaptar",
+  "modulo": "epa-planning",
+  "uso": "Confirmar acceso y vínculo comunitario antes de planificar en terreno.",
+  "fundamento": "Marco de diseño"
+ },
+ {
+  "ficha": "regenerative-project-design-orchestrator",
+  "decision": "Adaptar",
+  "modulo": "marist-cornell",
+  "uso": "Acordar un indicador de impacto con la comunidad.",
+  "fundamento": "Marco de diseño"
+ },
+ {
+  "ficha": "scoping-for-transformative-learning-inquiry",
+  "decision": "Adaptar",
+  "modulo": "epa-planning",
+  "uso": "Acotar una indagación a datos y tiempos disponibles.",
+  "fundamento": "Marco de diseño"
+ },
+ {
+  "ficha": "seeds-regenerative-inquiry-cycle",
+  "decision": "Reservar",
+  "modulo": "epa-planning",
+  "uso": "Reservar SEEDS como marco de autor sin eficacia local comprobada.",
+  "fundamento": "Marco de diseño"
+ },
+ {
+  "ficha": "self-determined-project-design-protocol",
+  "decision": "Adaptar",
+  "modulo": "epa-planning",
+  "uso": "Negociar una pregunta elegida por el curso y un hito viable.",
+  "fundamento": "Marco de diseño"
+ },
+ {
+  "ficha": "single-point-rubric-designer",
+  "decision": "Adaptar",
+  "modulo": "assessment-design",
+  "uso": "Describir un criterio central y evidencias de mejora observables.",
+  "fundamento": "Marco de diseño"
+ },
+ {
+  "ficha": "systems-awareness-iceberg",
+  "decision": "Adaptar",
+  "modulo": "scientific-visualization",
+  "uso": "Separar eventos registrados de patrones y causas hipotéticas.",
+  "fundamento": "Marco de diseño"
+ },
+ {
+  "ficha": "systems-wellbeing-impact-mapper",
+  "decision": "Reservar",
+  "modulo": "marist-cornell",
+  "uso": "Evitar atribuir efectos de bienestar a un mapa simplificado.",
+  "fundamento": "Marco de diseño"
+ },
+ {
+  "ficha": "three-horizons-learning-transition-mapper",
+  "decision": "Reservar",
+  "modulo": "epa-planning",
+  "uso": "Reservar escenarios de largo plazo para planificación institucional.",
+  "fundamento": "Marco de diseño"
+ }
+]
