@@ -4,6 +4,10 @@
 
 Biblioteca de 15 Skills para planificar clases, secuencias EPA y recursos de aula. Incluye 62 fichas curriculares, decisiones metodológicas, apoyos de acceso y revisión pedagógica selectiva.
 
+## Para docentes
+
+**[Descargar e instalar en ChatGPT o Codex](instalar/README.md)** · Incluye una guía breve para quienes no tengan el menú Skills y un ejemplo para 7.º básico.
+
 ## Uso en Codex
 
 Abre la raíz del repositorio y conserva la carpeta oculta `.agents/skills`. Las instrucciones de entrada están en [AGENTS.md](AGENTS.md) y en [chile-educator](.agents/skills/chile-educator/SKILL.md).
